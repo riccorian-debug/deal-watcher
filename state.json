@@ -1004,10 +1004,12 @@
   "3602077730": "2026-12-18",
   "3602092817": "2026-12-18",
   "3602120459": "2026-12-18",
-  "3602178310": "2026-12-18"
+  "3602178310": "2026-12-18",
+  "3602351176": "2026-12-18",
+  "3602572029": "2026-12-18"
  },
- "laeufe": 470,
- "letzter_lauf": "2026-12-18T11:31:17",
+ "laeufe": 471,
+ "letzter_lauf": "2026-12-18T17:49:08",
  "offen": {},
  "pools": {
   "Arduino/ESP32 Starter-Set": {
@@ -4404,7 +4406,7 @@
     "Kingston FURY Beast 32GB (2x16GB) DDR5 6000 MHz CL30 RAM"
    ],
    "3597578157": [
-    450.0,
+    430.0,
     "2026-12-18",
     "2026-12-14",
     "DDR5 32 GB Vengeance RAM 6000"
@@ -4733,6 +4735,12 @@
     "2026-12-17",
     "corsair vengeance ddr5-6000 32gb"
    ],
+   "3601702816": [
+    420.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Corsair Vengeance RGB 32GB (2x16GB) DDR5-6000 CL30 weiß"
+   ],
    "3601718055": [
     405.0,
     "2026-12-18",
@@ -4764,7 +4772,7 @@
     "Corsair Vengeance DDR5 RAM 32GB 6000MHz (2x16GB) 6000MHz"
    ],
    "3602033888": [
-    390.0,
+    425.0,
     "2026-12-18",
     "2026-12-18",
     "Lexar THOR RGB DDR5 32GB Kit (2x16GB) 6000 MHz CL38"
@@ -4786,19 +4794,55 @@
     "2026-12-18",
     "2026-12-18",
     "Crucial Pro DDR5 RAM 32GB Kit (2x16GB) 6000MHz CL36 Weiß"
+   ],
+   "3602333986": [
+    430.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32Gb 2x16Gb Corsair Vengeance DDR5 Ram 6000Mhz, CL 38"
+   ],
+   "3602372214": [
+    460.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32GB (2x16GB Dual Kit)CL30/6000Mts DDR5 RAM Patriot Viper Venom"
+   ],
+   "3602395635": [
+    450.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Corsair DDR5 Ram 32 GB 6000 Weiß mit RGB"
+   ],
+   "3602476870": [
+    500.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Kingston FURY 32GB (2x16GB) DDR5-6000 CL36 Hynix RGB RAM"
+   ],
+   "3602486423": [
+    440.0,
+    "2026-12-18",
+    "2026-12-18",
+    "DDR 5 Ram 6000 M/ts 2x 16 GB Viper (32 gb Kit)"
+   ],
+   "3602548741": [
+    490.0,
+    "2026-12-18",
+    "2026-12-18",
+    "G.Skill Trident Z5 Neo 32GB (2x16GB) DDR5-6000 CL36 AMD EXPO RAM"
    ]
   },
   "DDR5 ECC RDIMM 32GB": {},
   "Dell Latitude 7420": {
    "2722814947": [
     300.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-22",
     "⭐ Dell Latitude 7420 ⭐ 14\" Full HD | Intel Core i5-1145G7 | 16 GB LPDDR4X RAM | 256 GB / 512 GB / 1 TB SSD | Windows 11 Pro | WLAN | Bluetooth | USB-C (Laptop, Notebook, Business, Office, Homeoffice)"
    ],
    "3242319017": [
     285.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-22",
     "Dell Latitude 7420 / Laptop / Notebook / WIN 11 / i7 11th GEN"
    ],
@@ -4816,7 +4860,7 @@
    ],
    "3453865132": [
     349.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-22",
     "Dell Latitude 7420 | 14\" | i5-1145G7 | 16 GB RAM | 256 GB SSD"
    ],
@@ -4846,7 +4890,7 @@
    ],
    "3539877842": [
     250.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-22",
     "Dell latitude 7420 i7- V-pro 11 generation"
    ],
@@ -4898,18 +4942,6 @@
     "2026-11-06",
     "Dell Latitude 7420 *Intel-i5,8GBRAM,256GBSSD*Win11Pro*"
    ],
-   "3562795232": [
-    325.0,
-    "2026-11-17",
-    "2026-11-06",
-    "Dell Latitude 7420 TOUCH Intel Core i7-1185G7 16GB RAM 256GB SSD"
-   ],
-   "3563959561": [
-    400.0,
-    "2026-11-17",
-    "2026-11-07",
-    "Dell Latitude 7420 2-in-1 14\" i5 16GB 512SSD Touch Schule Studium"
-   ],
    "3565650615": [
     229.0,
     "2026-12-04",
@@ -4921,12 +4953,6 @@
     "2026-12-04",
     "2026-11-11",
     "Laptop Dell Latitude 7420 Notebook i7 11th Intel 16GB Ram SSD"
-   ],
-   "3569580761": [
-    290.0,
-    "2026-11-17",
-    "2026-11-13",
-    "Dell latitude 7420 intel i7-1185g7 ram 16gb ssd 512gb touchscreen"
    ],
    "3571062408": [
     210.0,
@@ -5002,7 +5028,7 @@
    ],
    "3583068962": [
     299.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-04",
     "Dell Latitude 7420 Carbon, intel Core i7-1185G7, 16GB DDR4, 512GB"
    ],
@@ -5026,7 +5052,7 @@
    ],
    "3584269187": [
     400.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-28",
     "Dell Latitude 7420 14zoll 16Ram SSD 1TB Laptop"
    ],
@@ -5038,7 +5064,7 @@
    ],
    "3584729256": [
     280.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-28",
     "Dell Latitude 7420 Business Laptop-Sehr Gutem Zustand"
    ],
@@ -5110,7 +5136,7 @@
    ],
    "3589067817": [
     210.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-04",
     "Dell Latitude 7420 – Intel i5 | 16 GB RAM | 256 GB SSD"
    ],
@@ -5122,7 +5148,7 @@
    ],
    "3590106046": [
     299.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-04",
     "Dell Latitude 7420 2-in-1 14\" FHD Touch i5-1145G7 16GB RAM 256GB SSD Win11"
    ],
@@ -5146,7 +5172,7 @@
    ],
    "3591661383": [
     375.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-06",
     "Dell Latitude 7420-DE-i5-16GBRAM-512SSD"
    ],
@@ -5188,13 +5214,13 @@
    ],
    "3593457630": [
     250.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-08",
     "Dell Latitude 7420 – 14\" Business-Laptop, 16 GB RAM, 256 GB SSD,"
    ],
    "3594088660": [
     194.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-09",
     "Dell Latitude 7420 *Intel-i5,8GBRAM,256GBSSD*Win11Pro*"
    ],
@@ -5212,7 +5238,7 @@
    ],
    "3594437484": [
     299.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-10",
     "Laptop DELL Latitude 7420 i7-1185G7 16GB RAM 256GB SSD Akku 93%"
    ],
@@ -5260,7 +5286,7 @@
    ],
    "3597555635": [
     189.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-13",
     "Dell Latitude 7420 Notebook / i5 1145G7 16/256GB NVME SSD Win11"
    ],
@@ -5271,28 +5297,46 @@
     "Dell Latitude 7420 i5-1145G7  2,60 Ghz RAM16GB SSD 512  GB 14\" FH"
    ],
    "3599123192": [
-    210.0,
-    "2026-12-17",
+    200.0,
+    "2026-12-18",
     "2026-12-14",
     "Dell Latitude 7420 – Baujahr 2021- Intel Core i5, 11. Generation"
    ],
    "3599209944": [
     210.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "Dell Latitude 7420– Intel Core i5 – 11 th Generation - 256 GB"
    ],
    "3600464160": [
     300.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "Notebook Laptop Dell Latitude 7420 16Gb RAM"
    ],
    "3601592595": [
     350.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Dell Latitude 7420 – i7-1185G7 | 16GB RAM | 512GB NVMe SSD |Win11"
+   ],
+   "3602213156": [
+    333.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Dell Latitude 7420 Ci7-1165G7 2,8GHz 16GB 512GB 14\"FHD Win11"
+   ],
+   "3602351176": [
+    220.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Dell Latitude 7420– Intel Core i5 – 11 th Generation - 256 GB"
+   ],
+   "3602407946": [
+    290.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Dell Latitude 7420 i7-1185G7 16GB 256GB SSD 14 Zoll Win 11 Pro"
    ]
   },
   "Dell UltraSharp U2719D": {
@@ -5934,12 +5978,6 @@
     "2026-12-02",
     "HP Elitebook 840 G8 mit Windows 11 und MS Office"
    ],
-   "3528908616": [
-    350.0,
-    "2026-11-17",
-    "2026-10-22",
-    "HP Elitebook 840 G8 - Sehr guter Zustand"
-   ],
    "3541490902": [
     500.0,
     "2026-12-14",
@@ -5954,27 +5992,15 @@
    ],
    "3545563859": [
     409.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-22",
     "HP EliteBook 840 G8 - i7-1165G7 32GB RAM 500GB SSD 5G LTE 14inch"
-   ],
-   "3546365486": [
-    250.0,
-    "2026-11-17",
-    "2026-10-22",
-    "!TOP! HP Elitebook 840 G8, i5 1146 G7, 16 GB, 256GB"
    ],
    "3554152053": [
     300.0,
     "2026-12-06",
     "2026-10-27",
     "HP EliteBook 840 G8 16GB 256GB Windows 11 Notebook Touch Garantie"
-   ],
-   "3554368533": [
-    299.0,
-    "2026-11-17",
-    "2026-10-27",
-    "HP EliteBook 840 G8 14\" | i7-1185G7 | 16 GB | 256 GB SSD | FHD"
    ],
    "3554764279": [
     329.0,
@@ -6020,15 +6046,9 @@
    ],
    "3564848381": [
     320.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-08",
     "HP Elitebook 840 G8 , Windows 11 , SSD"
-   ],
-   "3567283318": [
-    369.0,
-    "2026-11-17",
-    "2026-11-10",
-    "HP EliteBook 840 G8 | 16GB | QWERTY | GARANTIE & RECHNUNG"
    ],
    "3568742328": [
     229.0,
@@ -6068,7 +6088,7 @@
    ],
    "3575557400": [
     321.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-20",
     "HP EliteBook 840 G8 14\" i5-1145G7 16GB 512GB SSD Sure View"
    ],
@@ -6086,7 +6106,7 @@
    ],
    "3576686014": [
     410.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-20",
     "HP EliteBook 840 G8 in sehr gutem Zustand"
    ],
@@ -6122,7 +6142,7 @@
    ],
    "3581910781": [
     260.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-25",
     "HP EliteBook 840 G8"
    ],
@@ -6212,13 +6232,13 @@
    ],
    "3591143248": [
     349.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-06",
     "HP EliteBook 840 G8 14 Zoll i7 32 GB 256 GB NVMe SSD"
    ],
    "3591515100": [
     450.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-06",
     "HP EliteBook 840 G8 | i5-1145G7 | 32 GB RAM | 512 GB SSD"
    ],
@@ -6242,7 +6262,7 @@
    ],
    "3595321041": [
     329.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-11",
     "HP Elitebook 840 G8 i5-1145G7 16 GB 14\" 256 GB SSD Windows 11 - Händler - Gewährleistung - SIK-EDV - 329,00€*"
    ],
@@ -6254,25 +6274,25 @@
    ],
    "3596015542": [
     369.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-11",
     "HP EliteBook 840 G8 - i7-1165G7 32GB RAM 500GB SSD 5G LTE 14inch"
    ],
    "3596219074": [
     220.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-11",
     "Notebook Hp EliteBook 840 G8"
    ],
    "3596548373": [
     350.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-11",
     "HP Elitebook 840 G8 i5-1135G7/16GB/256GB/"
    ],
    "3596552041": [
-    305.0,
-    "2026-12-17",
+    299.0,
+    "2026-12-18",
     "2026-12-11",
     "HP EliteBook 840 G8 · Core i5 · 16 GB Ram · 512 GB SSD · Win11Pro"
    ],
@@ -6284,13 +6304,13 @@
    ],
    "3596862754": [
     250.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-13",
     "HP Elitebook 840 G8 mit i5, Windows 11 Pro und Office"
    ],
    "3596904241": [
     290.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-13",
     "HP Elitebook 840 G8 i5 - 1145G7 16GB 14zoll 256 GB SSD 11 Gen"
    ],
@@ -6302,19 +6322,19 @@
    ],
    "3598833755": [
     450.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "HP EliteBook 840 G8 | Intel i7 | 32 GB RAM | 512 GB SSD"
    ],
    "3598856014": [
     235.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "HP EliteBook 840 G8 – Intel i5 – 512 GB SSD – Neuwertig"
    ],
    "3599583790": [
     265.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "HP 840G8 NoteBook i5 EliteBook Laptop Win 11 Pro Top-Zustand!!!"
    ],
@@ -6344,15 +6364,27 @@
    ],
    "3601636514": [
     380.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "HP ELITEBOOK 840 G8 I7-1165G7 16GB RAM 512GB SSD."
    ],
    "3601836671": [
-    369.0,
-    "2026-12-17",
+    349.0,
+    "2026-12-18",
     "2026-12-17",
     "HP EliteBook 840 G8 i5 16 GB 512 GB 5G Sure View Win 11 Pro"
+   ],
+   "3602077262": [
+    300.0,
+    "2026-12-18",
+    "2026-12-18",
+    "HP Elitebook 840 G8 | Win 11 Pro"
+   ],
+   "3602472835": [
+    245.0,
+    "2026-12-18",
+    "2026-12-18",
+    "HP EliteBook 840 G8 · Intel i5 · 16 GB RAM · 256 GB SSD · Win11P"
    ]
   },
   "EliteBook RAM 16GB SO-DIMM": {
@@ -7527,7 +7559,7 @@
     "Neuer Transcend DDR 4, 16 GB, 3200 MHz So-Dimm zu verkaufen"
    ],
    "3602141489": [
-    70.0,
+    65.0,
     "2026-12-18",
     "2026-12-18",
     "SK Hynix 16GB DDR4 SO-DIMM 3200MHz RAM Arbeitsspeicher"
@@ -7543,6 +7575,30 @@
     "2026-12-18",
     "2026-12-18",
     "Lexar 16GB DDR4 3200 SO-DIMM RAM Riegel für Laptop"
+   ],
+   "3602310898": [
+    109.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Kingston 16GB DDR4-3200 SO-DIMM RAM KCP432SS8/16 260-Pin CL22"
+   ],
+   "3602426998": [
+    111.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Crucial 16GB Ram DDR4-3200 CL22 SO-Dimm + Rest-Garantie 05/28"
+   ],
+   "3602570600": [
+    109.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apacer 16 GB DDR4-3200 CL22 SO-DIMM Notebook RAM – Neu"
+   ],
+   "3602580110": [
+    100.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Transcend 16GB DDR4 3200 MHz SO-DIMM Notebook RAM – Top Zustand"
    ]
   },
   "EliteBook RAM 32GB SO-DIMM": {
@@ -8649,6 +8705,24 @@
     "2026-12-18",
     "2026-12-18",
     "Samsung 32GB DDR4 RAM SO-DIMM 3200AA M471A4G43AB1-CWE"
+   ],
+   "3602292607": [
+    150.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32GB DDR4 3200MHz SO-DIMM Laptop RAM"
+   ],
+   "3602328819": [
+    175.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Crucial 32 GB DDR4-3200 SO-DIMM – 2× 16 GB – Neu"
+   ],
+   "3602572029": [
+    120.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Kit SK Hynix 32GB DDR4-3200MHz SO-DIMM, 2 mal 16GB"
    ]
   },
   "EliteBook ohne SSD/Netzteil": {},
@@ -9403,7 +9477,7 @@
     "Intel Core i5-13600K Prozessor CPU"
    ],
    "3598436064": [
-    180.0,
+    170.0,
     "2026-12-18",
     "2026-12-14",
     "Intel Core i5-13600K – sehr guter Zustand"
@@ -9415,7 +9489,7 @@
     "Intel Core i5-13600K Prozessor - Neu & OVP"
    ],
    "3601167033": [
-    180.0,
+    170.0,
     "2026-12-18",
     "2026-12-16",
     "Intel Core i5-13600K – sehr guter Zustand"
@@ -17349,10 +17423,10 @@
     "Apple MacBook Air 13\" M1 (2020) 8GB/256GB Roségold"
    ],
    "3602170200": [
-    400.0,
+    380.0,
     "2026-12-18",
     "2026-12-18",
-    "MacBook Air 8GB 256GB M1-Chip"
+    "Apple MacBook Air 8GB 256GB M1-Chip"
    ],
    "3602187521": [
     419.0,
@@ -17389,6 +17463,102 @@
     "2026-12-18",
     "2026-12-18",
     "Apple MacBook Air M1 13 Zoll – Roségold – 8 GB RAM – 256 GB SSD"
+   ],
+   "3602267571": [
+    399.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple Macbook Air M1 2020 8 GB 85% 256 GB"
+   ],
+   "3602276395": [
+    390.0,
+    "2026-12-18",
+    "2026-12-18",
+    "TOP Apple MacBook Air M1 (2020), 13\", 8 GB RAM, 256 GB SSD"
+   ],
+   "3602295642": [
+    390.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M1 256gb 8gb RAM"
+   ],
+   "3602327499": [
+    490.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air 13 M1/ 1TB SSD Top Zustand"
+   ],
+   "3602346414": [
+    450.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air 13,3 Zoll (2020) mit M1 Chip"
+   ],
+   "3602354989": [
+    400.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M1 | 256GB | 8GB RAM | 13,3“ | Batterie 90%"
+   ],
+   "3602453576": [
+    350.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air 2020 – Apple M1 Chip, 8 GB RAM, 256 GB SSD"
+   ],
+   "3602457452": [
+    490.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M1 - 16GB RAM - 256GB SSD - sehr guter Zustand"
+   ],
+   "3602471906": [
+    465.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air 13 Zoll - Space Grau - 256 GB - M1"
+   ],
+   "3602497093": [
+    499.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple 13\" MacBook Air, M1, 8 GB/SSD 512 GB"
+   ],
+   "3602501814": [
+    500.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air 13“ M1 (2020) 8GB RAM | 256 GB SSD"
+   ],
+   "3602507867": [
+    500.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1 2020 | 16 GB RAM | 256 GB SSD | Silber | OVP"
+   ],
+   "3602516893": [
+    480.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air, M1, 8GB, SSD 256GB"
+   ],
+   "3602538703": [
+    400.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1, 8GB RAM, inkl. OVP & Zubehör"
+   ],
+   "3602549940": [
+    470.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air 13” M1 – 8 GB RAM / 256 GB SSD – Gold"
+   ],
+   "3602599714": [
+    410.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air 13, M1 (8 GB / 256 GB SSD) Space Grau inkl. OVP"
    ]
   },
   "MacBook Air M2": {
@@ -20674,6 +20844,12 @@
     "2026-12-11",
     "MacBook Air 13 Zoll M2 (2022) | 8 GB | 256 GB SSD | OVP"
    ],
+   "3596869502": [
+    755.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBookAir M2 13,6\" SSD 10-Core GPU Akku 99% OVP"
+   ],
    "3597283367": [
     600.0,
     "2026-12-13",
@@ -22931,6 +23107,18 @@
     "2026-12-18",
     "2026-12-17",
     "Palit GeForce RTX 3060 StormX 12GB (OVP)"
+   ],
+   "3602423856": [
+    350.0,
+    "2026-12-18",
+    "2026-12-18",
+    "RTX 3060 12GB VRAM"
+   ],
+   "3602523528": [
+    300.0,
+    "2026-12-18",
+    "2026-12-18",
+    "INNO3D RTX 3060 Twin X2 12GB Grafikkarte"
    ]
   },
   "RTX 3070": {
@@ -25381,6 +25569,12 @@
     "2026-12-18",
     "2026-12-18",
     "ASUS TUF Gaming GeForce RTX 3070 OC Edition 8GB GDDR6"
+   ],
+   "3602332045": [
+    230.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MSI RTX 3070 Gaming X Trio 8GB mit OVP"
    ]
   },
   "RTX 3080": {
@@ -27105,6 +27299,24 @@
     "2026-12-18",
     "2026-12-18",
     "ASUS TUF GeForce RTX 3080 10 GB V2 Gaming Grafikkarte (LHR)"
+   ],
+   "3602466067": [
+    550.0,
+    "2026-12-18",
+    "2026-12-18",
+    "ZOTAC GAMING GeForce RTX 3080 AMP Holo 10GB GDDR6X Grafikkarte"
+   ],
+   "3602512506": [
+    595.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Nvidia RTX 3080 Eagle Wasserkühlung wakü"
+   ],
+   "3602601264": [
+    440.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MSI RTX 3080 Gaming X Trio"
    ]
   },
   "RTX 4060 Ti": {
@@ -27791,6 +28003,18 @@
     "2026-12-18",
     "2026-12-18",
     "Zotac Geforce RTX 4060 Ti 8GB + OVP (neupreis 480€)"
+   ],
+   "3602355042": [
+    450.0,
+    "2026-12-18",
+    "2026-12-18",
+    "GIGABYTE GeForce RTX 4060 Ti EAGLE 8GB Grafikkarte"
+   ],
+   "3602374644": [
+    400.0,
+    "2026-12-18",
+    "2026-12-18",
+    "RTX 4060ti 8GB"
    ]
   },
   "RTX 4070": {
@@ -28393,6 +28617,18 @@
     "2026-12-18",
     "2026-12-18",
     "ASUS Dual GeForce RTX 4070 OC White Edition 12GB GDDR6X"
+   ],
+   "3602345298": [
+    699.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sapphire Nitro+ Radeon RX 7800XT OC 16GB wie RTX 4070, 5060Ti"
+   ],
+   "3602603137": [
+    300.0,
+    "2026-12-18",
+    "2026-12-18",
+    "RTX 4070 - 12GB VENTUS"
    ]
   },
   "RTX 4070 Super": {
@@ -28776,7 +29012,7 @@
    ],
    "3594174430": [
     700.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-09",
     "NVIDIA GeForce RTX 4070 SUPER 12GB GDDR6X"
    ],
@@ -28845,6 +29081,12 @@
     "2026-12-18",
     "2026-12-17",
     "NVIDIA RTX 4070 Super"
+   ],
+   "3602559164": [
+    750.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Nvidia GeForce rtx 4070 super 12 Gigabyte Speicher zu verkaufen"
    ]
   },
   "RTX 4070 Ti Super": {
@@ -29051,6 +29293,12 @@
     "2026-12-18",
     "2026-12-16",
     "Palit GeForce RTX 4070 Ti SUPER Gamerock Omniblack"
+   ],
+   "3602377163": [
+    900.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Rtx 4070 ti super oc von Gigabyte 16gb"
    ]
   },
   "RTX 4080": {
@@ -29922,7 +30170,7 @@
     1449.0,
     "2026-12-18",
     "2026-12-16",
-    "ASUS ProArt GeForce RTX 4080 SUPER OC 16GB – OVP + Rechnung"
+    "RTX 4080 SUPER ASUS ProArt OC 16GB – Leise, Kompakt, OVP+Rechnung"
    ],
    "3599915689": [
     1199.0,
@@ -30007,6 +30255,18 @@
     "2026-12-18",
     "2026-12-18",
     "Gigabyte NVIDIA GeForce RTX 4080 Eagle OC 16GB GDDR6X PCI-Express"
+   ],
+   "3602307201": [
+    1199.0,
+    "2026-12-18",
+    "2026-12-18",
+    "ZOTAC GeForce RTX 4080 SUPER 16GB GDDR6X"
+   ],
+   "3602572828": [
+    1250.0,
+    "2026-12-18",
+    "2026-12-18",
+    "RTX4080 Super Gaming OC 16G"
    ]
   },
   "RX 6800 XT": {
@@ -30364,6 +30624,12 @@
     "2026-12-08",
     "Xfx Speedster Merc 319 Radeon Rx 6800XT"
    ],
+   "3593783017": [
+    599.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Powercolour RX 6800 XT 16GB Grafikkarte"
+   ],
    "3594124434": [
     500.0,
     "2026-12-11",
@@ -30507,6 +30773,18 @@
     "2026-12-18",
     "2026-12-17",
     "Zu verkaufen Grafikkarte RX 6800XT"
+   ],
+   "3602445600": [
+    550.0,
+    "2026-12-18",
+    "2026-12-18",
+    "XFX Speedster Radeon RX 6800 XT 319"
+   ],
+   "3602542815": [
+    580.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Grafikkarte RX 6800 XT"
    ]
   },
   "RX 7800 XT": {
@@ -31146,6 +31424,12 @@
     "2026-12-16",
     "AMD Radeon RX 7800 XT Sapphire Nitro+"
    ],
+   "3600376188": [
+    700.0,
+    "2026-12-18",
+    "2026-12-18",
+    "AMD Sapphire Pure Radeon RX 7800 XT weiß"
+   ],
    "3600408606": [
     450.0,
     "2026-12-16",
@@ -31199,6 +31483,18 @@
     "2026-12-18",
     "2026-12-18",
     "XFX RX 7800 XT AMD Radeon 16GB Grafikkarte Wasser Wakü"
+   ],
+   "3602345298": [
+    699.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sapphire Nitro+ Radeon RX 7800XT OC 16GB wie RTX 4070, 5060Ti"
+   ],
+   "3602370718": [
+    550.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Rx 7800 xt neuwertig"
    ]
   },
   "Raspberry Pi 5 16GB": {
@@ -32970,7 +33266,7 @@
     "AMD Ryzen 7 7800X3D – Neu & Bulk, AM5"
    ],
    "3598371912": [
-    230.0,
+    215.0,
     "2026-12-18",
     "2026-12-14",
     "AMD Ryzen 7 7800X3D Prozessor"
@@ -33064,6 +33360,18 @@
     "2026-12-18",
     "2026-12-18",
     "Ryzen 7 7800x3d"
+   ],
+   "3602406972": [
+    180.0,
+    "2026-12-18",
+    "2026-12-18",
+    "AMD RYZEN 7 7800X3D"
+   ],
+   "3602512830": [
+    220.0,
+    "2026-12-18",
+    "2026-12-18",
+    "AMD Ryzen 7 7800X3D AM5 Prozessor"
    ]
   },
   "Ryzen 7 9800X3D": {
@@ -33339,7 +33647,7 @@
    ],
    "3584187366": [
     350.0,
-    "2026-12-13",
+    "2026-12-18",
     "2026-11-27",
     "AMD Ryzen 7 9800X3D – Prozessor CPU"
    ],
@@ -33363,7 +33671,7 @@
    ],
    "3586397585": [
     365.0,
-    "2026-12-13",
+    "2026-12-18",
     "2026-11-29",
     "AMD Ryzen 7 9800X3D - OVP & Rechnung"
    ],
@@ -33375,7 +33683,7 @@
    ],
    "3587296534": [
     350.0,
-    "2026-12-14",
+    "2026-12-18",
     "2026-12-01",
     "AMD Ryzen 7 9800X3D"
    ],
@@ -33902,6 +34210,18 @@
     "2026-12-18",
     "2026-12-16",
     "SSD 2TB - WD SN570 , Samsung 970 Evo Plus, 860 m2 Sata"
+   ],
+   "3602409588": [
+    200.0,
+    "2026-12-18",
+    "2026-12-18",
+    "SSD 2TB - WD SN570 , Samsung 970 Evo Plus, 860 m2 Sata"
+   ],
+   "3602561444": [
+    269.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Samsung 970 EVO Plus 2 TB NVMe SSD M.2 MZ-V7S2T0BW"
    ]
   },
   "Samsung 990 Pro 2TB": {
@@ -34756,6 +35076,24 @@
     "2026-12-18",
     "2026-12-18",
     "Samsung 990 PRO 2 TB NVMe SSD – PCIe 4.0 / unbenutzt"
+   ],
+   "3602403843": [
+    330.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Samsung 990 PRO 2TB mit Heatsink – NEU & OVP"
+   ],
+   "3602540858": [
+    250.0,
+    "2026-12-18",
+    "2026-12-18",
+    "**Samsung 990 PRO 2TB NVMe SSD – Neuwertig**"
+   ],
+   "3602546070": [
+    300.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Samsung 990 Pro 2TB SSD mit Kühlkörper"
    ]
   },
   "Samsung PM983 1.92TB": {},
@@ -35596,6 +35934,12 @@
     "2026-12-18",
     "2026-12-16",
     "Seagate IronWolf 4TB NAS HDD ST4000VN008"
+   ],
+   "3602595951": [
+    195.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Synology DS118 NAS inkl. 4 TB Seagate IronWolf Festplatte – OVP"
    ]
   },
   "Seagate IronWolf 8TB": {
@@ -37292,6 +37636,12 @@
     "2026-12-18",
     "2026-12-16",
     "Synology DS220+ DiskStation NAS + RAM Erweiterung auf 10GB"
+   ],
+   "3602393123": [
+    299.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Synology DiskStation DS220+ NAS (2-Bay, 6 GB RAM, zurückgesetzt)"
    ]
   },
   "Synology DS220j": {
@@ -38322,6 +38672,12 @@
     "2026-12-18",
     "2026-12-17",
     "Lenovo ThinkPad T14 Gen 2 – Intel Core i5 11. Generation"
+   ],
+   "3602502776": [
+    295.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Lenovo ThinkPad T14 Gen 2 | Ryzen 5 PRO 5650U | 16GB"
    ]
   },
   "ThinkPad T14 Gen 3": {
@@ -38428,7 +38784,7 @@
     "Lenovo ThinkPad T14 Gen3 Core i7-1260P 2,1Ghz 24Gb-Ram 512Gb-SSD"
    ],
    "3584533281": [
-    519.0,
+    539.0,
     "2026-12-18",
     "2026-11-28",
     "Lenovo Thinkpad T14 Gen 3 - 512 GB NVMe 16 GB RAM & Rechnung"
@@ -38524,7 +38880,7 @@
     "Lenovo ThinkPad T14 Gen 3 | 14\" | i7-1255U | 16 GB RAM 512 GB SSD"
    ],
    "3599103352": [
-    670.0,
+    665.0,
     "2026-12-18",
     "2026-12-14",
     "ThinkPad T14 Gen 3 (G3) | i7-1260P | 32GB | 512GB | LTE | TOP✅"
@@ -38540,6 +38896,12 @@
     "2026-12-18",
     "2026-12-17",
     "Lenovo ThinkPad T14 Gen3 im Top Zustand, 16 GB RAM, 1 TB SSD..."
+   ],
+   "3602334436": [
+    449.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Lenovo ThinkPad T14 Gen 3 | Ryzen 7 PRO 6850U | 16 GB | 512 GB"
    ]
   },
   "ThinkPad X1 Carbon Gen 10": {
@@ -38668,6 +39030,12 @@
     "2026-12-16",
     "2026-12-14",
     "Lenovo ThinkPad X1 Carbon Gen 10, i5-1235U, 16GB RAM,  512GB, LTE"
+   ],
+   "3602311503": [
+    525.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Lenovo ThinkPad X1 Carbon Gen 10 inkl. Original-Netzteil"
    ]
   },
   "ThinkPad X1 Carbon Gen 9": {
@@ -39062,7 +39430,7 @@
    ],
    "3518703037": [
     200.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-21",
     "SSD 2TB für Playstation 5 WD_BLACK SN850X NVMe Heatsink Gen4"
    ],
@@ -39559,6 +39927,12 @@
     "2026-12-17",
     "2026-12-17",
     "WD Red Plus 4TB NAS-Festplatte – CMR 13.052 Std"
+   ],
+   "3602482754": [
+    190.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Western Digital WD Red Plus 4TB NAS HDD neu & OVP"
    ]
   },
   "WD Red Plus 8TB": {
@@ -39656,7 +40030,7 @@
     240.0,
     "2026-12-18",
     "2026-12-18",
-    "Western Digital WD Red Plus 8TB NAS Festplatte WD80EFBX"
+    "WD Red Plus 8TB NAS Festplatte WD80EFBX CMR 3,5\" SATA"
    ]
   },
   "Weller WE1010": {
