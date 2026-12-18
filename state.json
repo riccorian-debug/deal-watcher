@@ -998,6 +998,7 @@
   "3601696896": "2026-12-17",
   "3601817981": "2026-12-17",
   "3601844591": "2026-12-17",
+  "3601896221": "2026-12-18",
   "3601979137": "2026-12-17",
   "3601980453": "2026-12-17",
   "3601984286": "2026-12-17",
@@ -1005,12 +1006,50 @@
   "3602092817": "2026-12-18",
   "3602120459": "2026-12-18",
   "3602178310": "2026-12-18",
+  "3602211328": "2026-12-18",
+  "3602251891": "2026-12-18",
   "3602351176": "2026-12-18",
-  "3602572029": "2026-12-18"
+  "3602564485": "2026-12-18",
+  "3602572029": "2026-12-18",
+  "3602603248": "2026-12-18",
+  "3602639584": "2026-12-18",
+  "3602641344": "2026-12-18",
+  "3602642395": "2026-12-18",
+  "3602675465": "2026-12-18",
+  "3602694325": "2026-12-18"
  },
- "laeufe": 471,
- "letzter_lauf": "2026-12-18T17:49:08",
- "offen": {},
+ "laeufe": 472,
+ "letzter_lauf": "2026-12-18T22:15:15",
+ "offen": {
+  "3602248961": {
+   "bis": "2026-12-21",
+   "datum": "",
+   "direct": false,
+   "gesuch": false,
+   "id": "3602248961",
+   "kategorie": "notebooks",
+   "ort": "04129 Eutritzsch",
+   "query": "Konvolut Business-Laptops",
+   "ship": true,
+   "title": "95x Laptoptastaturen Dell Acer Lenovo Notebook keyboard Konvolut",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/95x-laptoptastaturen-dell-acer-lenovo-notebook-keyboard-konvolut/3602248961-278-4261",
+   "vb": false
+  },
+  "3602333917": {
+   "bis": "2026-12-21",
+   "datum": "",
+   "direct": false,
+   "gesuch": false,
+   "id": "3602333917",
+   "kategorie": "notebooks",
+   "ort": "93173 Wenzenbach",
+   "query": "Konvolut Business-Laptops",
+   "ship": true,
+   "title": "Konvolut 9 Laptops Samsung Acer HP … USB-C, USB 3",
+   "url": "https://www.kleinanzeigen.de/s-anzeige/konvolut-9-laptops-samsung-acer-hp-usb-c-usb-3/3602333917-278-5777",
+   "vb": true
+  }
+ },
  "pools": {
   "Arduino/ESP32 Starter-Set": {
    "3555348498": [
@@ -2771,19 +2810,19 @@
    ],
    "3598006997": [
     199.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "Hynix DDR4 RDIMM PC4-2933Y 32 GB Kit (4x 8 GB), RAM, ECC"
    ],
    "3598018898": [
     199.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "Micron DDR4 RDIMM PC4-2933Y 32GB Kit (4x 8GB), RAM, ECC"
    ],
    "3598111122": [
     50.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "SK hynix Arbeitsspeicher RAM R-DIMM ECC DDR4 HMA82GR7AFR8N 32GB"
    ],
@@ -2795,13 +2834,13 @@
    ],
    "3599114225": [
     129.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "32GB (2x 16GB) Micron DDR4-2933 ECC RDIMM Server RAM"
    ],
    "3599314205": [
     200.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "32GB Hynix DDR4 ECC RDIMM 3200 Server RAM"
    ],
@@ -2813,7 +2852,7 @@
    ],
    "3600136175": [
     100.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "32GB Wintec DDR4 2400 ECC Server RAM 4x8GB RDIMM"
    ],
@@ -2831,7 +2870,7 @@
    ],
    "3601149729": [
     129.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "32GB HPE Micron DDR4-2933 ECC RDIMM 2x16GB PC4-2933Y Server RAM"
    ],
@@ -2846,6 +2885,42 @@
     "2026-12-17",
     "2026-12-17",
     "32GB (2x16GB) Samsung DDR4 ECC RDIMM"
+   ],
+   "3602038739": [
+    89.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32 GB (2 x 16 GB) Samsung DDR4-2133 ECC RDIMM getestet"
+   ],
+   "3602069799": [
+    85.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32GB - Arbeitsspeicher 2x16GB Micron DDR4-2666 ECC RDIMM 2Rx8"
+   ],
+   "3602418256": [
+    199.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32GB (2x16GB) Micron DDR4-3200 ECC RDIMM Server RAM"
+   ],
+   "3602419070": [
+    199.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32GB (2x16GB) SK hynix DDR4-3200 ECC RDIMM Server RAM"
+   ],
+   "3602547541": [
+    79.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32 GB (2×16 GB) Samsung DDR4-2400 ECC Registered RDIMM Server-RAM"
+   ],
+   "3602599614": [
+    200.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32GB (4x8GB) SK Hynix DDR4-3200 ECC RDIMM Server RAM"
    ]
   },
   "DDR4 ECC RDIMM 64GB": {
@@ -4817,7 +4892,7 @@
     500.0,
     "2026-12-18",
     "2026-12-18",
-    "Kingston FURY 32GB (2x16GB) DDR5-6000 CL36 Hynix RGB RAM"
+    "Kingston FURY 32GB (2x16GB) DDR5-6000 CL36 Hynix RGB RAM in OVP"
    ],
    "3602486423": [
     440.0,
@@ -4830,6 +4905,24 @@
     "2026-12-18",
     "2026-12-18",
     "G.Skill Trident Z5 Neo 32GB (2x16GB) DDR5-6000 CL36 AMD EXPO RAM"
+   ],
+   "3602675465": [
+    240.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Corsair Vengeance RGB DDR5 RAM 32GB (2x16GB) 6000MHz"
+   ],
+   "3602733560": [
+    500.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32gb ddr5 CL30 6000mts RAM"
+   ],
+   "3602744621": [
+    460.0,
+    "2026-12-18",
+    "2026-12-18",
+    "G.SKILL Ripjaws S5 DDR5 6000 MHz 32GB (2x16GB) CL36 XMP/EXPO"
    ]
   },
   "DDR5 ECC RDIMM 32GB": {},
@@ -5434,21 +5527,15 @@
   "Dell UltraSharp U2722D": {
    "3511921163": [
     205.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-23",
     "Dell UltraSharp U2722D – 27 Zoll QHD IPS Monitor #1"
    ],
    "3511936378": [
     205.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-23",
     "Dell UltraSharp U2722D – 27 Zoll QHD IPS Monitor #2"
-   ],
-   "3519304078": [
-    85.0,
-    "2026-11-17",
-    "2026-10-23",
-    "Dell U2722D Monitor 27 Zoll"
    ],
    "3528398403": [
     329.0,
@@ -5488,7 +5575,7 @@
    ],
    "3572623145": [
     300.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-16",
     "Dell UltraSharp U2722D-27 Zoll QHD- Kratzerfei- Top Zustand"
    ],
@@ -5500,7 +5587,7 @@
    ],
    "3578186980": [
     185.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-21",
     "Dell U2722D - Monitor, IPS, >2k(!), HDMI, Widescreen, top"
    ],
@@ -5524,7 +5611,7 @@
    ],
    "3597289556": [
     195.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "Dell UltraSharp U2722D – 27\" QHD IPS Monitor (2560 x 1440) – top"
    ],
@@ -5532,6 +5619,12 @@
     130.0,
     "2026-12-17",
     "2026-12-17",
+    "Dell UltraSharp U2722D Monitor Display | 27-Zoll Monitor | 2023"
+   ],
+   "3602241785": [
+    130.0,
+    "2026-12-18",
+    "2026-12-18",
     "Dell UltraSharp U2722D Monitor Display | 27-Zoll Monitor | 2023"
    ]
   },
@@ -5560,18 +5653,6 @@
     "2026-10-23",
     "Dell U2723QE Monitor 27 Zoll 4K"
    ],
-   "3553869741": [
-    280.0,
-    "2026-11-17",
-    "2026-10-27",
-    "Dell UltraSharp U2723QE 27 Zoll 4K Monitor (inkl. OVP) [1/2]"
-   ],
-   "3553872922": [
-    280.0,
-    "2026-11-17",
-    "2026-10-27",
-    "Dell UltraSharp U2723QE 27 Zoll 4K Monitor (inkl. OVP) [2/2]"
-   ],
    "3558153645": [
     195.0,
     "2026-12-04",
@@ -5580,13 +5661,13 @@
    ],
    "3568491532": [
     350.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-12",
     "Dell UltraSharp U2723QE 27\" 4K Monitor mit USB-C Hub (90W Charge)"
    ],
    "3568567195": [
     350.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-12",
     "Dell Ultrasharp U2723QE 27 Zoll 4k"
    ],
@@ -5595,12 +5676,6 @@
     "2026-11-25",
     "2026-11-16",
     "Dell UltraSharp U2723QE – 27 Zoll 4K USB-C Monitor"
-   ],
-   "3574408235": [
-    349.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Dell Ultrasharp U2723QE - 4K IPS Black, USB-C 90w"
    ],
    "3580915734": [
     269.0,
@@ -5640,7 +5715,7 @@
    ],
    "3601730906": [
     300.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Dell U2723QE UltraSharp USB-C Monitor"
    ]
@@ -7599,6 +7674,12 @@
     "2026-12-18",
     "2026-12-18",
     "Transcend 16GB DDR4 3200 MHz SO-DIMM Notebook RAM – Top Zustand"
+   ],
+   "3602642395": [
+    55.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Samsung 16GB DDR4 RAM – 3200 MHz – SO-DIMM – Notebook"
    ]
   },
   "EliteBook RAM 32GB SO-DIMM": {
@@ -8695,7 +8776,7 @@
     "Samsung 32GB RAM Kit (2x16GB) DDR4 3200MHz SO-DIMM"
    ],
    "3602211328": [
-    130.0,
+    120.0,
     "2026-12-18",
     "2026-12-18",
     "32GB RAM Kit (2x 16GB) Samsung DDR4 SODIMM 3200MHz"
@@ -8723,6 +8804,30 @@
     "2026-12-18",
     "2026-12-18",
     "Kit SK Hynix 32GB DDR4-3200MHz SO-DIMM, 2 mal 16GB"
+   ],
+   "3602623905": [
+    165.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Shenzhen Wodposit Electronics 32GB (2x16GB) SODIMM DDR4-3200 CL22"
+   ],
+   "3602625504": [
+    165.0,
+    "2026-12-18",
+    "2026-12-18",
+    "ADATA Premier 32GB (2x16GB) SODIMM DDR4-3200 CL22"
+   ],
+   "3602639584": [
+    110.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32 GB SK hynix DDR4 RAM – 2×16 GB – 3200 MHz – SO-DIMM – Notebook"
+   ],
+   "3602641344": [
+    110.0,
+    "2026-12-18",
+    "2026-12-18",
+    "32 GB Samsung DDR4 RAM – 2×16 GB – 3200 MHz – SO-DIMM – Notebook"
    ]
   },
   "EliteBook ohne SSD/Netzteil": {},
@@ -8732,18 +8837,6 @@
     "2026-11-22",
     "2026-11-22",
     "Fluke Messgeräte-Set – Fluke 117 und Fluke 323 – Top Zustand!"
-   ],
-   "3571683889": [
-    199.0,
-    "2026-11-17",
-    "2026-11-15",
-    "Fluke 117 Multimeter"
-   ],
-   "3573800535": [
-    190.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Fluke 117 Multimeter"
    ],
    "3586464847": [
     149.0,
@@ -8765,13 +8858,13 @@
    ],
    "3600405216": [
     195.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "Fluke 117 Hand-Multimeter digital CAT III 600V"
    ],
    "3600812681": [
-    185.0,
-    "2026-12-17",
+    184.0,
+    "2026-12-18",
     "2026-12-16",
     "Fluke 117 Multimeter"
    ]
@@ -8779,19 +8872,19 @@
   "Fluke 87V Multimeter": {
    "3477392551": [
     380.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-23",
     "Fluke 87V True RMS Digitalmultimeter – Profi-Messgerät"
    ],
    "3537326281": [
     370.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-23",
     "Multimeter Fluke 87 V, mit Zubehör, neuwertig"
    ],
    "3553846312": [
     315.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-27",
     "Fluke 87 V Industriemultimeter DigitalMultimeter Profi Messgerät"
    ],
@@ -8803,13 +8896,13 @@
    ],
    "3561273235": [
     350.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-15",
     "fluke 87 v, 87 5, neuwertig, Multimeter"
    ],
    "3566195192": [
     349.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-09",
     "Fluke 87V True RMS Multimeter – inklusive Temperatursensor"
    ],
@@ -8880,7 +8973,7 @@
   "HP Thunderbolt Dock G4": {
    "3346336073": [
     135.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-23",
     "HP Thunderbolt Dock G4 – Dockingstation (B-Ware)"
    ],
@@ -8896,12 +8989,6 @@
     "2026-10-23",
     "HP Inc. Thunderbolt Dock G4"
    ],
-   "3546211036": [
-    74.0,
-    "2026-11-17",
-    "2026-10-23",
-    "HP Thunderbolt Dock 280W G4 + Netzteil HSN-IX03 Kombinationskabel"
-   ],
    "3546973139": [
     85.0,
     "2026-12-10",
@@ -8914,12 +9001,6 @@
     "2026-10-23",
     "HP Thunderbolt Dock 280W G4 mit Netzteil, HSN-IX03"
    ],
-   "3549117504": [
-    90.0,
-    "2026-11-17",
-    "2026-10-23",
-    "Dockingstation HP Thunderbolt Dock 120W G4 – NEU & OVP"
-   ],
    "3549547068": [
     80.0,
     "2026-12-14",
@@ -8931,12 +9012,6 @@
     "2026-12-12",
     "2026-10-24",
     "HP Thunderbolt Dock 120W G4 – Neu & OVP (Originalverpackung)"
-   ],
-   "3553881493": [
-    60.0,
-    "2026-11-17",
-    "2026-10-27",
-    "HP Thunderbolt Dock G4 mit 280W-Netzteil+ Split Cable. Dockingsta"
    ],
    "3557038739": [
     118.0,
@@ -8955,12 +9030,6 @@
     "2026-12-12",
     "2026-11-04",
     "HP Thunderbolt Dock G4 280W NEU"
-   ],
-   "3562767941": [
-    75.0,
-    "2026-11-17",
-    "2026-11-05",
-    "HP Thunderbolt Dock G4 120W Dockingstation mit Netzteil und Kabel"
    ],
    "3562949984": [
     65.0,
@@ -9009,12 +9078,6 @@
     "2026-11-29",
     "2026-11-08",
     "HP Thunderbolt Dock G4 mit 120W Netzteil"
-   ],
-   "3566588119": [
-    99.0,
-    "2026-11-17",
-    "2026-11-09",
-    "HP Thunderbolt Dock 120W G4 incl. Versand!"
    ],
    "3567356008": [
     75.0,
@@ -9120,13 +9183,13 @@
    ],
    "3586048627": [
     180.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-01",
     "HP Thunderbolt Dock 280W G4"
    ],
    "3587223664": [
     110.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-01",
     "HP Thunderbolt Dock G4 120W - Neu & unbenutzt"
    ],
@@ -9144,13 +9207,13 @@
    ],
    "3591550162": [
     139.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-06",
     "HP Thunderbolt Dock G4 120W Dockingstation - NEU & OVP!"
    ],
    "3593430358": [
     100.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-08",
     "HP Thunderbolt Dock G4 280W Netzteil TB4 HSN-IX03 DP HDMI LAN"
    ],
@@ -9168,31 +9231,31 @@
    ],
    "3595512101": [
     90.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "HP Thunderbolt Dock 280W G4 Dockingstation  , sehr guter Zustand"
    ],
    "3595606557": [
     79.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "HP Thunderbolt Dock 280W G4 - Dockingstation"
    ],
    "3595782920": [
     80.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "HP Thunderbolt Dock G4 280 W mit Kombistecker und OVP"
    ],
    "3596277899": [
     100.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "HP Thunderbolt Dock G4 280W inkl. Netzteil (Set 1)"
    ],
    "3596285755": [
     100.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "HP Thunderbolt Dock G4 280W inkl. Netzteil (Set 2)"
    ],
@@ -9204,25 +9267,25 @@
    ],
    "3597723552": [
     75.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "HP G4 280W Dock Dockingstation Thunderbolt"
    ],
    "3597847627": [
     50.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "HP Thunderbolt Dock G4"
    ],
    "3598530863": [
     99.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "HP Thunderbolt Dock G4 280W NEU"
    ],
    "3598698470": [
     70.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "HP Thunderbolt 4 Dock G4 280W"
    ],
@@ -9234,7 +9297,7 @@
    ],
    "3598764249": [
     70.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "HP Thunderbolt Dock G4 280W – Dockingstation inkl. Netzteil"
    ],
@@ -9245,52 +9308,58 @@
     "HP Thunderbolt Dock 120W G4, inkl. zusätzl. langes USB-C-Kabel."
    ],
    "3599390663": [
-    80.0,
-    "2026-12-17",
+    70.0,
+    "2026-12-18",
     "2026-12-14",
     "HP Thunderbolt Dock 280W G4 (HSN-IX03) Dockingstation Combo-Kabel"
    ],
    "3600133215": [
     60.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "HP Thunderbolt Dock G4 (120W) Dockingstation"
    ],
    "3601138280": [
     70.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "HP Thunderbolt Dockingstation 280W Dock G4"
    ],
    "3601273079": [
     63.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "HP Thunderbolt Dock G4 120 W"
    ],
    "3601284329": [
     160.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "HP Thunderbolt Dock G4 Dockingstation USB-C 280W"
    ],
    "3601490188": [
     110.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "HP Thunderbolt Dock G4 inkl. 120W Netzteil | Dockingstation"
    ],
    "3601591547": [
     200.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "HP Thunderbolt Dock G4 – 120 W – Original Netzteil"
    ],
    "3601948813": [
     90.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "★HP Thunderbolt Dock G4 280W Netzteil TB4 HSN-IX03 DP HDMI LAN★"
+   ],
+   "3602336196": [
+    105.0,
+    "2026-12-18",
+    "2026-12-18",
+    "HP Thunderbolt Dock G4 280W NEU"
    ]
   },
   "Home Assistant Green/Yellow": {
@@ -9721,7 +9790,7 @@
     "Intel core i7 14700k"
    ],
    "3556868442": [
-    370.0,
+    350.0,
     "2026-12-18",
     "2026-10-30",
     "Neu Intel I7-14700K Gaming und Originalverpackt"
@@ -10834,12 +10903,6 @@
    ]
   },
   "Konvolut Business-Laptops": {
-   "3568588034": [
-    40.0,
-    "2026-11-17",
-    "2026-11-12",
-    "3 Dell Lenovo Thinkpad Laptop Konvolut"
-   ],
    "3570125308": [
     295.0,
     "2026-11-21",
@@ -10926,19 +10989,19 @@
    ],
    "3598522753": [
     75.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "IT-neuwertiges hp-Konvolut - Notverkauf-Sonderpreis wg. Auflösung"
    ],
    "3599177222": [
     250.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "3 Laptops ASUS Acer Lenovo Notebook Paket Konvolut i3 i5 SSD"
    ],
    "3599581617": [
     300.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "4er Laptop-Konvolut Dell Latitude 5300 2-in-1E5450 E6430 i7 E6410"
    ],
@@ -10950,21 +11013,45 @@
    ],
    "3601350831": [
     170.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Titel: 15x Business Laptops - HP + Fujitsu - Konvolut für Händler"
    ],
    "3601455822": [
     230.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "11× Laptop Notebook Konvolut  - i3,i5,i7 - HP/Acer/Terra"
+   ],
+   "3602248961": [
+    295.0,
+    "2026-12-18",
+    "2026-12-18",
+    "95x Laptoptastaturen Dell Acer Lenovo Notebook keyboard Konvolut"
+   ],
+   "3602333917": [
+    229.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Konvolut 9 Laptops Samsung Acer HP … USB-C, USB 3"
+   ],
+   "3602629806": [
+    149.0,
+    "2026-12-18",
+    "2026-12-18",
+    "6 Lenovo ThinkPad Notebooks - gebrauchtes Konvolut"
+   ],
+   "3602644789": [
+    40.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Lenovo Konvolut 2x Laptop T410; Dock; DVD; Mainboard"
    ]
   },
   "Konvolut RAM DDR4/DDR5": {
    "3411403880": [
     10.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-23",
     "ADATA 2GB SODIMM DDR4 2400 RAM Arbeitsspeicher Riegel Konvolut"
    ],
@@ -10988,7 +11075,7 @@
    ],
    "3598474770": [
     25.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "Arbeitsspeicher Konvolut, 10 Riegel: DDR3 (2GB/4GB) + DDR4 4GB"
    ],
@@ -11002,21 +11089,15 @@
   "Konvolut SSD/Festplatten": {
    "2392961056": [
     20.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-23",
     "SATA III Kabel Konvolut intern HDD SSD Datenkabel gerade - winkel"
    ],
    "3509296097": [
     15.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-04",
     "Großes SATA Kabel Konvolut – HDD SSD PC – verschiedene Kabel"
-   ],
-   "3548465372": [
-    10.0,
-    "2026-11-17",
-    "2026-10-31",
-    "Samsung SSD Konvolut | 120GB – 500GB"
    ],
    "3553514645": [
     30.0,
@@ -11026,7 +11107,7 @@
    ],
    "3557129001": [
     28.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-10-31",
     "Samsung SSD Konvolut | 250GB"
    ],
@@ -11062,7 +11143,7 @@
    ],
    "3583625895": [
     28.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-27",
     "9x SSD Konvolut – 240 GB / 250 GB / 256 GB"
    ],
@@ -11074,21 +11155,27 @@
    ],
    "3585626872": [
     55.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-29",
     "SSD Festplatten Konvolut 500GB 256GB"
    ],
    "3595729482": [
     13.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "Elektronik-Konvolut WLAN Repeater, SSD, DECT-Telefone, Kabel etc"
    ],
    "3601670829": [
     10.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Konvolut ddr4 und m2 ssd 256 Intel"
+   ],
+   "3602694325": [
+    25.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Lenovo ThinkPad Konvolut: DVD-Brenner + 3× HDD/SSD-Adapter"
    ]
   },
   "Labornetzteil 30V 5A": {
@@ -11622,12 +11709,6 @@
     "2026-10-24",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock + 135W Netzteil"
    ],
-   "3551478878": [
-    145.0,
-    "2026-11-17",
-    "2026-10-25",
-    "Lenovo ThinkPad Thunderbolt 4 Dock + 300W und 170W Netzteil"
-   ],
    "3551672874": [
     190.0,
     "2026-11-29",
@@ -11750,7 +11831,7 @@
    ],
    "3577679442": [
     135.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-21",
     "Lenovo ThinkPad Thunderbolt 4 Workstation Dock 300W - NEU - OVP"
    ],
@@ -11762,7 +11843,7 @@
    ],
    "3578115249": [
     150.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-21",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock (40B0) + Netzteil"
    ],
@@ -11774,7 +11855,7 @@
    ],
    "3579902664": [
     99.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-25",
     "Lenovo ThinkPad Thunderbolt 4 Workstation Dock 40B0 mit Netzteil"
    ],
@@ -11810,13 +11891,13 @@
    ],
    "3584141869": [
     115.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-11-27",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock Typ 40B0"
    ],
    "3584418811": [
     90.0,
-    "2026-12-10",
+    "2026-12-18",
     "2026-12-08",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock 40B0 DK2131"
    ],
@@ -11852,7 +11933,7 @@
    ],
    "3587192320": [
     225.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-01",
     "Lenovo ThinkPad Thunderbolt 4 Workstation Dock 135W"
    ],
@@ -11870,13 +11951,13 @@
    ],
    "3589447011": [
     135.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-04",
     "Lenovo Thunderbolt 4 Dock 40B0 mit 300W Workstation Netzteil"
    ],
    "3589521275": [
     95.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-04",
     "Lenovo ThinkPad Thunderbolt 4 Dock mit Original-Netzteil"
    ],
@@ -11906,7 +11987,7 @@
    ],
    "3590820178": [
     170.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-05",
     "Lenovo Universal Thunderbolt 4 Smart Dock"
    ],
@@ -11924,7 +12005,7 @@
    ],
    "3591838368": [
     150.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-06",
     "Lenovo ThinkPad Thunderbolt 4 Workstation Dock + 300W Netzteil"
    ],
@@ -11942,7 +12023,7 @@
    ],
    "3593129099": [
     90.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-08",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock 40B0"
    ],
@@ -11954,31 +12035,31 @@
    ],
    "3596554837": [
     200.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "Lenovo ThinkPad Thunderbolt 4 Universal Dock (40B00135EU) *Neu*"
    ],
    "3596645925": [
     99.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock"
    ],
    "3597171659": [
     99.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock 40B0 135 W, TB-Kabel"
    ],
    "3597263276": [
     150.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "Lenovo Thinkpad Thunderbolt 4 Dock 300Watt NT"
    ],
    "3597356318": [
     90.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock mit Kabeln"
    ],
@@ -11990,25 +12071,25 @@
    ],
    "3597593711": [
     150.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "Lenovo ThinkPad Thunderbolt 4 Dock 230W"
    ],
    "3598846433": [
     95.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "Lenovo ThinkPad Thunderbolt 4 Dock mit Original-Netzteil"
    ],
    "3598996428": [
     160.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "Lenovo ThinkPad Thunderbolt 4 Smart Dock G2 40BE0135EU"
    ],
    "3599244580": [
     179.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-14",
     "Lenovo ThinkPad Thunderbolt 4 Dock DK2131 Neu"
    ],
@@ -12020,7 +12101,7 @@
    ],
    "3600385414": [
     100.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "Lenovo Universal Thunderbolt 4 Dock 40B0"
    ],
@@ -12032,15 +12113,21 @@
    ],
    "3601370341": [
     100.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock 40B0"
    ],
    "3601619767": [
     169.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Lenovo ThinkPad Universal Thunderbolt 4 Dock 40B00135EU | Neu"
+   ],
+   "3602564485": [
+    49.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Docking Station Lenovo ThinkPad Universal Thunderbolt 4 Dock"
    ]
   },
   "Lenovo USB-C Dock Gen 2": {
@@ -17559,6 +17646,60 @@
     "2026-12-18",
     "2026-12-18",
     "Apple MacBook Air 13, M1 (8 GB / 256 GB SSD) Space Grau inkl. OVP"
+   ],
+   "3602619010": [
+    550.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1 – 512 SSD"
+   ],
+   "3602686562": [
+    450.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air 2020 M1 - Silber- 8 GB RAM, 256 GB SSD Akku 95%"
+   ],
+   "3602695899": [
+    385.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1 (2020) | A2337 | 8 GB RAM | 256 GB SSD"
+   ],
+   "3602704951": [
+    550.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1 (2021) - Sehr guter Zustand"
+   ],
+   "3602716619": [
+    465.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M1 2020"
+   ],
+   "3602724288": [
+    450.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1 (2020) | 256 GB | 93 % Akku"
+   ],
+   "3602740221": [
+    469.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1 – 13,3 Zoll – 256 GB – 8 GB RAM"
+   ],
+   "3602748621": [
+    410.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1, 8GB RAM, Space Grau"
+   ],
+   "3602755559": [
+    385.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M1, 256 GB, Space Grau"
    ]
   },
   "MacBook Air M2": {
@@ -20959,7 +21100,7 @@
     "MacBook Air 13,6\" M2 (2022) | 512 GB | 8 GB RAM | OVP | Akku 97%"
    ],
    "3598292574": [
-    850.0,
+    800.0,
     "2026-12-18",
     "2026-12-18",
     "Apple MacBook Air 15,3 Zoll 512GB SSD M2 8GB Mitternacht in sehr"
@@ -21104,7 +21245,7 @@
    ],
    "3600123268": [
     799.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "MacBook Air 15\" M2 (2023) Space Gray, top Zustand, 95% Akku"
    ],
@@ -21581,6 +21722,114 @@
     "2026-12-18",
     "2026-12-18",
     "Apple MacBook Air 15,3 Zoll M2 2023 Mitternacht 256GB 8GB RAM"
+   ],
+   "3602427487": [
+    799.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M2 16 GB RAM 1 TB SSD Mitternacht"
+   ],
+   "3602438842": [
+    780.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M2 15 Zoll 2023 8GB/512GB Midnight Blue"
+   ],
+   "3602456736": [
+    580.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Macbook Air 13“ M2, TOP ZUSTAND"
+   ],
+   "3602489406": [
+    850.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Top MacBook Air M2 15“ • 16GB RAM • 500GB • silber • OVP"
+   ],
+   "3602497831": [
+    700.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M2 256 GB Polarstern | 14 Zyklen | Original Zubehör"
+   ],
+   "3602533821": [
+    650.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M2 2022 – 13,6 Zoll – 256 GB – Midnight"
+   ],
+   "3602572525": [
+    629.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M2 – 13,6 Zoll – 8 GB RAM – 256 GB SSD"
+   ],
+   "3602575994": [
+    800.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air 15 Zoll M2 (2023) 35 Ladezyklen"
+   ],
+   "3602576865": [
+    800.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M2, 2022"
+   ],
+   "3602586280": [
+    870.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Macbook air M2 , 2022"
+   ],
+   "3602619913": [
+    880.0,
+    "2026-12-18",
+    "2026-12-18",
+    "[WIE NEU/OVP] Apple Macbook Air 13 M2 16/256 midnight, Geschenk"
+   ],
+   "3602624590": [
+    600.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M2 (2022) 13,6″ | 8 GB | Mitternacht | US-QWERTY | OV"
+   ],
+   "3602634731": [
+    699.0,
+    "2026-12-18",
+    "2026-12-18",
+    "⭐️ MacBook Air M2 | 16GB RAM | 256GB SSD | 99% Akku ⭐️"
+   ],
+   "3602658874": [
+    600.0,
+    "2026-12-18",
+    "2026-12-18",
+    "MacBook Air M2 13,6\" 8GB/256GB Mitternacht | Akku 100% | Top"
+   ],
+   "3602697096": [
+    619.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M2 2022 – 8/256 GB – Mitternacht + OVP"
+   ],
+   "3602698222": [
+    619.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M2 2022 – 8/256 GB – Mitternacht + OVP"
+   ],
+   "3602727630": [
+    650.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M2 2022 – 8/256 GB – 92 % Akku + OVP"
+   ],
+   "3602752012": [
+    629.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Apple MacBook Air M2 2022 – 8/256 GB – Mitternacht + OVP"
    ]
   },
   "Makita DHP485 Set": {
@@ -23119,6 +23368,12 @@
     "2026-12-18",
     "2026-12-18",
     "INNO3D RTX 3060 Twin X2 12GB Grafikkarte"
+   ],
+   "3602664668": [
+    300.0,
+    "2026-12-18",
+    "2026-12-18",
+    "KFA2 RTX 3060 12GB 1-Click-OC"
    ]
   },
   "RTX 3070": {
@@ -25575,6 +25830,12 @@
     "2026-12-18",
     "2026-12-18",
     "MSI RTX 3070 Gaming X Trio 8GB mit OVP"
+   ],
+   "3602643692": [
+    340.0,
+    "2026-12-18",
+    "2026-12-18",
+    "NVIDIA GeForce RTX 3070 Founders Edition Grafikkarte"
    ]
   },
   "RTX 3080": {
@@ -27217,7 +27478,7 @@
     "GIGABYTE GeForce RTX 3080 TURBO 10G Rev. 1.0 non LHR GV-N3080TURB"
    ],
    "3601151269": [
-    600.0,
+    450.0,
     "2026-12-18",
     "2026-12-16",
     "Geforce RTX 3080 EVGA FTW3 ULTRA"
@@ -27316,7 +27577,19 @@
     440.0,
     "2026-12-18",
     "2026-12-18",
-    "MSI RTX 3080 Gaming X Trio"
+    "MSI RTX 3080 Gaming X Trio 10Gb"
+   ],
+   "3602714127": [
+    499.0,
+    "2026-12-18",
+    "2026-12-18",
+    "NVIDIA GeForce RTX 3080 10GB GDDR6X – geprüft, mit Rechnung"
+   ],
+   "3602718509": [
+    599.0,
+    "2026-12-18",
+    "2026-12-18",
+    "ASUS TUF Gaming GeForce RTX 3080 10GB OC Edition"
    ]
   },
   "RTX 4060 Ti": {
@@ -28015,6 +28288,12 @@
     "2026-12-18",
     "2026-12-18",
     "RTX 4060ti 8GB"
+   ],
+   "3602552398": [
+    500.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Gigabyte GeForce RTX 4060 Ti 8 GB  Sehr guter Zustand"
    ]
   },
   "RTX 4070": {
@@ -28629,6 +28908,12 @@
     "2026-12-18",
     "2026-12-18",
     "RTX 4070 - 12GB VENTUS"
+   ],
+   "3602754235": [
+    599.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Gigabyte GeForce RTX 4070 AERO OC 12GB Weiß / White Grafikkarte"
    ]
   },
   "RTX 4070 Super": {
@@ -29087,6 +29372,12 @@
     "2026-12-18",
     "2026-12-18",
     "Nvidia GeForce rtx 4070 super 12 Gigabyte Speicher zu verkaufen"
+   ],
+   "3602657067": [
+    750.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Palit GeForce RTX 4070 SUPER DUAL 12GB Grafikkarte"
    ]
   },
   "RTX 4070 Ti Super": {
@@ -29289,7 +29580,7 @@
     "RTX 4070 Ti Super OC 16GB"
    ],
    "3601140090": [
-    1100.0,
+    900.0,
     "2026-12-18",
     "2026-12-16",
     "Palit GeForce RTX 4070 Ti SUPER Gamerock Omniblack"
@@ -30267,6 +30558,12 @@
     "2026-12-18",
     "2026-12-18",
     "RTX4080 Super Gaming OC 16G"
+   ],
+   "3602631776": [
+    1199.0,
+    "2026-12-18",
+    "2026-12-18",
+    "KFA2 GeForce RTX 4080 SG 16GB GDDR6X – 1-Click OC – ohne OVP"
    ]
   },
   "RX 6800 XT": {
@@ -30785,6 +31082,12 @@
     "2026-12-18",
     "2026-12-18",
     "Grafikkarte RX 6800 XT"
+   ],
+   "3602756025": [
+    500.0,
+    "2026-12-18",
+    "2026-12-18",
+    "PowerColor Red Dragon AMD Radeon RX 6800 XT Gaming-Grafikkarte mi"
    ]
   },
   "RX 7800 XT": {
@@ -32207,7 +32510,7 @@
    ],
    "3597071937": [
     280.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-12",
     "Rigol DS1054Z Digital-Oszilloskop – 4 Kanäle – 50 MHz – unbenutzt"
    ]
@@ -33293,7 +33596,7 @@
     180.0,
     "2026-12-18",
     "2026-12-14",
-    "AMD Ryzen  7 7800X3D CPU mit kaufbeleg (legit) mit box"
+    "AMD Ryzen  7 7800X3D CPU mit rechnung und mit  originalbox"
    ],
    "3599512687": [
     250.0,
@@ -33368,10 +33671,16 @@
     "AMD RYZEN 7 7800X3D"
    ],
    "3602512830": [
-    220.0,
+    200.0,
     "2026-12-18",
     "2026-12-18",
     "AMD Ryzen 7 7800X3D AM5 Prozessor"
+   ],
+   "3602618716": [
+    220.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Ryzen 7 7800X3D"
    ]
   },
   "Ryzen 7 9800X3D": {
@@ -35492,6 +35801,18 @@
     "2026-12-09",
     "2026-11-27",
     "Seagate 20TB Exos X24 HDD Enterprise / ST20000NM007D"
+   ],
+   "3602750954": [
+    500.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Seagate Exos 20 TB Festplatte ST20000NM007D"
+   ],
+   "3602752779": [
+    500.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Seagate Exos 20 TB Festplatte OOS20000G"
    ]
   },
   "Seagate IronWolf 12TB": {
@@ -35944,7 +36265,7 @@
   },
   "Seagate IronWolf 8TB": {
    "3522186679": [
-    120.0,
+    110.0,
     "2026-12-18",
     "2026-10-18",
     "Seagate Ironwolf 8TB"
@@ -36357,125 +36678,11 @@
     "2026-11-01",
     "Sony WH-1000XM5 – NEUWERTIG – TOP ZUSTAND"
    ],
-   "3570023834": [
-    140.0,
-    "2026-11-17",
-    "2026-11-13",
-    "Sony WH-1000XM5 Noise Cancelling Kopfhörer Over-Ear"
-   ],
-   "3570107927": [
-    180.0,
-    "2026-11-17",
-    "2026-11-13",
-    "Sony WH-1000XM5 Noise Cancelling Kopfhörer"
-   ],
-   "3570209048": [
-    165.0,
-    "2026-11-17",
-    "2026-11-14",
-    "Sony WH-1000XM5 Kopfhörer"
-   ],
-   "3570367783": [
-    150.0,
-    "2026-11-17",
-    "2026-11-14",
-    "Sony WH-1000XM5 Wireless Headphones"
-   ],
-   "3571201522": [
-    180.0,
-    "2026-11-17",
-    "2026-11-15",
-    "Sony WH-1000XM5 inkl. Zubehör (wie neu, schwarz)"
-   ],
-   "3571250468": [
-    150.0,
-    "2026-11-17",
-    "2026-11-15",
-    "Sony WH-1000XM5"
-   ],
-   "3571335216": [
-    170.0,
-    "2026-11-17",
-    "2026-11-15",
-    "Sony WH-1000XM5 kabellose Noise-Cancelling-Kopfhörer schwarz"
-   ],
-   "3571682226": [
-    142.0,
-    "2026-11-17",
-    "2026-11-15",
-    "Sony WH1000XM5 Over Ear Headphones - 04/2026 - Wie neu!"
-   ],
-   "3572092762": [
-    175.0,
-    "2026-11-17",
-    "2026-11-15",
-    "Sony WH-1000XM5 Schwarz Kopfhörer"
-   ],
-   "3573337924": [
-    160.0,
-    "2026-11-17",
-    "2026-11-16",
-    "Sony WH-1000XM5 Over-Ear-Kopfhörer in Schwarz"
-   ],
-   "3573488308": [
-    120.0,
-    "2026-11-17",
-    "2026-11-16",
-    "Sony Kopfhörer Wh-1000xm5"
-   ],
-   "3573753254": [
-    95.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Sony WH-1000XM5 Kopfhörer - Smoky Pink"
-   ],
-   "3573774224": [
-    160.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Sony WH-1000 XM5"
-   ],
    "3573864399": [
     169.0,
     "2026-12-17",
     "2026-11-17",
     "Sony I WH-1000XM5 I Kopfhörer I NEU"
-   ],
-   "3573892032": [
-    135.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Sony WH-1000XM5 Kopfhörer Schwarz mit Zubehör"
-   ],
-   "3573978540": [
-    180.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Sony WH-1000XM5 Bluetooth-Kopfhörer Schwarz Neu"
-   ],
-   "3574182837": [
-    110.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Sony WH-1000XM5 Noise-Cancelling Kopfhörer"
-   ],
-   "3574188918": [
-    190.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Sony WH-1000XM5 kabellose Kopfhörer mit Noise Cancelling 250 neu"
-   ],
-   "3574354426": [
-    140.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Sony WH-1000XM5 – sehr guter Zustand"
-   ],
-   "3574807173": [
-    150.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Sony WH-1000XM5 Bluetooth Kopfhörer Black - Noise Cancelling"
    ],
    "3576094799": [
     180.0,
@@ -37433,69 +37640,129 @@
    ],
    "3601256701": [
     140.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-16",
     "Sony WH-1000XM5 Kopfhörer in Schwarz"
    ],
    "3601303038": [
     155.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Sony WH-1000XM5 Top Erhalten"
    ],
    "3601371524": [
     105.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Sony WH-1000XM5 Kopfhörer - Schwarz - Top Zustand"
    ],
    "3601423255": [
     170.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "sony wh-1000xm5"
    ],
    "3601428810": [
     170.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Wie neu! Sony WH-1000 XM5 schwarz Over-Ear Noice Cancelling"
    ],
    "3601540129": [
     150.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Sony WH-1000XM5 Kopfhörer"
    ],
    "3601626637": [
     150.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Sony WH 1000 XM5"
    ],
    "3601669788": [
-    175.0,
-    "2026-12-17",
+    165.0,
+    "2026-12-18",
     "2026-12-17",
     "Sony WH-1000XM5 Bluetooth ANC Kopfhörer Schwarz - wie neu, OVP"
    ],
    "3601697657": [
     175.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Sony Kopfhörer WH-1000XM5  — Beige/Weiß"
    ],
    "3601848692": [
     140.0,
-    "2026-12-17",
+    "2026-12-18",
     "2026-12-17",
     "Sony WH-1000XM5 wie neu"
    ],
    "3601896221": [
-    120.0,
-    "2026-12-17",
+    100.0,
+    "2026-12-18",
     "2026-12-17",
     "Sony WH-1000XM5"
+   ],
+   "3602031256": [
+    120.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sony wh-1000xm5 Kopfhörer"
+   ],
+   "3602107771": [
+    170.0,
+    "2026-12-18",
+    "2026-12-18",
+    "SONY WH-1000XM5 Noise Cancelling Over-ear Kopfhörer schwarz"
+   ],
+   "3602174163": [
+    165.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sony Kopfhörer WH-1000XM5"
+   ],
+   "3602251891": [
+    110.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sony WH-1000XM5 - Over-Ear Kopfhörer mit Gebrauchsspuren"
+   ],
+   "3602296828": [
+    150.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sony WH 1000 XM5"
+   ],
+   "3602365300": [
+    190.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sony WH-1000XM5"
+   ],
+   "3602368745": [
+    140.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Vintage Sony Kopfhörer WH-1000XM5"
+   ],
+   "3602509352": [
+    125.0,
+    "2026-12-18",
+    "2026-12-18",
+    "SONY WH-1000XM5 Kopfhörer kabellos"
+   ],
+   "3602710166": [
+    165.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sony WH-1000XM5 Kopfhörer NEUWERTIG"
+   ],
+   "3602758669": [
+    175.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Sony WH-1000XM5 Hi-Res Audio Bluetooth Kopfhörer 08/2027 Garantie"
    ]
   },
   "Synology DS220+": {
@@ -37854,6 +38121,12 @@
     "2026-12-18",
     "2026-12-16",
     "Synology DiskStation DS220j – 2-Bay NAS, ohne Festplatten"
+   ],
+   "3602603248": [
+    90.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Synology DS220j NAS-Server in OVP mit Zubehör Ohne Festplatten"
    ]
   },
   "Synology DS920+": {
@@ -38674,7 +38947,7 @@
     "Lenovo ThinkPad T14 Gen 2 – Intel Core i5 11. Generation"
    ],
    "3602502776": [
-    295.0,
+    290.0,
     "2026-12-18",
     "2026-12-18",
     "Lenovo ThinkPad T14 Gen 2 | Ryzen 5 PRO 5650U | 16GB"
@@ -38902,6 +39175,12 @@
     "2026-12-18",
     "2026-12-18",
     "Lenovo ThinkPad T14 Gen 3 | Ryzen 7 PRO 6850U | 16 GB | 512 GB"
+   ],
+   "3602720950": [
+    450.0,
+    "2026-12-18",
+    "2026-12-18",
+    "Lenovo ThinkPad T14 Gen 3 | Intel core i7 + Netzteil"
    ]
   },
   "ThinkPad X1 Carbon Gen 10": {
@@ -39337,6 +39616,12 @@
     325.0,
     "2026-12-16",
     "2026-12-16",
+    "Thinkpad Carbon X1 9.gen G9"
+   ],
+   "3599802586": [
+    325.0,
+    "2026-12-18",
+    "2026-12-18",
     "Thinkpad Carbon X1 9.gen G9"
    ],
    "3600024684": [
@@ -40009,10 +40294,10 @@
     "8TB Festplatte WD Red Plus - NAS    WD80EFPX 3.5\" unbenutzt"
    ],
    "3595654140": [
-    322.0,
+    300.0,
     "2026-12-18",
     "2026-12-11",
-    "WD RED PLUS 8TB, Neu, verschweißt in OVP"
+    "WD RED PLUS 8TB, Neu ! Weihnachtsrabatt ! bis 25.12.2026"
    ],
    "3601247011": [
     250.0,
@@ -40051,12 +40336,6 @@
     "2026-12-01",
     "2026-11-12",
     "Weller WE1010 Lötstation"
-   ],
-   "3574940011": [
-    105.0,
-    "2026-11-17",
-    "2026-11-17",
-    "Weller we 1010"
    ],
    "3575053582": [
     100.0,
