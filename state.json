@@ -1035,8 +1035,8 @@
   "3603387688": "2026-12-19",
   "3603452398": "2026-12-19"
  },
- "laeufe": 475,
- "letzter_lauf": "2026-12-19T19:58:58",
+ "laeufe": 476,
+ "letzter_lauf": "2026-12-19T23:13:34",
  "offen": {},
  "pools": {
   "Arduino/ESP32 Starter-Set": {
@@ -5019,6 +5019,18 @@
     "2026-12-19",
     "2026-12-19",
     "TeamGroup T Force 32Gb DDR5 6000MHz 1x32 RAM"
+   ],
+   "3603632793": [
+    500.0,
+    "2026-12-19",
+    "2026-12-19",
+    "32GB Corsair Vengeance RGB 6000MT/s CL36-36-36-76 DDR5 Top"
+   ],
+   "3603637645": [
+    420.0,
+    "2026-12-19",
+    "2026-12-19",
+    "G.SKILL Trident Z5 Neo RGB 32GB Kit (2x16GB) DDR5-6000 CL36 EXPO"
    ]
   },
   "DDR5 ECC RDIMM 32GB": {},
@@ -7818,6 +7830,12 @@
     "2026-12-19",
     "2026-12-19",
     "Samsung 16 GB DDR4-3200 SO-DIMM Arbeitsspeicher M471A2K43EB1-CWE"
+   ],
+   "3603617974": [
+    85.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Kingston 16 GB DDR4-3200 SO-DIMM RAM – NEU & OVP"
    ]
   },
   "EliteBook RAM 32GB SO-DIMM": {
@@ -18054,6 +18072,30 @@
     "2026-12-19",
     "2026-12-19",
     "MacBook Air M1 13 Zoll - 16 Ram - 1 Tb ssd"
+   ],
+   "3603582343": [
+    450.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Macbook Air M1"
+   ],
+   "3603615543": [
+    350.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Macbook Air M1 256GB 8RAM"
+   ],
+   "3603629549": [
+    400.0,
+    "2026-12-19",
+    "2026-12-19",
+    "MacBook Air M1"
+   ],
+   "3603634521": [
+    449.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Apple MacBook Air M1 (2020) – Voll funktionsfähig"
    ]
   },
   "MacBook Air M2": {
@@ -22304,6 +22346,24 @@
     "2026-12-19",
     "2026-12-19",
     "Apple MacBook Air 2022 13\" M2"
+   ],
+   "3603585465": [
+    680.0,
+    "2026-12-19",
+    "2026-12-19",
+    "MacBook Air 2022 M2, 16GB RAM, 256GB SSD, Midnight"
+   ],
+   "3603609716": [
+    700.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Macbook Air M2 13,6\" - 8C CPU/8GB RAM/265GB Speicher"
+   ],
+   "3603612590": [
+    700.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Apple MacBook Air M2 8GB Ram 256 GB SSD"
    ]
   },
   "Makita DHP485 Set": {
@@ -23527,7 +23587,7 @@
    ],
    "3596089332": [
     350.0,
-    "2026-12-17",
+    "2026-12-19",
     "2026-12-17",
     "GeForce RTX 3060 1-CLICK OC 12GB Grafikkarte"
    ],
@@ -26346,6 +26406,12 @@
     "2026-12-19",
     "2026-12-19",
     "RTX 3070 8GB"
+   ],
+   "3603603245": [
+    299.0,
+    "2026-12-19",
+    "2026-12-19",
+    "ZOTAC RTX 3070 Twin Edge OC White 8GB non-LHR getestet"
    ]
   },
   "RTX 3080": {
@@ -28816,6 +28882,30 @@
     "2026-12-19",
     "2026-12-19",
     "MSI nVidia RTX 4060ti - Ventus 3x"
+   ],
+   "3603575118": [
+    430.0,
+    "2026-12-19",
+    "2026-12-19",
+    "MSI GeForce RTX 4060 Ti Ventus 2X Black 16G OC – 16GB VRAM"
+   ],
+   "3603601072": [
+    380.0,
+    "2026-12-19",
+    "2026-12-19",
+    "RTX 4060ti MSI Ventus Black OC Dual Fan"
+   ],
+   "3603602773": [
+    500.0,
+    "2026-12-19",
+    "2026-12-19",
+    "GeForce RTX 4060 Ti AERO White"
+   ],
+   "3603627340": [
+    360.0,
+    "2026-12-19",
+    "2026-12-19",
+    "MSI GeForce RTX 4060 Ti Ventus 2X Black 8G OC (8GB GDDR6)"
    ]
   },
   "RTX 4070": {
@@ -29878,7 +29968,7 @@
     "Nvidia GeForce rtx 4070 super 12 Gigabyte Speicher zu verkaufen"
    ],
    "3602657067": [
-    750.0,
+    700.0,
     "2026-12-19",
     "2026-12-18",
     "Palit GeForce RTX 4070 SUPER DUAL 12GB Grafikkarte"
@@ -30084,7 +30174,7 @@
     "MSI GeForce RTX 4070 TI SUPER VENTUS 3X OC"
    ],
    "3600847344": [
-    950.0,
+    935.0,
     "2026-12-19",
     "2026-12-16",
     "RTX 4070 Ti Super OC 16GB"
@@ -31068,6 +31158,18 @@
     "2026-12-19",
     "2026-12-19",
     "GeForce RTX™ 4080 SUPER AERO OC 16G"
+   ],
+   "3603575473": [
+    1350.0,
+    "2026-12-19",
+    "2026-12-19",
+    "GeForce RTX 4080 Super MSI Gaming X Slim 16GB VRAM"
+   ],
+   "3603617719": [
+    1150.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Nvidia Gainward RTX 4080 Super Panther OC 16GB"
    ]
   },
   "RX 6800 XT": {
@@ -33941,8 +34043,8 @@
     "AMD Ryzen 7 7800X3D Gaming Prozessor (Sockel AM5) – Top Zustand"
    ],
    "3594516497": [
-    230.0,
-    "2026-12-14",
+    210.0,
+    "2026-12-19",
     "2026-12-09",
     "AMD Ryzen 7 7800X3D Prozessor"
    ],
@@ -33966,7 +34068,7 @@
    ],
    "3595119640": [
     260.0,
-    "2026-12-17",
+    "2026-12-19",
     "2026-12-10",
     "Ryzen 7 7800 X3D, CPU, Neu"
    ],
@@ -34817,6 +34919,12 @@
     "2026-12-19",
     "2026-12-19",
     "AMD Ryzen 7 9800X3D boxed"
+   ],
+   "3603598888": [
+    329.0,
+    "2026-12-19",
+    "2026-12-19",
+    "AMD Ryzen 7 9800X3D  OVP,Rechnung FESTPREIS! KEIN VERSAND!"
    ]
   },
   "Samsung 970 Evo Plus 2TB": {
@@ -38556,7 +38664,7 @@
   "Synology DS220j": {
    "3364022627": [
     250.0,
-    "2026-12-18",
+    "2026-12-19",
     "2026-10-18",
     "Synology Diskstation DS220j NEU Unbenutzt und verpackt NAS Server"
    ],
@@ -38857,7 +38965,7 @@
     "Synology NAS DS 920+ mit 8 GB und Festplatten"
    ],
    "3598968539": [
-    445.0,
+    435.0,
     "2026-12-19",
     "2026-12-14",
     "Synology DiskStation DS920+ NAS (8GB RAM)"
@@ -39571,7 +39679,7 @@
     "Lenovo ThinkPad T14 Gen 2 – Intel Core i5 11. Generation"
    ],
    "3602502776": [
-    280.0,
+    275.0,
     "2026-12-19",
     "2026-12-18",
     "Lenovo ThinkPad T14 Gen 2 | Ryzen 5 PRO 5650U | 16GB"
@@ -39581,6 +39689,12 @@
     "2026-12-19",
     "2026-12-19",
     "Lenovo ThinkPad T14 Gen 2,"
+   ],
+   "3603577564": [
+    260.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Lenovo Thinkpad T14 Gen 2, Ryzen 5 PRO 5650U, 16/256GB"
    ]
   },
   "ThinkPad T14 Gen 3": {
@@ -39933,6 +40047,12 @@
     "2026-12-19",
     "2026-12-18",
     "Lenovo ThinkPad X1 Carbon Gen 10 inkl. Original-Netzteil"
+   ],
+   "3603641717": [
+    585.0,
+    "2026-12-19",
+    "2026-12-19",
+    "Lenovo ThinkPad X1 Carbon Gen 10 | i7 | 16 GB RAM | 500 GB SSD"
    ]
   },
   "ThinkPad X1 Carbon Gen 9": {
@@ -40656,7 +40776,7 @@
     "WD Black SN850X 2TB M.2 NVMe SSD PCIe 4.0 – 100% Zustand"
    ],
    "3601274857": [
-    260.0,
+    240.0,
     "2026-12-19",
     "2026-12-17",
     "WD Black SN850X M.2 NVMe SSD 2 TB"
@@ -40918,13 +41038,13 @@
     "WD RED PLUS 8TB, Neu ! Weihnachtsrabatt ! bis 25.12.2026"
    ],
    "3601247011": [
-    250.0,
+    235.0,
     "2026-12-19",
     "2026-12-16",
     "Western Digital Red Plus 8TB WD80EFZZ,NX HA510"
    ],
    "3601250590": [
-    255.0,
+    235.0,
     "2026-12-19",
     "2026-12-16",
     "Western Digital Red Plus 8TB WD80EFBX ,NX HA570"
