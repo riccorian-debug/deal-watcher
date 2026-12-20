@@ -1047,10 +1047,11 @@
   "3604135666": "2026-12-20",
   "3604302378": "2026-12-20",
   "3604493037": "2026-12-20",
-  "3604573764": "2026-12-20"
+  "3604573764": "2026-12-20",
+  "3604660220": "2026-12-20"
  },
- "laeufe": 479,
- "letzter_lauf": "2026-12-20T20:14:47",
+ "laeufe": 480,
+ "letzter_lauf": "2026-12-20T23:43:43",
  "offen": {},
  "pools": {
   "Arduino/ESP32 Starter-Set": {
@@ -5129,6 +5130,12 @@
     "2026-12-20",
     "2026-12-20",
     "CORSAIR VENGEANCE 32GB 2x16GB DDR5 6000 CL38 White CMK32GX5M2D600"
+   ],
+   "3604638937": [
+    450.0,
+    "2026-12-20",
+    "2026-12-20",
+    "2x 16 GB = 32 GB Patriot Viper Venom DDR5-6000 CL 30 XMP AMD EXPO"
    ]
   },
   "DDR5 ECC RDIMM 32GB": {},
@@ -7988,6 +7995,12 @@
     "2026-12-20",
     "2026-12-20",
     "Samsung 16GB DDR4 3200 SO-DIMM"
+   ],
+   "3604660220": [
+    50.0,
+    "2026-12-20",
+    "2026-12-20",
+    "16 GB DDR4 SODIMM 3200 MHZ 1 X Riegel"
    ]
   },
   "EliteBook RAM 32GB SO-DIMM": {
@@ -9166,6 +9179,18 @@
     "2026-12-20",
     "2026-12-20",
     "Unbenutzter Crucial 32GB DDR4-3200 SO-DIMM RAM NEU"
+   ],
+   "3604618859": [
+    130.0,
+    "2026-12-20",
+    "2026-12-20",
+    "32GB (2x16GB) SK hynix DDR4-3200 SO-DIMM RAM 2Rx8 Kit"
+   ],
+   "3604643038": [
+    175.0,
+    "2026-12-20",
+    "2026-12-20",
+    "32GB Samsung DDR4 3200 SODIMM (M474A4G43AB1-CWE)"
    ]
   },
   "EliteBook ohne SSD/Netzteil": {},
@@ -9930,6 +9955,12 @@
     "2026-12-20",
     "2026-12-19",
     "Intel Core i5-13600K Prozessor - Neu & OVP"
+   ],
+   "3604693036": [
+    175.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Intel I5-13600K OVP"
    ]
   },
   "Intel i7-12700K": {
@@ -18555,6 +18586,12 @@
     "2026-12-20",
     "Apple MacBook Air in Space Grau M1 2020"
    ],
+   "3604488860": [
+    389.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Macbook Air M1"
+   ],
    "3604497142": [
     470.0,
     "2026-12-20",
@@ -18568,7 +18605,7 @@
     "Apple MacBook Air M1, 16GB RAM, 256GB SSD"
    ],
    "3604537539": [
-    550.0,
+    500.0,
     "2026-12-20",
     "2026-12-20",
     "Apple Mac Book Air 2020 M1"
@@ -18578,6 +18615,36 @@
     "2026-12-20",
     "2026-12-20",
     "Macbook Air M1 2020"
+   ],
+   "3604645922": [
+    400.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Apple MacBook Air 13\" - M1 8 GB / 256 GB SSD  Silber"
+   ],
+   "3604649918": [
+    400.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Apple Macbook Air M1"
+   ],
+   "3604671419": [
+    396.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Apple MacBook Air M1 Space Grey"
+   ],
+   "3604683253": [
+    420.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Apple MacBook Air M1 2020, 8GB RAM, 512GB SSD, Space Grau"
+   ],
+   "3604704957": [
+    450.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Apple MacBook Air M1 2020 Rosé Gold"
    ]
   },
   "MacBook Air M2": {
@@ -21348,8 +21415,8 @@
     "Apple MacBook Air M2 (2022) – inkl. OVP, Netzteil, Kabel & Beleg"
    ],
    "3594046619": [
-    650.0,
-    "2026-12-09",
+    600.0,
+    "2026-12-20",
     "2026-12-08",
     "MacBook Air 13,6 Zoll M2 Chip Mitternacht | sehr guter Zustand"
    ],
@@ -23056,6 +23123,30 @@
     "2026-12-20",
     "2026-12-20",
     "MacBook Air 2023 M2"
+   ],
+   "3604651304": [
+    725.0,
+    "2026-12-20",
+    "2026-12-20",
+    "MacBook Air 15 Zoll M2 8gb, 256gb/100% Akku.Top Zustand/100"
+   ],
+   "3604659565": [
+    649.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Apple MacBook Air M2 | 92 % Akku | OVP | Sehr gepflegt | 13,6″"
+   ],
+   "3604660591": [
+    655.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Apple MacBook Air M2 Midnight | Nur 123 Ladezyklen | OVP | TOP"
+   ],
+   "3604673860": [
+    690.0,
+    "2026-12-20",
+    "2026-12-20",
+    "MacBook Air M2 | 13 Zoll | 16 GB RAM | 512 GB SSD | Mitternacht"
    ]
   },
   "Makita DHP485 Set": {
@@ -27146,6 +27237,24 @@
     "2026-12-20",
     "2026-12-20",
     "Gigabyte AORUS GeForce RTX 3070 MASTER 8GB GDDR6 | Händler | OVP"
+   ],
+   "3604620575": [
+    340.0,
+    "2026-12-20",
+    "2026-12-20",
+    "MSI GeForce RTX 3070 Gaming X Trio 8GB – kaum benutzt mit OVP"
+   ],
+   "3604671194": [
+    350.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Rtx 3070 OC Gaming"
+   ],
+   "3604695427": [
+    340.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Gigabyte GeForce RTX 3070 Gaming OC 8G – Top Zustand & getestet"
    ]
   },
   "RTX 3080": {
@@ -28896,7 +29005,7 @@
     "NVIDIA GeForce RTX 3080 10GB"
    ],
    "3604217391": [
-    600.0,
+    500.0,
     "2026-12-20",
     "2026-12-20",
     "MSI RTX 3080 10GB Wassergekühlt"
@@ -28924,6 +29033,12 @@
     "2026-12-20",
     "2026-12-20",
     "Gigabyte GeForce RTX 3080 Gaming OC 10GB | Händler | OVP"
+   ],
+   "3604616822": [
+    600.0,
+    "2026-12-20",
+    "2026-12-20",
+    "RTX 3080 Vision OC - weiß - einwandfrei"
    ]
   },
   "RTX 4060 Ti": {
@@ -30752,7 +30867,7 @@
     "Nvidia rtx 4070 TI Super 16GB"
    ],
    "3574253026": [
-    1100.0,
+    1075.0,
     "2026-12-20",
     "2026-12-14",
     "ASUS Dual GeForce RTX 4070 Ti SUPER OC Edition 16GB GDDR6X"
@@ -30930,6 +31045,12 @@
     "2026-12-20",
     "2026-12-19",
     "16GB VRAM RTX 4070TI SUPER Zotac Solid REFLEX 2 DLSS 5 AD102"
+   ],
+   "3604675030": [
+    1100.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Gigabyte GeForce RTX 4070 Ti SUPER Windforce OC 16G"
    ]
   },
   "RTX 4080": {
@@ -31858,7 +31979,7 @@
     "MSI RTX 4080 Super Grafikkarte 16GB DDR6"
    ],
    "3602028757": [
-    1000.0,
+    1200.0,
     "2026-12-20",
     "2026-12-18",
     "Gigabyte NVIDIA GeForce RTX 4080 Eagle OC 16GB GDDR6X PCI-Express"
@@ -31910,6 +32031,12 @@
     "2026-12-20",
     "2026-12-20",
     "RTX 4080 Trinity Black 16 GB"
+   ],
+   "3604701413": [
+    1500.0,
+    "2026-12-20",
+    "2026-12-20",
+    "MSI Suprim X RTX 4080 Super 16GB GDDR6X"
    ]
   },
   "RX 6800 XT": {
@@ -33168,6 +33295,24 @@
     "2026-12-20",
     "2026-12-20",
     "AMD Sapphire Pure Radeon RX 7800 XT"
+   ],
+   "3604617661": [
+    700.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Sapphire Nitro+ Radeon RX 7800 XT 16 GB GDDR6"
+   ],
+   "3604661576": [
+    629.0,
+    "2026-12-20",
+    "2026-12-20",
+    "GIGABYTE Radeon RX 7800 XT GAMING OC, 16GB GDDR6 VRAM, OVP"
+   ],
+   "3604702706": [
+    600.0,
+    "2026-12-20",
+    "2026-12-20",
+    "ASUS TUF Gaming Radeon RX 7800 XT 16GB"
    ]
   },
   "Raspberry Pi 5 16GB": {
@@ -34269,6 +34414,12 @@
     "2026-12-19",
     "2026-12-19",
     "AMD Ryzen 7 5800X3D"
+   ],
+   "3604622410": [
+    330.0,
+    "2026-12-20",
+    "2026-12-20",
+    "AMD Ryzen 7 5800X3D 3,40GHz AM4 Prozessor (100-100000651POF) 10th"
    ]
   },
   "Ryzen 7 7800X3D": {
@@ -35428,7 +35579,7 @@
    ],
    "3586397585": [
     365.0,
-    "2026-12-19",
+    "2026-12-20",
     "2026-11-29",
     "AMD Ryzen 7 9800X3D - OVP & Rechnung"
    ],
@@ -35446,7 +35597,7 @@
    ],
    "3587912761": [
     350.0,
-    "2026-12-19",
+    "2026-12-20",
     "2026-12-02",
     "AMD Ryzen 7 9800X3D Tray Prozessor"
    ],
@@ -35773,6 +35924,12 @@
     "2026-12-20",
     "2026-12-20",
     "AMD Ryzen 7 9800X3D Cpu 2 Wochen alt Rechnung Garantie"
+   ],
+   "3604700431": [
+    320.0,
+    "2026-12-20",
+    "2026-12-20",
+    "AMD Ryzen 7 9800X3D – TOP Zustand | OVP & Rechnung"
    ]
   },
   "Samsung 970 Evo Plus 2TB": {
@@ -36780,6 +36937,12 @@
     "2026-12-16",
     "Samsung 990 PRO 2TB M.2 NVMe SSD PCIe 4.0 – 7.450 MBs Top Zustand"
    ],
+   "3600734479": [
+    350.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Samsung 990Pro 2TB nicht ausgepackt, original versiegelt."
+   ],
    "3600880015": [
     350.0,
     "2026-12-19",
@@ -37385,7 +37548,7 @@
     "NEU, RECERTIFIED: Seagate IronWolf 12TB ST12000VN0008"
    ],
    "3604469953": [
-    245.0,
+    300.0,
     "2026-12-20",
     "2026-12-20",
     "Seagate IronWolf 12TB NAS Festplatte (ST12000VN0007)"
@@ -41271,7 +41434,7 @@
     "Lenovo ThinkPad X1 Carbon Gen 9 – i7, 16 GB RAM, 512 GB SSD"
    ],
    "3601773176": [
-    600.0,
+    580.0,
     "2026-12-20",
     "2026-12-17",
     "Lenovo ThinkPad X1 Carbon Gen 9, SSD, 16GB neu, inkl. Maus"
@@ -41870,6 +42033,12 @@
     "2026-12-20",
     "2026-12-20",
     "Western Digital WD Red Plus 4 TB NAS Festplatte 3,5 Zoll"
+   ],
+   "3604681780": [
+    135.0,
+    "2026-12-20",
+    "2026-12-20",
+    "Western Digital WD Red Plus 4TB NAS Festplatte"
    ]
   },
   "WD Red Plus 8TB": {
