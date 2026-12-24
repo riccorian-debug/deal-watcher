@@ -1039,6 +1039,7 @@
   "3603386723": "2026-12-19",
   "3603387688": "2026-12-19",
   "3603452398": "2026-12-19",
+  "3603593453": "2026-12-24",
   "3603747363": "2026-12-20",
   "3603806898": "2026-12-20",
   "3603821714": "2026-12-20",
@@ -1077,73 +1078,23 @@
   "3605952354": "2026-12-23",
   "3606013301": "2026-12-22",
   "3606107906": "2026-12-23",
+  "3606187683": "2026-12-24",
   "3606231606": "2026-12-24",
   "3606247092": "2026-12-24",
   "3606268435": "2026-12-23",
   "3606278970": "2026-12-24",
   "3606400973": "2026-12-24",
   "3606425003": "2026-12-24",
-  "3606577034": "2026-12-24"
+  "3606577034": "2026-12-24",
+  "3606634318": "2026-12-24",
+  "3606706551": "2026-12-24",
+  "3606880474": "2026-12-24",
+  "3606902080": "2026-12-24",
+  "3606909482": "2026-12-24"
  },
- "laeufe": 487,
- "letzter_lauf": "2026-12-24T12:41:47",
+ "laeufe": 488,
+ "letzter_lauf": "2026-12-24T19:39:01",
  "offen": {
-  "3602333917": {
-   "bis": "2026-12-27",
-   "datum": "",
-   "direct": false,
-   "gesuch": false,
-   "id": "3602333917",
-   "kategorie": "notebooks",
-   "ort": "93173 Wenzenbach",
-   "query": "Konvolut Business-Laptops",
-   "ship": true,
-   "title": "Konvolut 9 Laptops Samsung Acer HP … USB-C, USB 3",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/konvolut-9-laptops-samsung-acer-hp-usb-c-usb-3/3602333917-278-5777",
-   "vb": true
-  },
-  "3603593453": {
-   "bis": "2026-12-27",
-   "datum": "",
-   "direct": false,
-   "gesuch": false,
-   "id": "3603593453",
-   "kategorie": "pc-zubehoer",
-   "ort": "45881 Gelsenkirchen",
-   "query": "Konvolut RAM DDR4/DDR5",
-   "ship": true,
-   "title": "Konvolut Corsair RAM Arbeitsspeicher DDR3 & DDR4",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/konvolut-corsair-ram-arbeitsspeicher-ddr3-ddr4/3603593453-225-1008",
-   "vb": true
-  },
-  "3604683122": {
-   "bis": "2026-12-27",
-   "datum": "",
-   "direct": false,
-   "gesuch": false,
-   "id": "3604683122",
-   "kategorie": "pc-zubehoer",
-   "ort": "53842 Troisdorf",
-   "query": "Konvolut RAM DDR4/DDR5",
-   "ship": true,
-   "title": "16GB RAM Konvolut Samsung DDR3 DDR4 PC Laptop iMac",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/16gb-ram-konvolut-samsung-ddr3-ddr4-pc-laptop-imac/3604683122-225-1799",
-   "vb": true
-  },
-  "3605704663": {
-   "bis": "2026-12-27",
-   "datum": "",
-   "direct": false,
-   "gesuch": false,
-   "id": "3605704663",
-   "kategorie": "notebooks",
-   "ort": "46325 Borken",
-   "query": "Konvolut Business-Laptops",
-   "ship": true,
-   "title": "Lenovo Konvolut 2x Laptop T410; Dock; DVD; Mainboard",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/lenovo-konvolut-2x-laptop-t410-dock-dvd-mainboard/3605704663-278-1324",
-   "vb": false
-  },
   "3605924325": {
    "bis": "2026-12-27",
    "datum": "",
@@ -1156,20 +1107,6 @@
    "ship": true,
    "title": "6 Lenovo HP Dell Laptop Notebook Konvolut",
    "url": "https://www.kleinanzeigen.de/s-anzeige/6-lenovo-hp-dell-laptop-notebook-konvolut/3605924325-278-8311",
-   "vb": true
-  },
-  "3606187683": {
-   "bis": "2026-12-27",
-   "datum": "",
-   "direct": true,
-   "gesuch": false,
-   "id": "3606187683",
-   "kategorie": "notebooks",
-   "ort": "71032 Böblingen",
-   "query": "MacBook Air M1",
-   "ship": true,
-   "title": "Apple MacBook Air M1 13 Zoll 8GB RAM 256GB SSD grau",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-macbook-air-m1-13-zoll-8gb-ram-256gb-ssd-grau/3606187683-278-8784",
    "vb": true
   },
   "3606288585": {
@@ -1185,34 +1122,6 @@
    "title": "RAM Konvolut: DDR4 (8GB PC4), DDR3L (8GB PC3L) & Laptop SO-DIMM",
    "url": "https://www.kleinanzeigen.de/s-anzeige/ram-konvolut-ddr4-8gb-pc4-ddr3l-8gb-pc3l-laptop-so-dimm/3606288585-225-5373",
    "vb": true
-  },
-  "3606634318": {
-   "bis": "2026-12-27",
-   "datum": "",
-   "direct": false,
-   "gesuch": false,
-   "id": "3606634318",
-   "kategorie": null,
-   "ort": "99086 Erfurt",
-   "query": "Sony WH-1000XM4/XM5",
-   "ship": true,
-   "title": "Sony WH-1000Xm5 overear kopfhörer.",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/sony-wh-1000xm5-overear-kopfhoerer-/3606634318-172-3750",
-   "vb": false
-  },
-  "3606706551": {
-   "bis": "2026-12-27",
-   "datum": "",
-   "direct": true,
-   "gesuch": false,
-   "id": "3606706551",
-   "kategorie": "notebooks",
-   "ort": "59494 Soest",
-   "query": "MacBook Air M1",
-   "ship": true,
-   "title": "apple mac book air m1 256gb ssd 8gb ram guter zustand",
-   "url": "https://www.kleinanzeigen.de/s-anzeige/apple-mac-book-air-m1-256gb-ssd-8gb-ram-guter-zustand/3606706551-278-1452",
-   "vb": false
   }
  },
  "pools": {
@@ -5220,6 +5129,24 @@
     "2026-12-24",
     "2026-12-24",
     "Crucial DDR5 Pro 32GB (2x16GB) RAM, 6000 MT/s, CL36"
+   ],
+   "3606873000": [
+    500.0,
+    "2026-12-24",
+    "2026-12-24",
+    "DDR5 CL30 RAM Corsair 32GB 2x16 6000MHZ AMD Expo Intel XMP RGB"
+   ],
+   "3606905513": [
+    480.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Corsair Vengeance DDR5 32GB (2x16GB) 6000MHz CL38 NEU Versiegelt"
+   ],
+   "3606992518": [
+    320.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Corsair Vengeance RGB DDR5 32GB (2x16GB) 6000MHz CL30"
    ]
   },
   "DDR5 ECC RDIMM 32GB": {},
@@ -8055,6 +7982,18 @@
     "2026-12-24",
     "2026-12-24",
     "2x G.Skill Ripjaws DDR4 3200MHz 16GB SO-DIMM RAM"
+   ],
+   "3606951886": [
+    65.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Samsung 16GB DDR4-3200 SO-DIMM RAM Arbeitsspeicher für Laptop"
+   ],
+   "3606998802": [
+    100.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Kingston 16 GB DDR4-3200 SO-DIMM Laptop Arbeitsspeicher NEU & OVP"
    ]
   },
   "EliteBook RAM 32GB SO-DIMM": {
@@ -9173,6 +9112,12 @@
     "2026-12-24",
     "2026-12-24",
     "32 GB DDR4-3200 SODIMM"
+   ],
+   "3606909927": [
+    150.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Samsung 32GB PC4-3200 DDR4 SODIMM"
    ]
   },
   "EliteBook ohne SSD/Netzteil": {},
@@ -17706,7 +17651,7 @@
    ],
    "3604086372": [
     649.0,
-    "2026-12-22",
+    "2026-12-24",
     "2026-12-22",
     "Apple MacBook Air 13,3” M1 16GB 512GB 92% Akku Magic Mouse OVP"
    ],
@@ -18351,6 +18296,60 @@
     "2026-12-24",
     "2026-12-24",
     "Apple MacBook Air M1 13 Zoll – 8 GB RAM / 256 GB SSD"
+   ],
+   "3606886084": [
+    410.0,
+    "2026-12-24",
+    "2026-12-24",
+    "MacBook Air 13“ M1 8GB RAM 256GB SSD nur 99 Ladezyklen"
+   ],
+   "3606889315": [
+    475.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air M1, 8GB RAM, 256GB SSD"
+   ],
+   "3606902080": [
+    355.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air 13 Zoll – M1 – 2020 -Gold – voll funktionsfähig"
+   ],
+   "3606929945": [
+    250.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air M1 (2020) 8 GB 256GB voll funktionsfähig"
+   ],
+   "3606930071": [
+    400.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air M1 13 Zoll – 8 GB RAM / 512 GB SSD"
+   ],
+   "3606965872": [
+    415.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air 13\" M1 (2020) Space Grau, 8GB/256GB, 100% Akku"
+   ],
+   "3606970636": [
+    430.0,
+    "2026-12-24",
+    "2026-12-24",
+    "MacBook Air 13 M1 95% Akku/ Top Zustand"
+   ],
+   "3606980357": [
+    367.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air 13\" M1 (2020) – Space Grau – 96 % Akku 56 Zykl."
+   ],
+   "3606999628": [
+    630.0,
+    "2026-12-24",
+    "2026-12-24",
+    "MacBook Air m1 16gb/512gb/top Zustand/Akku 95%"
    ]
   },
   "MacBook Air M2": {
@@ -18433,8 +18432,8 @@
     "Laptop Apple MacBook Air M2 13.6\" 16GB 512GB AfB Shop Nürnberg"
    ],
    "3574984561": [
-    630.0,
-    "2026-11-29",
+    580.0,
+    "2026-12-24",
     "2026-11-17",
     "MacBook Air M2 (2022) 13,6 Zoll Space Grau 8GB/256GB"
    ],
@@ -18596,7 +18595,7 @@
    ],
    "3581445510": [
     899.0,
-    "2026-11-25",
+    "2026-12-24",
     "2026-11-24",
     "Laptop Apple MacBook Air 13,6\" M2 16GB 512GB AfB Shop Nürnberg"
    ],
@@ -22681,7 +22680,7 @@
     "MacBook Air M2 15 Zoll 8gb 256gb,100% Akku/OVP,Fast Neu"
    ],
    "3606701444": [
-    700.0,
+    630.0,
     "2026-12-24",
     "2026-12-24",
     "Apple MacBook Air M2 (2022), 16 GB,500GB Space Grau"
@@ -22709,6 +22708,48 @@
     "2026-12-24",
     "2026-12-24",
     "Apple MacBook Air 2022 13,6\" Mitternacht M2 8 GB RAM 256 GB SSD"
+   ],
+   "3606875635": [
+    629.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air 13,6\" mit M2-Chip - 8 GB RAM, 256 GB SSD"
+   ],
+   "3606881690": [
+    699.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air M2 – 16 GB RAM – 256 GB SSD – 98 % Akku"
+   ],
+   "3606930596": [
+    890.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air 15\" M2 Silvergrey mit zubehör"
+   ],
+   "3606945481": [
+    649.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Apple MacBook Air M2 (2022) - Top Zustand"
+   ],
+   "3606957567": [
+    699.0,
+    "2026-12-24",
+    "2026-12-24",
+    "MacBook Air M2 13,6\" | 16 GB | 512 GB | Mitternacht"
+   ],
+   "3606962152": [
+    680.0,
+    "2026-12-24",
+    "2026-12-24",
+    "MacBook Air 13\" M2 (Space Grau, 8/256 GB) – top Zustand, Akku 89"
+   ],
+   "3606994930": [
+    650.0,
+    "2026-12-24",
+    "2026-12-24",
+    "MacBook Air m2 13,6“ 8gb 512gb OVP/Akku 97%"
    ]
   },
   "Makita DHP485 Set": {
@@ -26208,7 +26249,7 @@
    ],
    "3603518311": [
     389.0,
-    "2026-12-20",
+    "2026-12-24",
     "2026-12-19",
     "MSI GeForce RTX 3070 Ventus 3X Plus OC 8GB – OVP – Händler"
    ],
@@ -26352,7 +26393,7 @@
    ],
    "3604608061": [
     389.0,
-    "2026-12-21",
+    "2026-12-24",
     "2026-12-20",
     "Gigabyte AORUS GeForce RTX 3070 MASTER 8GB GDDR6 | Händler | OVP"
    ],
@@ -26715,6 +26756,24 @@
     "2026-12-24",
     "2026-12-24",
     "ASUS Dual GeForce RTX 3070 OC Edition 8GB"
+   ],
+   "3606984795": [
+    330.0,
+    "2026-12-24",
+    "2026-12-24",
+    "RTX 3070 GAMING Z TRIO MSI"
+   ],
+   "3606990368": [
+    225.0,
+    "2026-12-24",
+    "2026-12-24",
+    "KFA2 NVIDIA RTX 3070 1-Click OC mit 8 GB GDDR6 VRAM"
+   ],
+   "3606992529": [
+    400.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Msi rtx 3070 suprim super gepflegt"
    ]
   },
   "RTX 3080": {
@@ -28202,7 +28261,7 @@
    ],
    "3603059365": [
     519.0,
-    "2026-12-23",
+    "2026-12-24",
     "2026-12-19",
     "Gainward GeForce RTX 3080 Phantom 10GB GDDR6X | OVP | Händler"
    ],
@@ -28463,6 +28522,30 @@
     "2026-12-24",
     "2026-12-24",
     "Palit GeForce RTX 3080 GamingPro 10GB GDDR6X"
+   ],
+   "3606901224": [
+    480.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Inno3D iChill X4 GeForce RTX 3080 10GB LHR Grafikkarte"
+   ],
+   "3606917185": [
+    450.0,
+    "2026-12-24",
+    "2026-12-24",
+    "NVIDIA GeForce RTX 3080 MSI Gaming X Trio 10GB gebraucht ink. OVP"
+   ],
+   "3606928974": [
+    550.0,
+    "2026-12-24",
+    "2026-12-24",
+    "ASUS TUF Gaming GeForce RTX 3080 OC 10GB"
+   ],
+   "3606962573": [
+    549.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Rtx Gigabyte 3080 12Gb Gaming Oc mit Ovp"
    ]
   },
   "RTX 4060 Ti": {
@@ -29197,6 +29280,18 @@
     "2026-12-24",
     "2026-12-24",
     "MSI GeForce RTX 4060 Ti GAMING X 16GB (Sehr guter Zustand)"
+   ],
+   "3606943666": [
+    349.0,
+    "2026-12-24",
+    "2026-12-24",
+    "GeForce RTX 4060 Ti 8GB Lenovo-OEM Dual"
+   ],
+   "3606954219": [
+    400.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Grafikkarte RTX 4060 TI 8 Gigabyte"
    ]
   },
   "RTX 4070": {
@@ -30156,6 +30251,12 @@
     "2026-12-20",
     "KFA2 GeForce RTX 4070 Super EX Gamer White, Nvidia, 12 GB"
    ],
+   "3605113137": [
+    800.0,
+    "2026-12-24",
+    "2026-12-24",
+    "ASUS Nvidia Geforce RTX 4070 SUPER 12GB"
+   ],
    "3606105170": [
     680.0,
     "2026-12-23",
@@ -30167,6 +30268,12 @@
     "2026-12-24",
     "2026-12-23",
     "ZOTAC GeForce RTX 4070 SUPER GDDR6X Weihnachtsgeschenk"
+   ],
+   "3606909482": [
+    490.0,
+    "2026-12-24",
+    "2026-12-24",
+    "MSI GeForce RTX 4070 Super 12GB Weiß"
    ]
   },
   "RTX 4070 Ti Super": {
@@ -30375,6 +30482,12 @@
     "MSI GeForce RTX 4070 Ti SUPER 16GB Gaming Slim STALKER 2"
    ],
    "3606754684": [
+    899.0,
+    "2026-12-24",
+    "2026-12-24",
+    "ZOTAC Gaming RTX 4070 Ti SUPER SOLID OC 16 GB"
+   ],
+   "3606898812": [
     899.0,
     "2026-12-24",
     "2026-12-24",
@@ -31295,7 +31408,7 @@
     "ASUS RTX 4080 Noctua OC Edition (16GB) | Top Zustand"
    ],
    "3604914927": [
-    1250.0,
+    1100.0,
     "2026-12-24",
     "2026-12-21",
     "PNY GeForce RTX 4080 16GB Verto Triple Fan Grafikkarte"
@@ -31344,7 +31457,7 @@
    ],
    "3605426993": [
     1150.0,
-    "2026-12-23",
+    "2026-12-24",
     "2026-12-22",
     "ASUS TUF Gaming GeForce RTX 4080 OC Grafikkarte"
    ],
@@ -31379,7 +31492,7 @@
     "GeForce RTX 4080, 16GB – gebraucht aber einwandfrei"
    ],
    "3606263902": [
-    1250.0,
+    1200.0,
     "2026-12-24",
     "2026-12-23",
     "Gigabyte GeForce RTX 4080 Super Gaming OC"
@@ -31401,6 +31514,12 @@
     "2026-12-24",
     "2026-12-24",
     "ASUS ProArt RTX 4080 SUPER OC 16GB - OVP + Rechnung + Versand"
+   ],
+   "3606876457": [
+    1200.0,
+    "2026-12-24",
+    "2026-12-24",
+    "ZOTAC GeForce RTX 4080 SUPER Trinity – 16 GB GDDR6X"
    ]
   },
   "RX 6800 XT": {
@@ -32623,6 +32742,12 @@
     "2026-12-24",
     "2026-12-24",
     "AMD RX 7800 xt"
+   ],
+   "3606875350": [
+    649.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Powercolor Radeon RX 7800 XT 16GB GDDR6 Grafikkarte Sehr Gut"
    ]
   },
   "Raspberry Pi 5 16GB": {
@@ -33802,6 +33927,12 @@
     "2026-12-24",
     "2026-12-24",
     "AMD Ryzen 7 5800X3D 3,40GHz AM4"
+   ],
+   "3606900931": [
+    250.0,
+    "2026-12-24",
+    "2026-12-24",
+    "AMD Ryzen 7 5800 x3d Prozessor inkl. OVP AM4"
    ]
   },
   "Ryzen 7 7800X3D": {
@@ -34335,7 +34466,7 @@
    ],
    "3595119640": [
     260.0,
-    "2026-12-23",
+    "2026-12-24",
     "2026-12-10",
     "Ryzen 7 7800 X3D, CPU, Neu"
    ],
@@ -34674,6 +34805,12 @@
     "2026-12-24",
     "2026-12-24",
     "AMD Ryzen 7 7800X3D mit OVP und Rechnung"
+   ],
+   "3606951012": [
+    240.0,
+    "2026-12-24",
+    "2026-12-24",
+    "AMD Ryzen™ 7 7800X3D Prozessor 8C/16T 4,20–5,00Ghz AM5 CPU"
    ]
   },
   "Ryzen 7 9800X3D": {
@@ -35270,6 +35407,12 @@
     "2026-12-24",
     "2026-12-24",
     "AMD Ryzen 7 9800X3D – Top Zustand"
+   ],
+   "3607003874": [
+    300.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Titel: AMD Ryzen 7 9800X3D – Neu & unbenutzt – AM5 Gaming CPU"
    ]
   },
   "Samsung 970 Evo Plus 2TB": {
@@ -36842,6 +36985,12 @@
     "2026-12-19",
     "2026-12-18",
     "Seagate Exos 20 TB Festplatte OOS20000G recertified HDD"
+   ],
+   "3606874353": [
+    500.0,
+    "2026-12-24",
+    "2026-12-24",
+    "DELL Seagate Exos X24 20TB HDD SATA, 7200RPM Enterprise NEU OVP"
    ]
   },
   "Seagate IronWolf 12TB": {
@@ -37041,7 +37190,7 @@
    ],
    "3578022656": [
     139.0,
-    "2026-12-23",
+    "2026-12-24",
     "2026-11-21",
     "Seagate IronWolf 4TB NAS Festplatte ST4000VN008"
    ],
@@ -39400,7 +39549,7 @@
     "Synology NAS DS 920+ mit 8 GB und Festplatten"
    ],
    "3598968539": [
-    420.0,
+    430.0,
     "2026-12-24",
     "2026-12-14",
     "Synology DiskStation DS920+ NAS (8GB RAM)"
@@ -39416,6 +39565,12 @@
     "2026-12-24",
     "2026-12-24",
     "Synology DS920+ | 4 GB RAM | 4-Bay NAS | Sehr guter Zustand"
+   ],
+   "3606983551": [
+    370.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Synology DS920+ NAS Intel 4 Festplatten"
    ]
   },
   "Synology DS923+": {
@@ -39484,6 +39639,12 @@
     "2026-12-24",
     "2026-12-17",
     "Synology DiskStation DS923+ 4-Bay NAS Network Attached Storage"
+   ],
+   "3606880474": [
+    380.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Synology DiskStation DS923+ NAS 32GB RAM - OVP - Restgarantie"
    ]
   },
   "ThinkPad L14 Gen 3": {
@@ -39946,7 +40107,7 @@
     "Lenovo ThinkPad T14 Gen 2 14 FHD i5-1145G7 16 GB 512 GB SSD LTE"
    ],
    "3597542453": [
-    355.0,
+    359.0,
     "2026-12-24",
     "2026-12-12",
     "Lenovo Thinkpad T14 Gen 2 + Rechnung & Gewährleistung"
@@ -40084,7 +40245,7 @@
     "Lenovo ThinkPad T14 Gen 2"
    ],
    "3606616628": [
-    325.0,
+    305.0,
     "2026-12-24",
     "2026-12-24",
     "Lenovo ThinkPad T14 Gen. 2 | 16GB RAM | 512GB | 11Th. | i5"
@@ -40500,6 +40661,12 @@
     "2026-12-24",
     "2026-12-23",
     "Lenovo ThinkPad X1 Carbon Gen 10 14\" i5-1235U 16GB 512GB 5G Win11"
+   ],
+   "3606927584": [
+    600.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Lenovo X1 Carbon Gen 10 i7 512GB NVMe DDR5 32GB LTE TOUCH-DISPLAY"
    ]
   },
   "ThinkPad X1 Carbon Gen 9": {
@@ -40844,6 +41011,12 @@
     "2026-12-24",
     "2026-12-22",
     "Lenovo ThinkPad X1 Carbon Gen 9 - i7-1185G7 - 16GB - 256GB querty"
+   ],
+   "3606991407": [
+    500.0,
+    "2026-12-24",
+    "2026-12-24",
+    "Lenovo ThinkPad X1 Carbon Gen 9 | i5 | 14 Zoll | LTE | SSD"
    ]
   },
   "ThinkPad ohne Netzteil": {},
@@ -41485,7 +41658,7 @@
     "WD Red Plus 8TB NAS Festplatte WD80EFBX CMR 3,5\" SATA"
    ],
    "3604037683": [
-    315.0,
+    305.0,
     "2026-12-24",
     "2026-12-20",
     "2 Festplatten | NAS HDD, WD Red Plus, 8 TB | neu"
