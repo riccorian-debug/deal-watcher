@@ -1092,13 +1092,19 @@
   "3607671717": "2026-12-26",
   "3607703444": "2026-12-26",
   "3607771731": "2026-12-26",
+  "3607808620": "2026-12-27",
   "3607875211": "2026-12-26",
   "3607914572": "2026-12-26",
+  "3608230687": "2026-12-27",
+  "3608388894": "2026-12-27",
   "3608401791": "2026-12-27",
-  "3608452690": "2026-12-27"
+  "3608452690": "2026-12-27",
+  "3608766088": "2026-12-27",
+  "3608850322": "2026-12-27",
+  "3608950470": "2026-12-27"
  },
- "laeufe": 496,
- "letzter_lauf": "2026-12-27T11:59:11",
+ "laeufe": 497,
+ "letzter_lauf": "2026-12-27T18:14:21",
  "offen": {},
  "pools": {
   "Arduino/ESP32 Starter-Set": {
@@ -1145,8 +1151,8 @@
     "Elegoo Starter Kit MEGA Arduino 2560"
    ],
    "3568813062": [
-    39.0,
-    "2026-12-26",
+    33.0,
+    "2026-12-27",
     "2026-11-12",
     "ELEGOO Mega 2560 Most Complete Starter Kit – Arduino, unbenutzt"
    ],
@@ -1158,7 +1164,7 @@
    ],
    "3571367028": [
     30.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-15",
     "Arduino Starter Kit inklusive Arduino"
    ],
@@ -1176,13 +1182,13 @@
    ],
    "3575109264": [
     40.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-21",
     "Arduino Uno r3 Starterkit"
    ],
    "3575889781": [
     30.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-21",
     "Funduino Starter Kit für Arduino - Einsteigerset"
    ],
@@ -1200,19 +1206,19 @@
    ],
    "3579755986": [
     70.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-22",
     "Arduino Starter Kit Level: Beginner EN"
    ],
    "3581262211": [
     35.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-24",
     "official Arduino Uno R3 Starter Kit ,Sensoren, LEDs, OLED,Servo"
    ],
    "3581539933": [
     35.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-28",
     "The Most Complete Starterkit UNO R3 Project mit Arduino, NEU !!"
    ],
@@ -1224,7 +1230,7 @@
    ],
    "3583216076": [
     55.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-28",
     "ELEGOO Arduino Starter-Kit – neuwertig, komplett und unbenutzt"
    ],
@@ -1241,8 +1247,8 @@
     "Elegoo Super Starter Kit für Arduino Uno R3"
    ],
    "3584361776": [
-    27.0,
-    "2026-12-26",
+    23.0,
+    "2026-12-27",
     "2026-11-28",
     "Uno R3 starter kit für Arduino zu verkaufen"
    ],
@@ -1356,13 +1362,13 @@
    ],
    "3596997247": [
     49.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "ELEGOO The Most Complete Starter Kit UNO R3 Project, Arduino"
    ],
    "3597759294": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Arduino Starter-Kit mit Projektbuch und Zubehör"
    ],
@@ -1386,7 +1392,7 @@
    ],
    "3600009681": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Funduino Starter Kit, Arduino-Mikroelektronik, Programmieren"
    ],
@@ -1404,27 +1410,57 @@
    ],
    "3603076802": [
     39.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "ELEGOO UNO R3 Starter Kit Arduino kompatibel mit Zubehör"
    ],
    "3603849490": [
     49.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Original Arduino UNO R3 Starter Kit SunFounder Multimeter NEU"
    ],
    "3605339715": [
     69.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Arduino Starter Kit R4 – UNO R4 WiFi – NEU & unbenutzt – OVP"
    ],
    "3607782102": [
     69.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Arduino Starterkit und umfangreiches Konvolut (viele UNO R3)"
+   ],
+   "3607808620": [
+    20.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Arduino Uno R3 Starter Kit"
+   ],
+   "3608021251": [
+    10.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Miuzei Arduino Ultimate Starter Kit MA17 Elektronik Set"
+   ],
+   "3608127393": [
+    55.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Arduino Starter Kit R4 (Englisch) – Wie neu"
+   ],
+   "3608786994": [
+    15.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Grove Starter Kit für Arduino"
+   ],
+   "3608838820": [
+    80.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Arduino Starter Kit – Originalverpackt & ungeöffnet – Deutsch"
    ]
   },
   "Bosch GBH 18V-26": {
@@ -1490,7 +1526,7 @@
    ],
    "3582431572": [
     149.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-28",
     "Bosch Bohrhammer GBH 18V-26 Professional"
    ],
@@ -1586,13 +1622,13 @@
    ],
    "3592502518": [
     135.0,
-    "2026-12-25",
+    "2026-12-27",
     "2026-12-08",
     "Bosch Professional Blau GBH 18V 26 ink Lboxx Einlage Bohrhammer"
    ],
    "3593140766": [
     115.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "Bosch Akku Bohrhammer GBH 18V 26 Professional 18V"
    ],
@@ -1604,13 +1640,13 @@
    ],
    "3594337869": [
     125.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Bosch Akku-Bohrhammer GBH 18V-26 F – Generalüberholt"
    ],
    "3594876319": [
     125.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Bosch Akku-Bohrhammer GBH 18V-26 F - Generalüberholt"
    ],
@@ -1634,13 +1670,13 @@
    ],
    "3598355582": [
     274.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Bosch Professional Akku-Bohrhammer GBH 18V-26 im Koffer"
    ],
    "3598807453": [
     180.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Bosch GBH 18V-26  Bohrhammer"
    ],
@@ -1652,7 +1688,7 @@
    ],
    "3604064861": [
     170.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Bosch Professional GBH 18V-26 F Akku-Bohrhammer"
    ],
@@ -1676,19 +1712,19 @@
    ],
    "3604632481": [
     219.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "OVP / NEU / Bosch Professional Akku-Bohrhammer GBH 18V-26 Hilti"
    ],
    "3605256004": [
     350.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Bosch Akku Bohrhammer GBH 18V-26.F"
    ],
    "3605267644": [
     350.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Bosch GBH 18 v 26F Bohrhammer Bohrmaschine"
    ],
@@ -1706,45 +1742,57 @@
    ],
    "3606833935": [
     158.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Bosch Professional GBH 18V-26 F"
    ],
    "3606935970": [
     299.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Bosch GBH 18V-26 Bohrhammer Set 10-teilig"
    ],
    "3607006530": [
     180.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Top Bosch GBH 18V-26 F Akku-Bohrhammer mit GLI VariLED und Koffer"
    ],
    "3607083060": [
     200.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Bosch Professional Akku Bohrhammer GBH 18V-26F"
    ],
    "3607228198": [
     219.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Bosch GBH18V-26F 18V Bohrhammmer Hammer Wechselfutter Akku"
    ],
    "3607266683": [
     150.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Bosch Professional GBH 18V-26 Akku-Bohrhammer im Koffer"
    ],
    "3607456666": [
     250.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Bosch Professional Bohrhammer GBH 18V-26 mit Akku & Ladegerät"
+   ],
+   "3608230687": [
+    170.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Bosch GBH 18 V 26 F"
+   ],
+   "3608537624": [
+    250.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Bosch Professional GBH 18V-26 SDS-Plus Bohrhammer – 18V"
    ]
   },
   "Bosch GSR 18V-60 Set": {
@@ -1768,13 +1816,13 @@
    ],
    "3394565783": [
     150.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-24",
     "Bosch Professional 18V GSR 18V-60 C Akkuschrauber Akkubohrschraub"
    ],
    "3448642755": [
     110.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-24",
     "Bosch GSR 18V-60C mit 4Ah Akku+Koffer+Rechnung"
    ],
@@ -1786,7 +1834,7 @@
    ],
    "3564535039": [
     80.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-07",
     "Bosch Professional Akku Schrauber GSR 18V-60 C"
    ],
@@ -1804,7 +1852,7 @@
    ],
    "3574778800": [
     105.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-21",
     "Bosch Professional GSR 18V-60 C+2x 5,0Ah Akku+Ladegerät+L-Boxx"
    ],
@@ -1840,25 +1888,25 @@
    ],
    "3593174709": [
     65.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "Bosch Akku Bohrschrauber GSR 18V-60C 18V Professional"
    ],
    "3594518233": [
     159.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Bosch 18V Akkuschrauber GSR 18V-60 mit wireless charging Akku"
    ],
    "3594932988": [
     120.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Bosch Professional GSR 18V-60 C im L-Boxx Koffer"
    ],
    "3595146449": [
     90.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Bosch Professional GSR 18V-60C Akku-Bohrschrauber"
    ],
@@ -1912,15 +1960,21 @@
    ],
    "3606581906": [
     220.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Bosch Professional GSR 18V-60 FC, FlexKlick"
    ],
    "3607460117": [
     100.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Bosch GSR 18V-60 C Akku-Bohrschrauber L-Boxx Akkuschrauber NEU"
+   ],
+   "3608911128": [
+    150.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Bosch GSR 18V-60 C Akku-Bohrschrauber komplett Koffer Neuwertig"
    ]
   },
   "Bose QuietComfort": {
@@ -2511,6 +2565,36 @@
     "2026-12-26",
     "2026-12-26",
     "Bose quietcomfort ultra Kopfhörer"
+   ],
+   "3608246115": [
+    160.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Bose QuietComfort Headphones Cypress Green Limited Edition"
+   ],
+   "3608610686": [
+    279.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Bose QuietComfort Ultra Gen. 2"
+   ],
+   "3608638694": [
+    185.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Bose QuietComfort Ultra Bluetooth-Kopfhörer (Gen. 1)"
+   ],
+   "3608700890": [
+    259.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Bose QuietComfort Ultra Gen1 Headphones - NEU"
+   ],
+   "3608762365": [
+    250.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Bose QuietComfort Ultra Headphones - Schwarz"
    ]
   },
   "Crucial P3 Plus 2TB": {
@@ -3096,7 +3180,7 @@
    ],
    "3583597800": [
     299.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "64 GB SK hynix / HPE DDR4-2933 ECC RDIMM (Server-RAM)"
    ],
@@ -3108,7 +3192,7 @@
    ],
    "3587711862": [
     300.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "64GB DDR4-3200 ECC RDIMM"
    ],
@@ -3120,25 +3204,25 @@
    ],
    "3588935239": [
     400.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "Samsung 64GB DDR4-2933 ECC RDIMM Server RAM"
    ],
    "3589783730": [
     225.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "64GB Samsung DDR4-2666 ECC RDIMM Server RAM (4×16GB) Matching Kit"
    ],
    "3593021977": [
     400.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "Micron 64GB DDR4-3200 ECC RDIMM, getestet"
    ],
    "3601387319": [
     300.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-17",
     "SK hynix 64GB DDR4-2933 ECC RDIMM Server-RAM HMAA8GR7AJR4N-WM"
    ],
@@ -3150,7 +3234,7 @@
    ],
    "3603045363": [
     300.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Samsung DDR4 2400mbps ECC Rdimm 64gb"
    ],
@@ -5113,13 +5197,13 @@
     "Arbeitsspeicher RAM DDR5 32Gb Gskill Trident Z Neo CL30 6000mhz"
    ],
    "3607886258": [
-    500.0,
+    450.0,
     "2026-12-27",
     "2026-12-27",
     "G.Skill Flare X5 32GB (2x16GB) DDR5-6000 RAM"
    ],
    "3607903579": [
-    500.0,
+    450.0,
     "2026-12-27",
     "2026-12-27",
     "Lexar Ares 32GB (2x16GB) DDR5 6000MHz RAM Kit"
@@ -5147,25 +5231,61 @@
     "2026-12-27",
     "2026-12-27",
     "KLEVV DDR 5 BOLT V 32GB DUAL-KIT ( 2 X 16 GB ) 6000 CL30 GRAU"
+   ],
+   "3608513631": [
+    450.0,
+    "2026-12-27",
+    "2026-12-27",
+    "T-Force Delta 32 GB  DDR5 RAM 6000 MHz RGB 2er Set"
+   ],
+   "3608559606": [
+    480.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Corsair Vengeance DDR5-6000 RAM 32GB 2x 16GB CL36 Arbeitsspeicher"
+   ],
+   "3608561617": [
+    420.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Crucial Pro Overclocking White UDIMM 32GB Kit, DDR5-6000"
+   ],
+   "3608578056": [
+    450.0,
+    "2026-12-27",
+    "2026-12-27",
+    "G.Skill Flare X5 32GB (2x16GB) DDR5-6000 CL36 AMD EXPO"
+   ],
+   "3608783165": [
+    475.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lexar ARES DDR5 RGB 32GB (2x16GB) 6000 MT/s CL30 XMP/EXPO – RAM"
+   ],
+   "3608936175": [
+    490.0,
+    "2026-12-27",
+    "2026-12-27",
+    "G.Skill Flare X5 32GB (2x16GB) DDR5-6000 CL36 AMD EXPO Neuwertig"
    ]
   },
   "DDR5 ECC RDIMM 32GB": {},
   "Dell Latitude 7420": {
    "2722814947": [
     300.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-22",
     "⭐ Dell Latitude 7420 ⭐ 14\" Full HD | Intel Core i5-1145G7 | 16 GB RAM | 256 GB / 512 GB / 1 TB SSD | Windows 11 Pro | WLAN | Bluetooth | USB-C (Laptop, Notebook, Business, Office, Homeoffice, HDMI)"
    ],
    "3242319017": [
     285.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-22",
     "Dell Latitude 7420 / Laptop / Notebook / WIN 11 / i7 11th GEN"
    ],
    "3453865132": [
     349.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-22",
     "Dell Latitude 7420 | 14\" | i5-1145G7 | 16 GB RAM | 256 GB SSD"
    ],
@@ -5177,7 +5297,7 @@
    ],
    "3539877842": [
     250.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-22",
     "Dell latitude 7420 i7- V-pro 11 generation"
    ],
@@ -5297,7 +5417,7 @@
    ],
    "3584269187": [
     400.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-28",
     "Dell Latitude 7420 14zoll 16Ram SSD 1TB Laptop"
    ],
@@ -5309,7 +5429,7 @@
    ],
    "3584729256": [
     280.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-28",
     "Dell Latitude 7420 Business Laptop-Sehr Gutem Zustand"
    ],
@@ -5459,13 +5579,13 @@
    ],
    "3593457630": [
     250.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "Dell Latitude 7420 – 14\" Business-Laptop, 16 GB RAM, 256 GB SSD,"
    ],
    "3594088660": [
     189.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-09",
     "Dell Latitude 7420 *Intel-i5,8GBRAM,256GBSSD*Win11Pro*"
    ],
@@ -5483,7 +5603,7 @@
    ],
    "3594437484": [
     299.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Laptop DELL Latitude 7420 i7-1185G7 16GB RAM 256GB SSD Akku 93%"
    ],
@@ -5519,7 +5639,7 @@
    ],
    "3595164647": [
     400.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Dell Latitude 7420 Intel i7 4 core with 32 GB RAM, 1 TB Hard disk"
    ],
@@ -5531,7 +5651,7 @@
    ],
    "3597555635": [
     189.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Dell Latitude 7420 Notebook / i5 1145G7 16/256GB NVME SSD Win11"
    ],
@@ -5555,7 +5675,7 @@
    ],
    "3600464160": [
     300.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Notebook Laptop Dell Latitude 7420 16Gb RAM"
    ],
@@ -5579,7 +5699,7 @@
    ],
    "3602407946": [
     290.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-18",
     "Dell Latitude 7420 i7-1185G7 16GB 256GB SSD 14 Zoll Win 11 Pro"
    ],
@@ -5591,7 +5711,7 @@
    ],
    "3604250278": [
     219.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Dell Latitude 7420 Notebook / i5 1145G7 16/256GB NVME SSD Win11"
    ],
@@ -5615,19 +5735,19 @@
    ],
    "3605882608": [
     185.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Dell Latitude 7420"
    ],
    "3606075453": [
     330.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Dell Latitude 7420 i7-1185G7 16 GB RAM 512 GB NVMe Win 11 Pro"
    ],
    "3606147300": [
     245.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-24",
     "Dell Latitude 7420 |UNBENUTZT| i5 | 8GB | 250GB | WIN 11 | QWERTY"
    ],
@@ -5648,6 +5768,24 @@
     "2026-12-26",
     "2026-12-24",
     "Dell Latitude 7420 – i5 11. Generation | 16 GB RAM | 256 GB M.2"
+   ],
+   "3608281313": [
+    210.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Dell Latitude 7420 – Intel i5 | 16 GB RAM | 256 GB SSD"
+   ],
+   "3608508009": [
+    350.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Dell Latitude 7420 2-in-1 | i7 | 16 GB RAM | 512 GB SSD | Touch"
+   ],
+   "3608962235": [
+    179.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Dell Latitude 7420 Intel i5 8GB 512 SSD"
    ]
   },
   "Dell UltraSharp U2719D": {
@@ -5683,37 +5821,37 @@
    ],
    "3584515083": [
     110.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-28",
     "Dell UltraSharp U2719D - 27-Zoll-Monitor"
    ],
    "3589586655": [
     168.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "Dell UltraSharp U2719D 27 Zoll WQHD IPS Monitor 2560x1440"
    ],
    "3591937549": [
     100.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "Dell UltraSharp U2719D (27 Zoll)"
    ],
    "3593242616": [
     99.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "PC Monitor 27\" Dell UltraSharp U2719D LED 2560x1440"
    ],
    "3594748627": [
     111.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "DELL U2719D Monitor Inkl Standfuß"
    ],
    "3595642660": [
     70.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-17",
     "Dell UltraSharp U2719D – 27 Zoll Monitor wer heute kommt 70€"
    ],
@@ -5725,13 +5863,13 @@
    ],
    "3607453288": [
     158.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Dell U2719D 27\" QHD Monitor"
    ],
    "3607456552": [
     158.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Dell UltraSharp U2719D 27\" QHD Monitor - SEHR GUTER ZUSTAND"
    ]
@@ -6001,7 +6139,7 @@
    ],
    "3565963207": [
     75.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-09",
     "Dell Thunderbolt Dockingstation WD19TB4 mit 180w Netzteil"
    ],
@@ -6025,19 +6163,19 @@
    ],
    "3570803576": [
     70.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-15",
     "Dell Thunderbolt Dock WD19TB 180W"
    ],
    "3573299165": [
     70.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-16",
     "Dell Thunderbolt Dock WD19TB 180W Dockingstation"
    ],
    "3577211495": [
     80.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-21",
     "Dell Thunderbolt Docking Station WD19TB / K20A + 180W Netzteil"
    ],
@@ -6049,7 +6187,7 @@
    ],
    "3578418662": [
     65.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-22",
     "Dell WD19TB Dockingstation Thunderbolt/HDMI/D-Port/180W NT"
    ],
@@ -6067,7 +6205,7 @@
    ],
    "3582629273": [
     70.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-28",
     "Dell Thunderbolt Dock WD19TB Dockingstation inkl. 180W Netzteil"
    ],
@@ -6133,13 +6271,13 @@
    ],
    "3594326239": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Dockingstation Dell WD19TB Thunderbolt (für Windows)"
    ],
    "3596302659": [
     65.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Dell WD19TB Thunderbolt Dockingstation"
    ],
@@ -6151,7 +6289,7 @@
    ],
    "3596679358": [
     75.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Dell WD19TB Thunderbolt Dock + 180W Netzteil – neuwertig"
    ],
@@ -6169,13 +6307,13 @@
    ],
    "3597637101": [
     90.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Dell WD19TB Thunderbolt Dockingstation K20A001 mit Netzteil, OVP"
    ],
    "3597852541": [
     80.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Dell Dockingstation WD19TB inkl. Netzteil 240W"
    ],
@@ -6205,7 +6343,7 @@
    ],
    "3600107359": [
     60.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Dell WD19TB Thunderbolt 3 Dockingstation inkl. 180W Netzteil"
    ],
@@ -6217,13 +6355,13 @@
    ],
    "3601253833": [
     89.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-17",
     "Dell Thunderbolt Dock WD19TB"
    ],
    "3602078987": [
     55.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-19",
     "Dell Thunderbolt Dockingstation inkl. 180W Netzteil – Dock WD19TB"
    ],
@@ -6247,33 +6385,51 @@
    ],
    "3603864387": [
     45.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Dell WD19TB Dock mit Netzteil, Lüfter dreht zeitweise hoch"
    ],
    "3604383255": [
-    63.0,
-    "2026-12-26",
+    60.0,
+    "2026-12-27",
     "2026-12-21",
     "Dell WD19TB - USB C Thunderbolt Dock Docking Station 180W"
    ],
    "3604693686": [
     85.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Dell WD19TB Dockingstation mit 240W Netzteil"
    ],
    "3605615521": [
     119.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Dell WD19TB Thunderbolt 3 Dockingstation NEU inkl. Netzteil"
    ],
    "3607505295": [
-    65.0,
-    "2026-12-26",
+    59.0,
+    "2026-12-27",
     "2026-12-26",
     "Dell WD19TB Thunderbolt Dockingstation USB-C inkl. 180W Netzteil"
+   ],
+   "3608349555": [
+    70.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Dell WD19TB Thunderbolt 3 Dockingstation inkl. 180W Netzteil"
+   ],
+   "3608707659": [
+    50.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Dell Dockingstation WD19TB"
+   ],
+   "3608747362": [
+    40.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Dell Thunderbolt Dockingstation WD19TB inkl. Netzteil (180 W)"
    ]
   },
   "EliteBook 840 G8": {
@@ -6297,7 +6453,7 @@
    ],
    "3541490902": [
     500.0,
-    "2026-12-21",
+    "2026-12-27",
     "2026-11-10",
     "Hp EliteBook 840 G8 14\" Core i5"
    ],
@@ -6309,7 +6465,7 @@
    ],
    "3545563859": [
     409.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-22",
     "HP EliteBook 840 G8 - i7-1165G7 32GB RAM 500GB SSD 5G LTE 14inch"
    ],
@@ -6393,7 +6549,7 @@
    ],
    "3575557400": [
     315.0,
-    "2026-12-21",
+    "2026-12-27",
     "2026-11-20",
     "HP EliteBook 840 G8 14\" i5-1145G7 16GB 512GB SSD Sure View"
    ],
@@ -6417,7 +6573,7 @@
    ],
    "3581910781": [
     260.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-25",
     "HP EliteBook 840 G8"
    ],
@@ -6507,13 +6663,13 @@
    ],
    "3591143248": [
     349.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-06",
     "HP EliteBook 840 G8 14 Zoll i7 32 GB 256 GB NVMe SSD"
    ],
    "3591515100": [
     450.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-06",
     "HP EliteBook 840 G8 | i5-1145G7 | 32 GB RAM | 512 GB SSD"
    ],
@@ -6537,7 +6693,7 @@
    ],
    "3595321041": [
     329.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-11",
     "HP Elitebook 840 G8 i5-1145G7 16 GB 14\" 256 GB SSD Windows 11 - Händler - Gewährleistung - SIK-EDV - 329,00€*"
    ],
@@ -6549,7 +6705,7 @@
    ],
    "3596015542": [
     369.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-11",
     "HP EliteBook 840 G8 - i7-1165G7 32GB RAM 500GB SSD 5G LTE 14inch"
    ],
@@ -6579,7 +6735,7 @@
    ],
    "3596862754": [
     250.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "HP Elitebook 840 G8 mit i5, Windows 11 Pro und Office"
    ],
@@ -6597,7 +6753,7 @@
    ],
    "3598833755": [
     450.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-14",
     "HP EliteBook 840 G8 | Intel i7 | 32 GB RAM | 512 GB SSD"
    ],
@@ -6609,13 +6765,13 @@
    ],
    "3599194613": [
     239.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "HP EliteBook 840 G8 14 Zoll, I5 11.Gen,16GB RAM, o. SSD + Dock"
    ],
    "3599583790": [
     265.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-14",
     "HP 840G8 NoteBook i5 EliteBook Laptop Win 11 Pro Top-Zustand!!!"
    ],
@@ -6645,7 +6801,7 @@
    ],
    "3601636514": [
     380.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-17",
     "HP ELITEBOOK 840 G8 I7-1165G7 16GB RAM 512GB SSD."
    ],
@@ -6663,7 +6819,7 @@
    ],
    "3602472835": [
     240.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-18",
     "HP EliteBook 840 G8 · Intel i5 · 16 GB RAM · 256 GB SSD · Win11P"
    ],
@@ -6681,13 +6837,13 @@
    ],
    "3603517941": [
     399.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-19",
     "HP EliteBook 840 G8 i5 11.Gen 16GB RAM 256GB SSD Business Laptop"
    ],
    "3604391462": [
     279.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "TOP - HP EliteBook 840 G8 Laptop i5-1135G7 250GB 14\" FHD WIN11"
    ],
@@ -6699,19 +6855,19 @@
    ],
    "3605040052": [
     377.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "HP EliteBook 840 G8 mit Windows 11"
    ],
    "3605309625": [
     230.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "HP EliteBook 840 G8 | i5 11. Generation | 16 GB RAM | 512 GB SSD"
    ],
    "3605505604": [
     260.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "HP EliteBook 840 G8 Notebook PC + Akku gut + W11 Pro + 16GB + i5"
    ],
@@ -6723,7 +6879,7 @@
    ],
    "3605699293": [
     295.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "HP EliteBook 840 G8, i5, 16 GB, 256 GB, 1000 Nits SureView"
    ],
@@ -6741,9 +6897,9 @@
    ],
    "3606577034": [
     210.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-24",
-    "HP EliteBook 840 G8, Intel i5, 8GB RAM, 238GB SSD"
+    "HP EliteBook 840 G8, Intel i5, 8GB RAM, 256 GB SSD"
    ],
    "3606888151": [
     210.0,
@@ -6756,6 +6912,12 @@
     "2026-12-26",
     "2026-12-26",
     "HP Elitebook 840 G8 Notebook i5 11.Gen 256GB 12GB Ram Win 11"
+   ],
+   "3608576066": [
+    340.0,
+    "2026-12-27",
+    "2026-12-27",
+    "HP ELITEBOOK 840 G8,i7-1165G7,16GB Ram 256GB SSD"
    ]
   },
   "EliteBook RAM 16GB SO-DIMM": {
@@ -7892,6 +8054,48 @@
     "2026-12-27",
     "2026-12-27",
     "16GB Samsung DDR4-3200 SO-DIMM RAM M471A2K43EB1-CWE"
+   ],
+   "3608542712": [
+    85.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Crucial 16 GB DDR4-3200 Laptop-RAM (SO-DIMM)"
+   ],
+   "3608588400": [
+    75.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Samsung 16 GB DDR4-3200 SO-DIMM"
+   ],
+   "3608817082": [
+    60.0,
+    "2026-12-27",
+    "2026-12-27",
+    "TEAMGROUP ELITE 16 GB DDR4-3200 RAM (2 × 8 GB) SO-DIMM CL22"
+   ],
+   "3608850322": [
+    49.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lexar 16 GB (2 × 8 GB) DDR4-3200 SO-DIMM Laptop-RAM – neu"
+   ],
+   "3608946154": [
+    77.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Crucial 16GB DDR4-3200 SODIMM Arbeitsspeicher Notebook"
+   ],
+   "3608951023": [
+    99.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Crucial 16GB DDR4-3200 SODIMM RAM Arbeitsspeicher"
+   ],
+   "3608966201": [
+    65.0,
+    "2026-12-27",
+    "2026-12-27",
+    "16GB SK hynix DDR4-3200 SO-DIMM Laptop RAM"
    ]
   },
   "EliteBook RAM 32GB SO-DIMM": {
@@ -9045,7 +9249,19 @@
     199.0,
     "2026-12-27",
     "2026-12-26",
-    "32GB DDR4 RAM 3200MHz SODIMM - Lexar / MICRON"
+    "32GB DDR4 RAM 3200MHz SODIMM - Lexar / MICRON - getestet 100%"
+   ],
+   "3608696926": [
+    170.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Crucial 32GB DDR4-3200 SODIMM Laptop-RAM (CT32G4SFD832A)"
+   ],
+   "3608914171": [
+    190.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Fanxiang 32GB DDR4 SODIMM Kit (2x16GB) 3200MT/s"
    ]
   },
   "EliteBook ohne SSD/Netzteil": {},
@@ -9625,7 +9841,7 @@
   "Home Assistant Green/Yellow": {
    "3560206493": [
     120.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-04",
     "Home Assistant Green ACHTUNG LESEN"
    ],
@@ -10022,6 +10238,12 @@
     "2026-12-27",
     "2026-12-26",
     "Intel Core i7 12700K CPU Sockel 1700 Prozessor Rechnung wie NEU"
+   ],
+   "3608817624": [
+    180.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Intel Core i7-12700K boxed"
    ]
   },
   "Intel i7-14700K": {
@@ -10785,7 +11007,7 @@
    ],
    "3598398103": [
     150.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Keychron V1 Max Mechanische Gaming Tastatur Modded US QWERTY"
    ],
@@ -11055,13 +11277,13 @@
    ],
    "3606554711": [
     120.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Keychron Q1 Pro iso de"
    ],
    "3606628211": [
     65.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Keychron K3 D3 Tastatur QWERTZ"
    ],
@@ -11073,45 +11295,111 @@
    ],
    "3606908149": [
     99.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Keychron Q2 ANSI Tastatur"
    ],
    "3606944359": [
     90.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Keychron K5 Max QMK/VIA Wireless Custom Mechanical Keyboard"
    ],
    "3606996290": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Keychron K8 RGB Hot Swappable, Brown Switches, Aluminum, QWERTZ"
    ],
    "3607065859": [
     79.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Keychron K8 Pro mechanische Tastatur ISO-DE Red Switches"
    ],
    "3607067648": [
     40.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Keychron K6 Mechanische Tastatur Bluetooth Kabellos RGB"
    ],
    "3607161921": [
     75.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Keychron K4 V2 mechanische Tastatur, RGB, Alu, DE-Layout, OVP BE"
    ],
    "3607461330": [
     100.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Keychron Q6 Max Tastatur"
+   ],
+   "3607879193": [
+    125.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron K10 HE Gamingtastatur 100% size"
+   ],
+   "3607943153": [
+    65.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron K8"
+   ],
+   "3608038784": [
+    60.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron K8 – Mechanische Bluetooth-Tastatur (DE)"
+   ],
+   "3608180763": [
+    80.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron K4 Tastatur Cherry Brown & PBT Caps"
+   ],
+   "3608290269": [
+    70.0,
+    "2026-12-27",
+    "2026-12-27",
+    "keychron k8 custom mit neuen Akko Fairy switches"
+   ],
+   "3608314423": [
+    65.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron K4 V2 K4J2 ISO-DE Hot-Swap RGB Alu Gateron Blue"
+   ],
+   "3608631492": [
+    89.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron K2 HE Wireless Gaming Tastatur – 75%, Holz & Metall, RGB"
+   ],
+   "3608648356": [
+    50.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron K2 Pro mechanische Tastatur"
+   ],
+   "3608654868": [
+    120.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron Q1 Max – Mechanische Tastatur – Weiß – ANSI US"
+   ],
+   "3608712369": [
+    189.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron Q3 Pro Olivgrün - Alpaca Switches - ISO DE"
+   ],
+   "3608780170": [
+    42.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Keychron K4 mechanische Tastatur"
    ]
   },
   "Konvolut Business-Laptops": {
@@ -11441,19 +11729,19 @@
   "Labornetzteil 30V 5A": {
    "3272312102": [
     70.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Trafo Labornetzteil Korad KD3005D 0-30V, 0-5A begrenzbar"
    ],
    "3349279070": [
     70.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "MC Power LAB3005 Labornetzteil regelbar 30V / 5A Top wie neu"
    ],
    "3497773576": [
     160.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Labornetzteil Toellner TOE 8031-7 30 V / 5 A"
    ],
@@ -11483,13 +11771,13 @@
    ],
    "3573199557": [
     95.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-16",
     "PeakTech 6035D lineares Labornetzteil 0-30V 2,5A – Neuwertig"
    ],
    "3573585295": [
     69.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-16",
     "Komerci QJ3005E-PK Labornetzteil 0-30V 0-5A, neuwertig, lüfterlos"
    ],
@@ -11513,7 +11801,7 @@
    ],
    "3589483590": [
     80.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "PeakTech 6035D Labornetzteil 0–30 V / 0–2,5 A + 12 V / 5 V"
    ],
@@ -11525,7 +11813,7 @@
    ],
    "3591816061": [
     45.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "Labornetzteil 0 - 30 V / 2,5 A"
    ],
@@ -11543,7 +11831,7 @@
    ],
    "3595350019": [
     35.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Kleines Labornetzteil, 1-30V, 1,5A"
    ],
@@ -11573,21 +11861,33 @@
    ],
    "3605451047": [
     60.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Labornetzteil 0-30V, 0-5A"
    ],
    "3607128387": [
     100.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "YIHUA 3005D V PRO Lineares Labornetzteil 0-30V 5A 150W – Neu OVP"
+   ],
+   "3608447079": [
+    50.0,
+    "2026-12-27",
+    "2026-12-27",
+    "YITRANIC DC Labornetzteil 305MS (0–30V / 0–5A)"
+   ],
+   "3608591614": [
+    40.0,
+    "2026-12-27",
+    "2026-12-27",
+    "BASETech BT-305 Labornetzteil 0–30 V / 0–5 A | 150 W"
    ]
   },
   "Latitude ohne SSD": {
    "3540306676": [
     108.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-24",
     "Dell Latitude 7310 – Intel Core i5, 8 GB RAM, ohne SSD"
    ]
@@ -11807,19 +12107,19 @@
   "Lenovo ThinkVision P27h": {
    "2831523417": [
     199.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Monitor 27\" Zoll (68,58 cm) 2K ( WQHD) Lenovo ThinkVision P27H-10"
    ],
    "2926583767": [
     325.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "ThinkVision P27h-28 Flat Panel Monitor NEU original verpackt"
    ],
    "3359283875": [
     190.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Lenovo ThinkVision P27h-30 68,6 cm (27 Zoll)"
    ],
@@ -11837,7 +12137,7 @@
    ],
    "3536985905": [
     260.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Lenovo ThinkVision P27h-30 27 Zoll USB-C Docking Büro Monitor"
    ],
@@ -11855,19 +12155,19 @@
    ],
    "3564326240": [
     110.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-07",
     "Lenovo ThinkVision P27H, 27Zoll 2560x1440 QHD"
    ],
    "3565659473": [
     140.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-09",
     "Lenovo ThinkVision P27h-10 27\" QHD IPS Monitor – nur Abholung"
    ],
    "3581188235": [
-    105.0,
-    "2026-12-26",
+    99.0,
+    "2026-12-27",
     "2026-11-24",
     "Lenovo ThinkVision P27h-10 27 Zoll WQHD IPS Monitor USB-C"
    ],
@@ -11897,7 +12197,7 @@
    ],
    "3588888936": [
     120.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "Lenovo ThinkVision P27h-10 Bildschirm"
    ],
@@ -11915,13 +12215,13 @@
    ],
    "3599513606": [
     100.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Lenovo ThinkVision P27h-10 Monitor, 27 Zoll, WQHD, IPS, USB-C"
    ],
    "3600855083": [
     169.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Lenovo ThinkVision P27h-20 Monitor 27 Zoll + Greifarm"
    ],
@@ -11933,7 +12233,7 @@
    ],
    "3602100936": [
     130.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-19",
     "Lenovo ThinkVision P27h-20 Monitor 27 Zoll WQHD USB-C"
    ],
@@ -11951,27 +12251,33 @@
    ],
    "3606675606": [
     199.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Lenovo ThinkVision P27h-20 -27“ QHD IPS PC Monitor Display"
    ],
    "3606676676": [
     199.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Lenovo ThinkVision P27h-20 -27“ QHD IPS PC Monitor Display"
    ],
    "3606892827": [
     190.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Lenovo ThinkVision P27h-20 Monitor 27 Zoll / zwei vorhanden"
    ],
    "3607771731": [
     100.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Lenovo ThinkVision P27h-10, 27 Zoll, WQHD, IPS, USB-C"
+   ],
+   "3608869819": [
+    150.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lenovo ThinkVision P27h-20 27\" QHD IPS USB-C"
    ]
   },
   "Lenovo Thunderbolt 4 Dock": {
@@ -12453,7 +12759,7 @@
    ],
    "3390859559": [
     79.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Lenovo Produktname: ThinkPad USB-C Dock Gen 2"
    ],
@@ -12507,7 +12813,7 @@
    ],
    "3577068951": [
     45.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-21",
     "[Büroräumung] Lenovo ThinkPad USB-C Dock Gen 2 mit Netzteil"
    ],
@@ -12951,37 +13257,37 @@
    ],
    "3603289979": [
     59.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Lenovo ThinkPad USB-C Dock Gen 2 Typ 40AS + 90W Netzteil"
    ],
    "3603503066": [
     49.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Lenovo USB-C Dock Gen2 V2 Dockingstation mit Netzteil 40AS"
    ],
    "3603883873": [
     75.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Lenovo ThinkPad USB-C Dock Gen 2 (40AS), neu & OVP, 90 W"
    ],
    "3603960563": [
     53.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Lenovo ThinkPad USB-C Dock Gen2 Dockingstation. 90 Watt Netzteil"
    ],
    "3603998841": [
     35.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Lenovo ThinkPad USB-C Dock Gen 2 – 40AS – Dockingstation"
    ],
    "3604015920": [
     55.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Lenovo Thinkpad USB-C Dock Gen2"
    ],
@@ -12993,13 +13299,13 @@
    ],
    "3605108776": [
     75.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Lenovo ThinkPad USB-C Dock Gen 2 (40AS) inkl. Netzteil"
    ],
    "3605143444": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Lenovo ThinkPad USB-C Dock Gen 2 - inkl. Netzteil und USB-C-Kabel"
    ],
@@ -13011,19 +13317,19 @@
    ],
    "3605370443": [
     49.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Lenovo ThinkPad USB-C Dock Gen 2 (40AS) + 90W Netzteil & Kabel"
    ],
    "3605592552": [
     55.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Lenovo ThinkPad USB-C Dock Gen2 (40AS) *NEUWERTIG*"
    ],
    "3606608333": [
     70.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Lenovo ThinkPad USB-C Dock Gen 2 40AS inkl. 90W Netzteil"
    ],
@@ -13035,19 +13341,19 @@
    ],
    "3606857697": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Lenovo ThinkPad USB-C Dock Gen 2 (40AS) mit Netzteil & USB-C-Kabe"
    ],
    "3606876244": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Lenovo ThinkPad USB-C Dock Gen 2 mit Netzkabel"
    ],
    "3606884147": [
     25.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Lenovo Thinkpad USB-C Dock Gen2"
    ],
@@ -13059,9 +13365,39 @@
    ],
    "3607192379": [
     85.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Neue Lenovo Dockingstation USB-C Dock Gen 2"
+   ],
+   "3607869823": [
+    30.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lenovo ThinkPad USB-C Dock Gen2 - Neu & OVP"
+   ],
+   "3608258166": [
+    30.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lenovo ThinkPad USB-C Dock Gen 2 Dockingstation"
+   ],
+   "3608502174": [
+    50.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lenovo ThinkPad USB-C Dock Gen 2"
+   ],
+   "3608930000": [
+    30.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lenovo ThinkPad USB-C Dock Gen 2 inkl. 90W Netzteil"
+   ],
+   "3608950298": [
+    29.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lenovo USB-C Dock Gen 2 + 90W Netzteil +++ TOP +++"
    ]
   },
   "MacBook Air M1": {
@@ -13073,7 +13409,7 @@
    ],
    "3555107642": [
     449.0,
-    "2026-11-27",
+    "2026-12-27",
     "2026-10-28",
     "2020 Apple MacBook Air Laptop: Apple M1 Chip, 13\" Retina Display"
    ],
@@ -18134,6 +18470,96 @@
     "2026-12-27",
     "2026-12-27",
     "Apple MacBook Air M1 (2020) – 13,3 Zoll – 8 GB RAM – 256 GB SSD"
+   ],
+   "3608556691": [
+    600.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 2020 Roségold – 256 GB – 8 GB RAM"
+   ],
+   "3608592501": [
+    440.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air 2020 M1 / 512 GB / spacegrau"
+   ],
+   "3608644423": [
+    500.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air 13,3 Zoll M1, 8GB RAM, 256GB SSD"
+   ],
+   "3608698826": [
+    470.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air M1"
+   ],
+   "3608724561": [
+    450.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 13\" | 8GB RAM | 256GB SSD | Akku erneuert |"
+   ],
+   "3608744573": [
+    490.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 - 13,3 | Roségold | 256 GB | OVP + Magicmous"
+   ],
+   "3608763084": [
+    450.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1, 13,3 Zoll"
+   ],
+   "3608776780": [
+    500.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air (M1), 96% Akkukapazität"
+   ],
+   "3608809346": [
+    460.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air M1 13“ 90% Akku 8GB RAM 256GB"
+   ],
+   "3608850860": [
+    390.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air M1"
+   ],
+   "3608900651": [
+    399.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 256 GB im Originalkarton"
+   ],
+   "3608907927": [
+    525.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air 13,3“, 256 GB, apple M1 8 GB"
+   ],
+   "3608928695": [
+    350.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1"
+   ],
+   "3608950797": [
+    390.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air ❤️ 13“ M1 256 GB 8MB ❤️ OVP Top Zustand"
+   ],
+   "3608976914": [
+    380.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Macbook Air M1 2020 8GB Ram, 256GB SSD 96% Akku"
    ]
   },
   "MacBook Air M2": {
@@ -22050,7 +22476,7 @@
     "Apple MacBook Air M2 (2022) 256GB SSD 8GB RAM inkl. OVP"
    ],
    "3606535057": [
-    880.0,
+    799.0,
     "2026-12-27",
     "2026-12-24",
     "Apple MacBook Air 13,6\" M2 512 GB Silber, neu & ungeöffnet, OVP"
@@ -22468,6 +22894,42 @@
     "2026-12-27",
     "2026-12-27",
     "MacBook Air M2 2022, 8 GB, 256 GB SSD, Akku 99 %, QWERTY"
+   ],
+   "3608627018": [
+    650.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air 13,6\" M2 2022 512 GB SSD 8 GB"
+   ],
+   "3608758732": [
+    700.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air 13\" M2, 8 GB, 256 GB, Space Grau, Akku 89 %, OVP"
+   ],
+   "3608766088": [
+    549.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple Macbook Air M2 wie neu"
+   ],
+   "3608804706": [
+    500.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple Mac Book Air M2"
+   ],
+   "3608950470": [
+    470.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air 13 Zoll M2 (2022) | 8 GB | 256 GB SSD | OVP"
+   ],
+   "3608978337": [
+    600.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air 13 M2 8 256"
    ]
   },
   "Makita DHP485 Set": {
@@ -22479,7 +22941,7 @@
    ],
    "3439223304": [
     125.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-24",
     "Makita Werkzeugkoffer DHP 485"
    ],
@@ -22503,7 +22965,7 @@
    ],
    "3560679210": [
     200.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-04",
     "Makita Akkuschrauber DHP485RTJ"
    ],
@@ -22527,7 +22989,7 @@
    ],
    "3587233502": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "Makita 18V Controller Steuerungsmodul 620964-8 – DDF485 / DHP485"
    ],
@@ -22557,13 +23019,13 @@
    ],
    "3595577914": [
     250.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Makita Schlagschrauber DHP485RTJ"
    ],
    "3596550261": [
     160.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Makita dhp 485"
    ],
@@ -22575,31 +23037,31 @@
    ],
    "3599751903": [
     110.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Makita DHP485 18V Akku-Schlagbohrschrauber wie neu mit Akku"
    ],
    "3604176125": [
     250.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Makita DHP485 Akku-Schlagbohrschrauber Set mit Werkzeugkoffer"
    ],
    "3604857103": [
     99.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Makita Akku-Bohrschrauber Brushless LXT DHP485"
    ],
    "3605024013": [
     95.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Makita DHP485 Akku-Schlagbohrschrauber"
    ],
    "3606068860": [
     200.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Makita DHP485RTJ mit zwei Akkus und Ladegerät"
    ],
@@ -22613,13 +23075,13 @@
   "Makita DTD153/172 Set": {
    "2603285051": [
     255.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-24",
     "Makita DTD172 Akku Schlagschrauber 18 V Steckschlüssel Handschuhe"
    ],
    "2969793318": [
     349.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-24",
     "Makita 1/4 Zoll Akku Schlagschrauber DTD 172 RTJ mit 2 Akkus 5,0"
    ],
@@ -22643,7 +23105,7 @@
    ],
    "3593379705": [
     90.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "Makita Schlagschrauber DTD172 BL (180 Nm / 18V / 1/4\" )"
    ]
@@ -22651,7 +23113,7 @@
   "Pinecil Lötkolben": {
    "3549997068": [
     75.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-24",
     "Pinecil V2 Set – Lötkolben + Hülle transparent + Silikonkabel NEU"
    ],
@@ -23802,6 +24264,18 @@
     "2026-12-27",
     "2026-12-27",
     "Palit GeForce RTX 3060 12 GB GDDR6 – voll funktionsfähig"
+   ],
+   "3608688474": [
+    350.0,
+    "2026-12-27",
+    "2026-12-27",
+    "NVIDIA GeForce RTX 3060 12 Gb V-Ram Grafikkarte von Ghost"
+   ],
+   "3608707444": [
+    350.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Rtx 3060 mit 12gb"
    ]
   },
   "RTX 3070": {
@@ -26380,7 +26854,7 @@
     "MSI GeForce RTX™ 3070 GAMING Z TRIO 8GB LHR (V390-264R)"
    ],
    "3608252406": [
-    350.0,
+    330.0,
     "2026-12-27",
     "2026-12-27",
     "NVIDIA RTX 3070 8GB"
@@ -26402,6 +26876,54 @@
     "2026-12-27",
     "2026-12-27",
     "ASUS ROG Strix RTX 3070 OC White Edition 8GB"
+   ],
+   "3608585475": [
+    375.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MSI GeForce RTX 3070 VENTUS 2X 8G"
+   ],
+   "3608611286": [
+    400.0,
+    "2026-12-27",
+    "2026-12-27",
+    "ASUS TUF Gaming GeForce RTX 3070 Grafikkarte"
+   ],
+   "3608673522": [
+    339.0,
+    "2026-12-27",
+    "2026-12-27",
+    "ASUS GeForce RTX 3070 DUAL Grafikkarte"
+   ],
+   "3608776005": [
+    320.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MSI Gaming Trio X GeForce RTX 3070"
+   ],
+   "3608793552": [
+    445.0,
+    "2026-12-27",
+    "2026-12-27",
+    "ASUS ROG Strix GeForce RTX 3070 O8G V2 Gaming"
+   ],
+   "3608820991": [
+    320.0,
+    "2026-12-27",
+    "2026-12-27",
+    "GIGABYTE GeForce RTX 3070 Gaming OC 8G"
+   ],
+   "3608836224": [
+    450.0,
+    "2026-12-27",
+    "2026-12-27",
+    "RTX 3070 MSI Suprim X 8GB"
+   ],
+   "3608876107": [
+    419.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Asus RTX 3070 8GB ROG Strix Gaming OC mit OVP -Händler-"
    ]
   },
   "RTX 3080": {
@@ -28110,7 +28632,7 @@
     "PNY GeForce RTX 3080 10GB XLR8 Gaming UPRISING EPIC-X RGB LHR"
    ],
    "3607918938": [
-    550.0,
+    530.0,
     "2026-12-27",
     "2026-12-26",
     "MSI Geforce RTX 3080 Ventus OC 10GB Gddr6x Grafikkarte"
@@ -28150,6 +28672,36 @@
     "2026-12-27",
     "2026-12-27",
     "EVGA GeForce RTX 3080 FTW3 ULTRA 10GB"
+   ],
+   "3608558988": [
+    600.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Zotac Gaming GeForce RTX 3080 AMP HoloBlack"
+   ],
+   "3608600167": [
+    550.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Gainward GeForce RTX 3080 Phoenix 10GB – voll funktionsfähig"
+   ],
+   "3608836102": [
+    600.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Geforce RTX 3080 Evga FTW3 ULTRA"
+   ],
+   "3608864274": [
+    549.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Gigabyte RTX 3080 10GB Gaming OC -Händler-"
+   ],
+   "3608927283": [
+    450.0,
+    "2026-12-27",
+    "2026-12-27",
+    "PNY GeForce RTX 3080 XLR8 10GB GDDR6X Grafikkarte"
    ]
   },
   "RTX 4060 Ti": {
@@ -28920,6 +29472,24 @@
     "2026-12-27",
     "2026-12-27",
     "RTX 4060Ti 8GB. GDDR6| NVIDIA| HP Omen"
+   ],
+   "3608552438": [
+    290.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MSI GeForce RTX 4060 Ti VENTUS 3X 16GB OC"
+   ],
+   "3608593914": [
+    400.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Geforce RTX 4060 Ti 8GB"
+   ],
+   "3608882070": [
+    390.0,
+    "2026-12-27",
+    "2026-12-27",
+    "KFA2 GeForce RTX 4060 Ti 8GB 1-Click OC – Top Zustand"
    ]
   },
   "RTX 4070": {
@@ -29450,6 +30020,18 @@
     "2026-12-27",
     "2026-12-27",
     "Gainward GeForce RTX 4070 Ghost 12GB"
+   ],
+   "3608597993": [
+    675.0,
+    "2026-12-27",
+    "2026-12-27",
+    "NVIDIA RTX 4070 12GB"
+   ],
+   "3608980017": [
+    415.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Asus Nvidia RTX 4070 12gb"
    ]
   },
   "RTX 4070 Super": {
@@ -29836,6 +30418,24 @@
     "2026-12-27",
     "2026-12-26",
     "Asus RTX 4070 Super 12GB Nvidia Grafikkarte"
+   ],
+   "3608571224": [
+    750.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Gigabyte RTX 4070 Super Gaming OC 12GB"
+   ],
+   "3608768345": [
+    699.0,
+    "2026-12-27",
+    "2026-12-27",
+    "RTX 4070 Super OC 12 GB"
+   ],
+   "3608954026": [
+    750.0,
+    "2026-12-27",
+    "2026-12-27",
+    "PALIT RTX 4070 SUPER DUAL  12GB"
    ]
   },
   "RTX 4070 Ti Super": {
@@ -30060,6 +30660,12 @@
     "2026-12-27",
     "2026-12-25",
     "Rtx 4070 ti super"
+   ],
+   "3608822597": [
+    1000.0,
+    "2026-12-27",
+    "2026-12-27",
+    "RTX 4070 Ti Super 16GB - TOP ZUSTAND - NUR HEUTE ONLINE!!!"
    ]
   },
   "RTX 4080": {
@@ -31088,6 +31694,24 @@
     "2026-12-27",
     "2026-12-27",
     "Gainward GeForce RTX 4080 SUPER Panther OC 16GB GDDR6X"
+   ],
+   "3608664747": [
+    1600.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MSI GeForce RTX 4080 16GB SUPRIM X Top Zustand"
+   ],
+   "3608770680": [
+    1430.0,
+    "2026-12-27",
+    "2026-12-27",
+    "NVIDIA GeForce RTX 4080 Founders Edition | 16 GB GDDR6X"
+   ],
+   "3608871394": [
+    1289.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Inno3D RTX 4080 16GB X3 -Händler-"
    ]
   },
   "RX 6800 XT": {
@@ -32231,7 +32855,7 @@
    ],
    "3563320782": [
     350.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-07",
     "Raspberry Pi 5 16GB RAM im Pironman 5 Gehäuse"
    ],
@@ -32297,7 +32921,7 @@
    ],
    "3597186979": [
     350.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Raspberry Pi 5 16gb RAM"
    ],
@@ -32333,13 +32957,13 @@
    ],
    "3603133424": [
     340.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Raspberry Pi 5 16 Gb"
    ],
    "3603157900": [
-    350.0,
-    "2026-12-26",
+    348.0,
+    "2026-12-27",
     "2026-12-20",
     "Raspberry Pi 5, 16GB RAM mit Gehäuse und Lüfter"
    ],
@@ -32356,8 +32980,8 @@
     "Raspberry Pi 5 16 GB"
    ],
    "3605786048": [
-    200.0,
-    "2026-12-26",
+    190.0,
+    "2026-12-27",
     "2026-12-23",
     "Raspberry Pi 5 4GB, 128gb NVMe, 16GB SDcard, Zubehör"
    ],
@@ -32659,7 +33283,7 @@
    ],
    "3593840642": [
     149.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-10",
     "Raspberry Pi 5 8GB RAM"
    ],
@@ -32713,13 +33337,13 @@
    ],
    "3596680007": [
     170.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Raspberry Pi 5 8GB Arbeitsspeicher"
    ],
    "3597395835": [
     220.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Raspberry Pi 5 8GB Set mit NVMe Modul, Lüfter und Gehäuse"
    ],
@@ -32749,13 +33373,13 @@
    ],
    "3598781965": [
     170.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Raspberry Pi 5 (8 GB RAM) Neu in OVP"
    ],
    "3598804717": [
-    220.0,
-    "2026-12-26",
+    215.0,
+    "2026-12-27",
     "2026-12-16",
     "Raspberry Pi 5 (8GB RAM) Komplettset mit NVMe-Erweiterung"
    ],
@@ -32767,7 +33391,7 @@
    ],
    "3599328564": [
     200.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Raspberry Pi 5 Desktop Kit 8GB"
    ],
@@ -32797,7 +33421,7 @@
    ],
    "3601473299": [
     220.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-17",
     "Raspberry PI 5 8GB mit NVME Shield & Gehäuse"
    ],
@@ -32821,19 +33445,19 @@
    ],
    "3601946621": [
     240.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Raspberry Pi 5 - 8 GB RAM - 250 GB NVME - PoE - Aktiver Kühler"
    ],
    "3602188110": [
     240.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Raspberry Pi 5 8GB RAM mit 128GB SSD M.2"
    ],
    "3602252618": [
     180.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-19",
     "Raspberry Pi 5 - 8GB + Gehäuse und Ladegerät"
    ],
@@ -32953,13 +33577,13 @@
    ],
    "3607197459": [
     175.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Raspberry Pi 5 B 8GB Ram"
    ],
    "3607507818": [
     199.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Raspberry Pi 5 8GB Set mit Case Netzteil 27W 32GB SD OVP"
    ],
@@ -32971,7 +33595,7 @@
    ],
    "3607601163": [
     210.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Raspberry Pi 5 – 8 GB RAM mit Originalzubehör und NVMe-SSD-Erweit"
    ],
@@ -32986,6 +33610,36 @@
     "2026-12-26",
     "2026-12-26",
     "Raspberry Pi 5 mit 8GB RAM und offiziellem 27W Netzteil"
+   ],
+   "3608141765": [
+    165.0,
+    "2026-12-27",
+    "2026-12-27",
+    "** NEU ** Raspberry Pi 5 Modell B 8GB RAM BT 5.0 Raspi"
+   ],
+   "3608388894": [
+    150.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Raspberry Pi 5 8 GB Starter-Kit"
+   ],
+   "3608742511": [
+    229.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Raspberry Pi 5 8GB RAM, Argon ONE V3 Gehäuse, 250GB SSD"
+   ],
+   "3608813009": [
+    160.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Raspberry Pi AI HAT+ 2 (Hailo-10H, 40 TOPS, 8 GB) für Pi 5"
+   ],
+   "3608957748": [
+    220.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Raspberry Pi 5 8GB, Argon One V3 M.2, Original-Netzteil, SD-Card"
    ]
   },
   "Rigol DHO800 Oszilloskop": {},
@@ -33698,7 +34352,7 @@
    ],
    "3590247355": [
     235.0,
-    "2026-12-24",
+    "2026-12-27",
     "2026-12-04",
     "AMD Ryzen 7 7800X3D // Top Silizium in OVP // AM5"
    ],
@@ -33734,7 +34388,7 @@
    ],
    "3591293057": [
     300.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-05",
     "AMD RYZEN 7 7800X3D CPU"
    ],
@@ -34235,6 +34889,12 @@
     "2026-12-27",
     "2026-12-26",
     "⭐NEU⭐ AMD Ryzen 7 7800X3D – Tray CPU"
+   ],
+   "3608785939": [
+    250.0,
+    "2026-12-27",
+    "2026-12-27",
+    "AMD Ryzen 7 7800X3D Prozessor in OVP"
    ]
   },
   "Ryzen 7 9800X3D": {
@@ -34843,6 +35503,24 @@
     "2026-12-27",
     "2026-12-27",
     "Amd Ryzen 7 9800x3d"
+   ],
+   "3608867257": [
+    335.0,
+    "2026-12-27",
+    "2026-12-27",
+    "AMD Ryzen 7 9800X3D Prozessor OVP"
+   ],
+   "3608909769": [
+    360.0,
+    "2026-12-27",
+    "2026-12-27",
+    "AMD Ryzen 7 9800X3D Prozessor AM5 8 Core Neu & OVP"
+   ],
+   "3608954164": [
+    330.0,
+    "2026-12-27",
+    "2026-12-27",
+    "AMD Ryzen 7 9800X3D Prozessor – NEU & ungeöffnet (OVP)"
    ]
   },
   "Samsung 970 Evo Plus 2TB": {
@@ -35993,6 +36671,18 @@
     "2026-12-27",
     "2026-12-26",
     "Samsung 990 Pro mit Heatsink 2TB PS5 (Pro) kompatibel"
+   ],
+   "3608617988": [
+    249.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Samsung 990 Pro 2TB"
+   ],
+   "3608791933": [
+    350.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Samsung 990 PRO 2TB NVMe M.2 SSD"
    ]
   },
   "Samsung PM983 1.92TB": {},
@@ -36803,6 +37493,24 @@
     "2026-12-27",
     "2026-12-26",
     "Seagate IronWolf 4 TB Festplatte, neu und verschweißt"
+   ],
+   "3608955559": [
+    90.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Seagate IronWolf 4TB NAS Festplatte ST4000VN008"
+   ],
+   "3608956069": [
+    90.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Seagate IronWolf 4TB NAS Festplatte ST4000VN008"
+   ],
+   "3608956466": [
+    100.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Seagate IronWolf 4TB NAS Festplatte ST4000VN008"
    ]
   },
   "Seagate IronWolf 8TB": {
@@ -37014,13 +37722,13 @@
   "Shelly Plus Plug S": {
    "3296809025": [
     21.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Shelly · Plug & Play \"Plug S Gen3 WLAN Matter\" white"
    ],
    "3296967584": [
     29.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Shelly Plug & Play \"Outdoor Plug 3 S Gen3\" Zwischenstecker für dr"
    ],
@@ -37032,19 +37740,19 @@
    ],
    "3486689945": [
     20.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Shelly Plug S Gen3 Smart Wi-Fi & Bluetooth Stecker"
    ],
    "3486690811": [
     25.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Shelly Outdoor Plug S Gen3 Smart Plug - Mocha"
    ],
    "3527539300": [
     24.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Shelly Plug & Play Outdoor Plug S Gen3 Zwischenstecker für drauße"
    ],
@@ -37062,7 +37770,7 @@
    ],
    "3580846294": [
     18.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-24",
     "Shelly Plug S Smart Home Steckdose gen2"
    ],
@@ -37080,7 +37788,7 @@
    ],
    "3585976997": [
     19.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-30",
     "Shelly Plug S Weiß - WLAN Smarte Steckdose, Leistungsmessung"
    ],
@@ -37128,13 +37836,13 @@
    ],
    "3593203981": [
     13.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "Shelly Plug S Smart Home Steckdose"
    ],
    "3593309305": [
     25.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-08",
     "2 Shelly Plug S 2500 W weiss Preis für beide zusammen"
    ],
@@ -37188,7 +37896,7 @@
    ],
    "3601245356": [
     30.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-17",
     "Shelly Plus Plug S & Shelly WLAN-Steckdose"
    ],
@@ -37218,19 +37926,19 @@
    ],
    "3605484110": [
     35.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Shelly Plus Plug S Doppelpack - Intelligente Steckdose"
    ],
    "3606175196": [
     16.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Shelly Plug S WLAN Smart Plug mit Strommessung"
    ],
    "3606219533": [
     20.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "EcoFlow x Shelly Smart Plug S MTR Gen3 - Neu & OVP"
    ],
@@ -37242,7 +37950,7 @@
    ],
    "3606953799": [
     14.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Shelly Plug S Smart Home"
    ]
@@ -37250,7 +37958,7 @@
   "Siglent SDS1104X-E": {
    "3578828943": [
     550.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-22",
     "SIGLENT SDS1104X-E – 200 MHz (SDS1204X-E) mit viel Zubehör"
    ],
@@ -37268,7 +37976,7 @@
    ],
    "3603556280": [
     430.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Siglent SDS1104X-E digitales 4-Kanal-Oszilloskop mit Zubehör"
    ],
@@ -38861,6 +39569,18 @@
     "2026-12-27",
     "2026-12-27",
     "Synology DiskStation DS220j – 2-Bay NAS"
+   ],
+   "3608750571": [
+    125.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Synology DS220j 2-bay NAS ohne Festplatten"
+   ],
+   "3608881648": [
+    125.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Synology DS220j NAS Server ohne Festplatten"
    ]
   },
   "Synology DS920+": {
@@ -39412,7 +40132,7 @@
    ],
    "3594777352": [
     399.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-09",
     "WIE NEU | Lenovo ThinkPad T14 Gen2 | 24M Gar | 16GB | i5 11 Gen."
    ],
@@ -39601,6 +40321,12 @@
     "2026-12-27",
     "2026-12-24",
     "Lenovo ThinkPad T14 Gen. 2 | 16GB RAM | 512GB | 11Th. | i5"
+   ],
+   "3608525368": [
+    330.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Lenovo ThinkPad T14 Gen 2 – i7 11th– 16 GB RAM – 4K UHD - WIN 11"
    ]
   },
   "ThinkPad T14 Gen 3": {
@@ -41069,7 +41795,7 @@
    ],
    "3516166303": [
     85.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-10-23",
     "Weller WTCP-S Lötstation + TCP-S 24V Lötkolben,Halterung  Nr. A8"
    ],
@@ -41093,7 +41819,7 @@
    ],
    "3544525208": [
     75.0,
-    "2026-12-25",
+    "2026-12-27",
     "2026-10-23",
     "Weller Lötstation WTCP-S"
    ],
@@ -41117,13 +41843,13 @@
    ],
    "3560019877": [
     65.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-04",
     "Weller WTCP-S Lötstation mit Lötkolben"
    ],
    "3564285521": [
     48.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-07",
     "Weller WTCP-S Lötstation"
    ],
@@ -41141,7 +41867,7 @@
    ],
    "3571359727": [
     55.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-15",
     "Weller WTCP-S Magnastat Lötstation mit Lötkolben und Halter"
    ],
@@ -41153,13 +41879,13 @@
    ],
    "3572978489": [
     89.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-16",
     "Weller Lötstation WTCP-S Lötkolben"
    ],
    "3576222656": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-21",
     "Weller WTCP 50 Lötstation, Magnastat, 50 W"
    ],
@@ -41171,13 +41897,13 @@
    ],
    "3581309505": [
     55.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-24",
     "Weller Lötstation WTCP-S Magnastat  Lötkolben"
    ],
    "3583156265": [
     80.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-11-28",
     "Weller WTCP 50 Magnastat Lötstation 50W im Koffer + viel Zubehör"
    ],
@@ -41201,7 +41927,7 @@
    ],
    "3587997634": [
     79.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-04",
     "⭐ Weller WTCP-S Lötstation mit Zubehör - TOP!! ⭐"
    ],
@@ -41213,7 +41939,7 @@
    ],
    "3595677023": [
     95.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "WELLER Lötstation WTCP-S mit Lötkolben & Ersatzspitzen"
    ],
@@ -41225,25 +41951,25 @@
    ],
    "3597729879": [
     115.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "Weller Lötstation WTCP 51 + Lötkolben TCP-S + Zubehör"
    ],
    "3598241528": [
     75.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Lötstation Weller WTCP-S"
    ],
    "3599412140": [
     60.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Weller WTCP-S Lötstation mit Lötkolben"
    ],
    "3599670848": [
     115.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Weller WTCP-S Lötstation mit Lötrauchabsaugung –"
    ],
@@ -41255,25 +41981,25 @@
    ],
    "3602316673": [
     120.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-19",
     "Weller Lötstation WTCP-S incl. Lötkolben und Lötzinn Zubehör"
    ],
    "3603395853": [
     80.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "WELLER WTCP-S Magnastat Lötstation, 50W,24V, neu, ohne Lötkolben"
    ],
    "3604328430": [
     50.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Lötstation Weller WTCP-S"
    ],
    "3604802328": [
     55.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "Weller WTCP-S Lötstation mit Zubehör"
    ],
@@ -41285,7 +42011,7 @@
    ],
    "3606052917": [
     65.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Weller Lötstation mit Lötkolben WTCP-S"
    ],
@@ -41297,7 +42023,7 @@
    ],
    "3607747797": [
     99.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Weller Lötstation WTCP-S + Lötkolben TCP-S  + Zubehör"
    ]
@@ -41455,19 +42181,19 @@
    ],
    "3590722704": [
     20.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-05",
     "ConBee II Zigbee USB-Stick, Smarthome"
    ],
    "3590897936": [
     15.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-05",
     "ConBee II Zigbee USB-Stick – voll funktionsfähig, guter Zustand"
    ],
    "3597270240": [
     20.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-13",
     "ConBee II USB-Stick Zigbee Gateway"
    ],
@@ -41479,13 +42205,13 @@
    ],
    "3598724042": [
     10.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Smarthome Home Base Station - Qivicon Base mit ZigBee Stick"
    ],
    "3598861795": [
     15.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-16",
     "Phoscon ConBee II Zigbee Gateway USB-Stick"
    ],
@@ -41497,31 +42223,31 @@
    ],
    "3602378801": [
     8.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-19",
     "MOEs Tuya ZigBee USB-Stick (Signal Verstärker / Repeater)"
    ],
    "3603508706": [
     12.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Phoscon ConBee II Zigbee USB Gateway Stick"
    ],
    "3603515992": [
     20.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Rademacher addZ-Stick für HomePilot Smart Home Zigbee 3.0"
    ],
    "3604003425": [
     20.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-21",
     "ConBee II Zigbee USB-Stick – Home Assistant Raspberry Pi OVP"
    ],
    "3604113338": [
-    17.0,
-    "2026-12-26",
+    15.0,
+    "2026-12-27",
     "2026-12-21",
     "Aqara Zigbee USB Stick"
    ],
@@ -41533,51 +42259,75 @@
    ],
    "3605733461": [
     25.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "Smart Home Deutsche Telekom Quivicon Base + ZigBee Stick Angebot"
    ],
    "3605895297": [
     18.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-23",
     "dresden elektronik ConBee II Zigbee USB-Stick (Phoscon / deCONZ)"
    ],
    "3606240731": [
     10.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Dresden Elektronik ConBee II Zigbee USB-Stick"
    ],
    "3606571278": [
     12.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "Phoscon ConBee II Zigbee Gateway USB-Stick"
    ],
    "3606743198": [
     20.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-25",
     "SkyConnect USB-Stick für Home Assistant mit Zigbee und Thread"
    ],
    "3607106829": [
     14.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "Zigbee USB Stick CC2531 mit Zigbee2MQTT-Firmware"
    ],
    "3607573700": [
     15.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "dresden elektronik ConBee II Zigbee USB-Gateway (Stick) – Home As"
    ],
    "3607617566": [
     15.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-26",
     "ConBee II Zigbee USB-Stick (Home Assistant, deCONZ, Zigbee2MQTT)"
+   ],
+   "3608207620": [
+    20.0,
+    "2026-12-27",
+    "2026-12-27",
+    "ZBM-MG24 Zigbee USB Stick wie Sonoff, EFR32MG24, Thread, OVP"
+   ],
+   "3608527149": [
+    12.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Conbee 2 - Zigbee Stick"
+   ],
+   "3608672572": [
+    10.0,
+    "2026-12-27",
+    "2026-12-27",
+    "ConBee II Zigbee USB-Stick für Smart Home"
+   ],
+   "3608706308": [
+    15.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Zigbee Stick mit USB Hub bitrinvideo Magenta"
    ]
   }
  },
