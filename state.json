@@ -1101,10 +1101,12 @@
   "3608452690": "2026-12-27",
   "3608766088": "2026-12-27",
   "3608850322": "2026-12-27",
-  "3608950470": "2026-12-27"
+  "3608950470": "2026-12-27",
+  "3609047751": "2026-12-27",
+  "3609160211": "2026-12-27"
  },
- "laeufe": 497,
- "letzter_lauf": "2026-12-27T18:14:21",
+ "laeufe": 498,
+ "letzter_lauf": "2026-12-27T22:30:27",
  "offen": {},
  "pools": {
   "Arduino/ESP32 Starter-Set": {
@@ -5263,10 +5265,22 @@
     "Lexar ARES DDR5 RGB 32GB (2x16GB) 6000 MT/s CL30 XMP/EXPO – RAM"
    ],
    "3608936175": [
-    490.0,
+    500.0,
     "2026-12-27",
     "2026-12-27",
     "G.Skill Flare X5 32GB (2x16GB) DDR5-6000 CL36 AMD EXPO Neuwertig"
+   ],
+   "3609131618": [
+    490.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Patriot Viper Venom DDR5 32GB (2x16GB) 6000MT/s CL30 – Neu & OVP"
+   ],
+   "3609148867": [
+    400.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Crucial Pro 32GB DDR5 RAM Kit 6000MHz CL36"
    ]
   },
   "DDR5 ECC RDIMM 32GB": {},
@@ -8080,7 +8094,7 @@
     "Lexar 16 GB (2 × 8 GB) DDR4-3200 SO-DIMM Laptop-RAM – neu"
    ],
    "3608946154": [
-    77.0,
+    89.0,
     "2026-12-27",
     "2026-12-27",
     "Crucial 16GB DDR4-3200 SODIMM Arbeitsspeicher Notebook"
@@ -8096,6 +8110,18 @@
     "2026-12-27",
     "2026-12-27",
     "16GB SK hynix DDR4-3200 SO-DIMM Laptop RAM"
+   ],
+   "3609096407": [
+    110.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Kingston 16GB DDR4 SO-DIMM RAM Riegel 3200AA"
+   ],
+   "3609160211": [
+    49.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Crucial 16GB DDR4-3200 SODIMM RAM Arbeitsspeicher laptop"
    ]
   },
   "EliteBook RAM 32GB SO-DIMM": {
@@ -9262,6 +9288,24 @@
     "2026-12-27",
     "2026-12-27",
     "Fanxiang 32GB DDR4 SODIMM Kit (2x16GB) 3200MT/s"
+   ],
+   "3609079736": [
+    150.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Crucial 32 GB (2x16 GB) DDR4-3200 SO-DIMM Laptop RAM"
+   ],
+   "3609146574": [
+    200.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Kingston 32GB RAM DDR4 3200MHz SO-DIMM (KCP432SD8-32)"
+   ],
+   "3609150574": [
+    175.0,
+    "2026-12-27",
+    "2026-12-27",
+    "2x Crucial 16GB DDR4-3200 SODIMM Arbeitsspeicher (32GB gesamt)"
    ]
   },
   "EliteBook ohne SSD/Netzteil": {},
@@ -10056,6 +10100,12 @@
     "2026-12-27",
     "2026-12-25",
     "Intel Core i5-13600K – mit Originalverpackung (OVP)"
+   ],
+   "3609135213": [
+    220.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Intel Core i5-13600K (LGA 1700) – OVP & Garantie – Top Zustand"
    ]
   },
   "Intel i7-12700K": {
@@ -10384,6 +10434,12 @@
     "2026-12-27",
     "2026-12-24",
     "Intel Core i7-14700K – Sehr guter Zustand – OVP & Rechnung"
+   ],
+   "3609078459": [
+    299.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Intel Core i7-14700K – unbenutzt – 20 Kerne – 5,6 GHz – LGA 1700"
    ]
   },
   "Keychron Tastatur": {
@@ -18517,7 +18573,7 @@
     500.0,
     "2026-12-27",
     "2026-12-27",
-    "MacBook Air (M1), 96% Akkukapazität"
+    "MacBook Air (M1) 96% Akkukapazität"
    ],
    "3608809346": [
     460.0,
@@ -18560,6 +18616,60 @@
     "2026-12-27",
     "2026-12-27",
     "Macbook Air M1 2020 8GB Ram, 256GB SSD 96% Akku"
+   ],
+   "3609007381": [
+    495.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 13,3 Zoll | 8 GB | 86 % Akku | Topzustand"
+   ],
+   "3609019748": [
+    630.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Macbook Air M1 | 16 GB | 1 TB SSD | 13 Zoll"
+   ],
+   "3609056208": [
+    530.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 (2020) 13,3 | 16GB RAM 512GB SSD| Space Grau"
+   ],
+   "3609078743": [
+    550.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air M1 2020 513 GB"
+   ],
+   "3609100507": [
+    430.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 (2020)"
+   ],
+   "3609112104": [
+    575.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 13 Zoll – 16 GB RAM – 512 GB SSD"
+   ],
+   "3609126551": [
+    500.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air 13\" M1 (8 GB RAM, 256 GB"
+   ],
+   "3609129014": [
+    390.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M1 13 Zoll 8GB RAM"
+   ],
+   "3609131907": [
+    550.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air 13 Zoll M1 – Sehr gepflegt + Zubehör"
    ]
   },
   "MacBook Air M2": {
@@ -22098,8 +22208,8 @@
     "MacBook Air M2"
    ],
    "3604597600": [
-    700.0,
-    "2026-12-20",
+    650.0,
+    "2026-12-27",
     "2026-12-20",
     "MacBook Air M2 15 Zoll 8GB RAM 256GB SSD - Batterie 87% Normal"
    ],
@@ -22919,6 +23029,12 @@
     "2026-12-27",
     "Apple Mac Book Air M2"
    ],
+   "3608911394": [
+    650.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air 13, M2, Mitternacht."
+   ],
    "3608950470": [
     470.0,
     "2026-12-27",
@@ -22926,10 +23042,34 @@
     "MacBook Air 13 Zoll M2 (2022) | 8 GB | 256 GB SSD | OVP"
    ],
    "3608978337": [
-    600.0,
+    590.0,
     "2026-12-27",
     "2026-12-27",
     "MacBook Air 13 M2 8 256"
+   ],
+   "3609075148": [
+    750.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air 13 Zoll (2022) mit M2-Chip und 16 GB RAM"
+   ],
+   "3609109324": [
+    729.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air M2 13,6“ wie neu 8 Ladezyklen OVP"
+   ],
+   "3609131576": [
+    649.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Apple MacBook Air 15\" (2023) 100 % Akku|M2|8GB RAM|256GB SSD"
+   ],
+   "3609157040": [
+    700.0,
+    "2026-12-27",
+    "2026-12-27",
+    "MacBook Air M2 (2022) mit 16 GB RAM und 512 GB SSD"
    ]
   },
   "Makita DHP485 Set": {
@@ -24193,6 +24333,12 @@
     "2026-12-25",
     "NVIDIA GeForce RTX 3060 12GB"
    ],
+   "3606481678": [
+    350.0,
+    "2026-12-27",
+    "2026-12-27",
+    "RTX 3060 Zotac Gaming 12 GB Twin Edge"
+   ],
    "3606573534": [
     350.0,
     "2026-12-24",
@@ -24281,7 +24427,7 @@
   "RTX 3070": {
    "2856983817": [
     399.0,
-    "2026-11-28",
+    "2026-12-27",
     "2026-10-28",
     "MSI RTX 3070 Gaming X Trio 8GB GDDR6 Grafikkarte"
    ],
@@ -26924,6 +27070,24 @@
     "2026-12-27",
     "2026-12-27",
     "Asus RTX 3070 8GB ROG Strix Gaming OC mit OVP -Händler-"
+   ],
+   "3609023465": [
+    349.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Gigabyte AORUS GeForce RTX 3070 MASTER 8G (LHR) mit LCD"
+   ],
+   "3609042769": [
+    415.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Gigabyte AORUS GeForce RTX 3070 Master 8GB"
+   ],
+   "3609047751": [
+    250.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Grafikkarte..clevo x170 km g rtx 3070 MXM 8gb"
    ]
   },
   "RTX 3080": {
@@ -28279,7 +28443,7 @@
    ],
    "3603059365": [
     519.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-19",
     "Gainward GeForce RTX 3080 Phantom 10GB GDDR6X | OVP | Händler"
    ],
@@ -28702,6 +28866,12 @@
     "2026-12-27",
     "2026-12-27",
     "PNY GeForce RTX 3080 XLR8 10GB GDDR6X Grafikkarte"
+   ],
+   "3609088770": [
+    450.0,
+    "2026-12-27",
+    "2026-12-27",
+    "RTX 3080 10gb Z Trio von msi"
    ]
   },
   "RTX 4060 Ti": {
@@ -29283,7 +29453,7 @@
    ],
    "3603507441": [
     425.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-19",
     "MSI nVidia RTX 4060ti - Ventus 3x"
    ],
@@ -29313,7 +29483,7 @@
    ],
    "3604038322": [
     450.0,
-    "2026-12-26",
+    "2026-12-27",
     "2026-12-20",
     "Gigabyte GeForce RTX 4060 Ti WINDFORCE OC V2 8G"
    ],
@@ -29462,7 +29632,7 @@
     "ASUS TUF Gaming RTX 4060 Ti OC 8GB GDDR6 mit OVP"
    ],
    "3608473679": [
-    349.0,
+    399.0,
     "2026-12-27",
     "2026-12-27",
     "NVIDIA, G-Force RTX 4060 Ti 8 GB KFA2"
@@ -30381,7 +30551,7 @@
     800.0,
     "2026-12-27",
     "2026-12-26",
-    "MSI RTX 4070 Super Gaming X Slim FESTPREIS!"
+    "MSI RTX 4070 Super Gaming X Slim"
    ],
    "3606105170": [
     680.0,
@@ -30436,6 +30606,12 @@
     "2026-12-27",
     "2026-12-27",
     "PALIT RTX 4070 SUPER DUAL  12GB"
+   ],
+   "3608970686": [
+    800.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Palit NVIDIA GeForce RTX 4070 SUPER Dual 12GB GDDR6X"
    ]
   },
   "RTX 4070 Ti Super": {
@@ -34387,7 +34563,7 @@
     "AMD Ryzen 7 7800X3D Prozessor 8C/16T Boxed"
    ],
    "3591293057": [
-    300.0,
+    250.0,
     "2026-12-27",
     "2026-12-05",
     "AMD RYZEN 7 7800X3D CPU"
@@ -34895,6 +35071,12 @@
     "2026-12-27",
     "2026-12-27",
     "AMD Ryzen 7 7800X3D Prozessor in OVP"
+   ],
+   "3609000806": [
+    230.0,
+    "2026-12-27",
+    "2026-12-27",
+    "AMD RYZEN 7 7800X3D"
    ]
   },
   "Ryzen 7 9800X3D": {
@@ -35775,6 +35957,12 @@
     "2026-12-27",
     "2026-12-22",
     "Samsung 2TB M2 SSD 970 EVO Plus Wie NEU"
+   ],
+   "3609125693": [
+    249.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Samsung 970 EVO Plus 2 TB NVMe SSD im USB-C-Gehäuse – 93 Std."
    ]
   },
   "Samsung 990 Pro 2TB": {
@@ -36683,6 +36871,18 @@
     "2026-12-27",
     "2026-12-27",
     "Samsung 990 PRO 2TB NVMe M.2 SSD"
+   ],
+   "3609049187": [
+    299.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Samsung 990 PRO mit Heatsink 2TB NVMe M.2 SSD PS5"
+   ],
+   "3609129129": [
+    350.0,
+    "2026-12-27",
+    "2026-12-27",
+    "Samsung 990 PRO 2TB NVMe M.2 SSD"
    ]
   },
   "Samsung PM983 1.92TB": {},
@@ -37527,13 +37727,13 @@
     "Seagate IronWolf 8 TB NAS-Festplatte – neu/ungeöffnet"
    ],
    "3561881910": [
-    233.0,
+    230.0,
     "2026-12-27",
     "2026-11-04",
     "HDD 8TB Seagate Ironwolf ST8000VN0022  NAS-Festplatte"
    ],
    "3561891203": [
-    233.0,
+    230.0,
     "2026-12-27",
     "2026-11-04",
     "8TB Seagate Ironwolf ST8000VN0022 HDD NAS-Festplatte"
@@ -39972,7 +40172,7 @@
     419.0,
     "2026-12-27",
     "2026-12-26",
-    "Lenovo ThinkPad T14 Gen 2 (i7), 24GB RAM, 512GB SSD, Gewähr"
+    "Lenovo ThinkPad T14 Gen 2 (i7), 24GB RAM 512GB SSD Gewährleistung"
    ],
    "3584550879": [
     299.0,
@@ -40327,6 +40527,12 @@
     "2026-12-27",
     "2026-12-27",
     "Lenovo ThinkPad T14 Gen 2 – i7 11th– 16 GB RAM – 4K UHD - WIN 11"
+   ],
+   "3609082029": [
+    300.0,
+    "2026-12-27",
+    "2026-12-27",
+    "LENOVO Thinkpad  T14 Gen2"
    ]
   },
   "ThinkPad T14 Gen 3": {
