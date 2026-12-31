@@ -1086,10 +1086,11 @@
   "3611370392": "2026-12-30",
   "3611392092": "2026-12-30",
   "3611392879": "2026-12-30",
-  "3611579145": "2026-12-30"
+  "3611579145": "2026-12-30",
+  "3612081127": "2026-12-31"
  },
- "laeufe": 505,
- "letzter_lauf": "2026-12-31T01:52:55",
+ "laeufe": 506,
+ "letzter_lauf": "2026-12-31T13:18:44",
  "offen": {},
  "pools": {
   "Arduino/ESP32 Starter-Set": {
@@ -5056,7 +5057,7 @@
     "G.Skill Trident Z5 RGB 32GB DDR5-6000 CL36 | OVP & getestet"
    ],
    "3610867107": [
-    450.0,
+    430.0,
     "2026-12-31",
     "2026-12-29",
     "Titel: XPG ADATA DDR5 RAM 32 GB (2×16 GB) 6000 MHz CL36"
@@ -5120,6 +5121,30 @@
     "2026-12-31",
     "2026-12-31",
     "32GB DDR5 6000MHZ G.Skill Flare X5"
+   ],
+   "3611784774": [
+    500.0,
+    "2026-12-31",
+    "2026-12-31",
+    "32GB (2x 16 GB) Patriot Viper Elite 5 RGB DDR5-6000 Weiß Garantie"
+   ],
+   "3611860748": [
+    410.0,
+    "2026-12-31",
+    "2026-12-31",
+    "DDR5 RAM 6000MT/s 32 GB 2x 16 GB CL48 Schwarz XPG LANCER BLADE"
+   ],
+   "3612040000": [
+    470.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Corsair Vengeance DDR5 32GB (2x16GB) 6000MHz CL36"
+   ],
+   "3612099785": [
+    419.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Patriot Venom Viper 32GB (2X16GB) DDR5 RAM CL30 6000MHz"
    ]
   },
   "DDR5 ECC RDIMM 32GB": {},
@@ -8733,8 +8758,8 @@
     "32 GB DDR4-3200 SO-DIMM – 2 × 16 GB Samsung und Micron"
    ],
    "3607547222": [
-    190.0,
-    "2026-12-27",
+    160.0,
+    "2026-12-31",
     "2026-12-26",
     "32GB DDR4 Kingston Fury 3200 SODIMM"
    ],
@@ -8889,7 +8914,7 @@
     "Crucial 32GB DDR4-3200 SODIMM CL22 Laptop RAM"
    ],
    "3610677780": [
-    175.0,
+    185.0,
     "2026-12-31",
     "2026-12-29",
     "Crucial 32GB DDR4-3200 SO-DIMM RAM (1x 32GB) CT32G4SFD832A | OVP"
@@ -8929,6 +8954,12 @@
     "2026-12-31",
     "2026-12-30",
     "32 GB Micron DDR4 RAM 3200 MHz (2×16 GB) SO-DIMM Laptop"
+   ],
+   "3612135113": [
+    140.0,
+    "2026-12-31",
+    "2026-12-31",
+    "32GB Kingston DDR4 RAM 2x16GB 3200 MHz SO-DIMM – Notebook RAM"
    ]
   },
   "EliteBook ohne SSD/Netzteil": {},
@@ -9081,6 +9112,12 @@
     "2026-12-31",
     "2026-12-25",
     "HPE MicroServer Gen10 Plus Xeon 32GB ECC RAID optional 16TB SAS"
+   ],
+   "3612097078": [
+    680.0,
+    "2026-12-31",
+    "2026-12-31",
+    "HPE ProLiant MicroServer Gen10 Plus Xeon E-2224 16GB RAM + iLO 5"
    ]
   },
   "HP Thunderbolt Dock G4": {
@@ -11817,6 +11854,12 @@
     "2026-12-30",
     "2026-12-30",
     "Lenovo ThinkCentre M920q PC, i5-8500T, 8GB RAM, 256GB NVMe, win11"
+   ],
+   "3611897722": [
+    349.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Lenovo ThinkCentre M920Q i7-9700 16GB DDR4 512GB NVMe Mini-PC"
    ]
   },
   "Lenovo ThinkVision P27h": {
@@ -18023,6 +18066,102 @@
     "2026-12-31",
     "2026-12-31",
     "Apple MacBook Air 13\" M1 – Space Grau – 8 GB 256 GB SSD Wie Neu"
+   ],
+   "3611864260": [
+    450.0,
+    "2026-12-31",
+    "2026-12-31",
+    "MacBook Air M1 13\" Space Grau | 8GB / 256GB | OVP & Ladegerät"
+   ],
+   "3611907733": [
+    410.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air 13\" M1 (2020), 8 GB RAM, 256 GB SSD Silber"
+   ],
+   "3611931738": [
+    535.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air, M1, 8/256 GB, Silber, OVP"
+   ],
+   "3611940505": [
+    430.0,
+    "2026-12-31",
+    "2026-12-31",
+    "MacBook Air Apple M1-Chip"
+   ],
+   "3611969149": [
+    480.0,
+    "2026-12-31",
+    "2026-12-31",
+    "13” MacBook Air M1 Chip (8GB / 256GB) Gold Akku95%"
+   ],
+   "3612010383": [
+    420.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple Macbook Air 13\" (M1, A2337) - Space Grau - 256 GB - 93%"
+   ],
+   "3612010872": [
+    350.0,
+    "2026-12-31",
+    "2026-12-31",
+    "MacBook Air M1 Chip"
+   ],
+   "3612040947": [
+    520.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air M1,13,3 zoll, 16gb ram, 256 GB"
+   ],
+   "3612052839": [
+    520.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Mac Book Air 13 Zoll M1 2020, ohne Kratzer ,Batterie 99% ink Maus"
+   ],
+   "3612066711": [
+    520.0,
+    "2026-12-31",
+    "2026-12-31",
+    "MacBook Air 13\" M1  •rosegold•  8 GB/256GB SSD •OVP• Akku 88%"
+   ],
+   "3612069539": [
+    410.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple Macbook Air M1 2020"
+   ],
+   "3612076140": [
+    470.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air 13” M1 – 8 GB RAM / 256 GB SSD Grau Akku 93%"
+   ],
+   "3612076771": [
+    619.0,
+    "2026-12-31",
+    "2026-12-31",
+    "13\" MacBook Air 2020 M1 A2337 8GB 512 GB SSD wie neu"
+   ],
+   "3612091787": [
+    450.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air M1 (2020) – 256 GB SSD – Space Grau"
+   ],
+   "3612124704": [
+    420.0,
+    "2026-12-31",
+    "2026-12-31",
+    "MacBook Air M1 Top Zustand 95% Akku"
+   ],
+   "3612128014": [
+    450.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air M1 Chip 256GB SSD 8GB 100% Akku"
    ]
   },
   "MacBook Air M2": {
@@ -22040,6 +22179,12 @@
     "2026-12-29",
     "MacBook Air M2, 8 GB RAM, 256 GB SSD, Space Grau, mit OVP"
    ],
+   "3610499045": [
+    680.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air M2 2022"
+   ],
    "3610519369": [
     599.0,
     "2026-12-29",
@@ -22279,6 +22424,42 @@
     "2026-12-31",
     "2026-12-31",
     "Apple MacBook Air 15 Zoll M2 | 8 GB RAM | 256 GB SSD | Midnight"
+   ],
+   "3611923240": [
+    849.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple 15\" MacBook Air (M2) – 16 GB RAM / 256 GB SSD – Mitternacht"
+   ],
+   "3611943253": [
+    749.0,
+    "2026-12-31",
+    "2026-12-31",
+    "MacBook Air 15 Zoll M2, 512GB, 8GB RAM, Space Grau"
+   ],
+   "3611951532": [
+    599.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air 2022 M2"
+   ],
+   "3612063258": [
+    649.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air 15,3″ M2 (2023) | 8 GB / 256 GB | 97 % Akku"
+   ],
+   "3612081127": [
+    470.0,
+    "2026-12-31",
+    "2026-12-31",
+    "MacBook Air M2 13,6 8 GB RAM 256 gb"
+   ],
+   "3612135460": [
+    700.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Apple MacBook Air M2 (2022) – 13,6 Zoll – 8 GB RAM – 256 GB SSD –"
    ]
   },
   "Makita DHP485 Set": {
@@ -23541,6 +23722,18 @@
     "2026-12-31",
     "2026-12-31",
     "GeForce RTX 3060 12GB (Abholung Berlin, Barzahlung)"
+   ],
+   "3612000228": [
+    300.0,
+    "2026-12-31",
+    "2026-12-31",
+    "RTX 3060 12GB Palit 2 Fan"
+   ],
+   "3612066399": [
+    350.0,
+    "2026-12-31",
+    "2026-12-31",
+    "RTX 3060 12gb von Gigabyte"
    ]
   },
   "RTX 3070": {
@@ -26021,6 +26214,30 @@
     "2026-12-31",
     "2026-12-31",
     "GeForce RTX 3070 SUPRIM X 8GB"
+   ],
+   "3611859022": [
+    400.0,
+    "2026-12-31",
+    "2026-12-31",
+    "nvidia rtx 3070 zotac"
+   ],
+   "3611899264": [
+    350.0,
+    "2026-12-31",
+    "2026-12-31",
+    "RTX 3070 White Edition – 8 GB – Weiß – Gaming Grafikkarte"
+   ],
+   "3612118620": [
+    319.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Gainward GeForce RTX™ 3070 Phoenix"
+   ],
+   "3612119795": [
+    350.0,
+    "2026-12-31",
+    "2026-12-31",
+    "NVIDIA GEFORCE RTX 3070"
    ]
   },
   "RTX 3080": {
@@ -27573,7 +27790,7 @@
     "RTX 3080 kfa2 10gb"
    ],
    "3611374310": [
-    560.0,
+    555.0,
     "2026-12-31",
     "2026-12-30",
     "ZOTAC GeForce RTX 3080 Grafikkarte"
@@ -28395,6 +28612,12 @@
     "2026-12-31",
     "2026-12-30",
     "Gigabyte Eagle NVIDIA GeForce RTX 4060 Ti 8GB"
+   ],
+   "3611919689": [
+    480.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Palit RTX 4060 ti Grafikkarte"
    ]
   },
   "RTX 4070": {
@@ -29505,6 +29728,12 @@
     "2026-12-29",
     "2026-12-29",
     "Gigabyte GeForce RTX 4070 Ti SUPER GAMING OC 16G"
+   ],
+   "3611871957": [
+    950.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Zotac RTX 4070 Ti Super 16GB Grafikkarte"
    ]
   },
   "RTX 4080": {
@@ -30473,6 +30702,12 @@
     "2026-12-31",
     "2026-12-31",
     "Zotac Gaming GeForce RTX 4080 Trinity 16GB"
+   ],
+   "3611863719": [
+    1400.0,
+    "2026-12-31",
+    "2026-12-31",
+    "MSI GeForce RTX 4080 16GB SUPRIM X Top Zustand"
    ]
   },
   "RX 6800 XT": {
@@ -30634,7 +30869,7 @@
    ],
    "3593783017": [
     599.0,
-    "2026-12-30",
+    "2026-12-31",
     "2026-12-18",
     "Powercolour RX 6800 XT 16GB Grafikkarte"
    ],
@@ -31442,7 +31677,7 @@
     650.0,
     "2026-12-31",
     "2026-12-28",
-    "Powercolor AMD RX 7800 XT 16GB gebraucht"
+    "Powercolor AMD RX 7800 XT OC Edition 16GB gebraucht"
    ],
    "3609664052": [
     600.0,
@@ -31497,6 +31732,12 @@
     "2026-12-31",
     "2026-12-31",
     "XFX Speedster MERC 319 Radeon™ RX 7800 XT 16GB VRAM BLACK Edition"
+   ],
+   "3612066636": [
+    700.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Gigabyte AMD Radeon RX 7800 XT Gaming OC 16G Grafikkarte"
    ]
   },
   "Raspberry Pi 5 16GB": {
@@ -32691,6 +32932,12 @@
    ]
   },
   "Ryzen 7 7800X3D": {
+   "3442066115": [
+    260.0,
+    "2026-12-31",
+    "2026-12-31",
+    "AMD Ryzen 7 7800X3D"
+   ],
    "3513240383": [
     269.0,
     "2026-12-31",
@@ -33500,6 +33747,12 @@
     "2026-12-31",
     "2026-12-29",
     "AMD Ryzen 7 7800X3D Prozessor"
+   ],
+   "3611998283": [
+    250.0,
+    "2026-12-31",
+    "2026-12-31",
+    "AMD Ryzen 7 7800X3D"
    ]
   },
   "Ryzen 7 9800X3D": {
@@ -35192,6 +35445,18 @@
     "2026-12-31",
     "2026-12-30",
     "Wie Neu Samsung 990 PRO 2TB NVMe M.2 SSD – PCIe 4.0"
+   ],
+   "3611861922": [
+    350.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Samsung 990 PRO 2TB NVMe M.2 SSD PCIe 4.0"
+   ],
+   "3611984810": [
+    280.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Samsung 990 pro 2tb neuwertig"
    ]
   },
   "Samsung PM983 1.92TB": {
@@ -35868,7 +36133,7 @@
     "Seagate IronWolf 4 TB NAS HDD – ST4000VN008 – SMART gut – 4.938 S"
    ],
    "3595278031": [
-    130.0,
+    125.0,
     "2026-12-31",
     "2026-12-11",
     "Seagate IronWolf 4TB x 4 NAS-Festplatten - ST4000VN008 - 16TB ins"
@@ -38814,6 +39079,12 @@
     "2026-12-31",
     "2026-12-30",
     "Lenovo ThinkPad T14 Gen 2 – i5-1135G7 | 16 GB RAM | 512 GB SSD"
+   ],
+   "3612033784": [
+    329.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Lenovo ThinkPad T14 Gen 2 14″ FHD | i5-1145G7 | 16 GB | 512 GB"
    ]
   },
   "ThinkPad T14 Gen 3": {
@@ -38837,7 +39108,7 @@
    ],
    "3534560128": [
     564.0,
-    "2026-12-23",
+    "2026-12-31",
     "2026-10-22",
     "Lenovo ThinkPad T14 Gen 3 | i7 16GB 512SSD | WUXGA| QWERTY| Garan"
    ],
@@ -39016,7 +39287,7 @@
     "Lenovo ThinkPad T14 Gen3 im Top Zustand, 16 GB RAM, 1 TB SSD..."
    ],
    "3606350812": [
-    600.0,
+    590.0,
     "2026-12-31",
     "2026-12-23",
     "Lenovo ThinkPad T14 Gen 3 Bundle mit Zubehör"
@@ -39214,6 +39485,12 @@
     "2026-12-31",
     "2026-12-30",
     "Lenovo X1 Carbon Gen 10 Win11 LTE Touch 32 GB RAM 512 GB NVMe"
+   ],
+   "3612117668": [
+    500.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Lenovo Thinkpad X1 Carbon Gen10 Touch"
    ]
   },
   "ThinkPad X1 Carbon Gen 9": {
@@ -39564,6 +39841,12 @@
     "2026-12-31",
     "2026-12-30",
     "Lenovo Thinkpad X1 Carbon Gen 9"
+   ],
+   "3612083085": [
+    495.0,
+    "2026-12-31",
+    "2026-12-31",
+    "Lenovo ThinkPad X1 Carbon Gen 9 TOUCH · Intel i7 · 32 GB · 512 GB"
    ]
   },
   "ThinkPad ohne Netzteil": {},
@@ -39905,6 +40188,18 @@
     "2026-12-31",
     "2026-12-30",
     "WD BLACK SN850X 2TB SSD M.2 NVMe PCIe 4.0 - 99% 3712h 37TB"
+   ],
+   "3611904109": [
+    350.0,
+    "2026-12-31",
+    "2026-12-31",
+    "SanDisk WD_BLACK SN850X 2TB SSD, M.2 NVMe PCIe 4.0, NEU & OVP"
+   ],
+   "3611983596": [
+    330.0,
+    "2026-12-31",
+    "2026-12-31",
+    "WD_BLACK SN850X – 2TB NVMe SSD – High-End Gaming SSD"
    ]
   },
   "WD Red Plus 4TB": {
